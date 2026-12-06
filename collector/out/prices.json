@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:14:14.086Z",
+  "generatedAt": "2026-12-06T16:57:10.383Z",
   "stores": {
     "panda": {
       "tomatoes": {
@@ -265,6 +265,358 @@
         "inStock": true,
         "name": "Mouchoir Facial Tissue Refill 10x160pcs",
         "url": "https://panda.sa/en/p/mouchoir-facial-tissue-refill-10x160pcs-127403"
+      },
+      "garlic": {
+        "price": 10.99,
+        "listedPrice": 10.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Garlic Bulk",
+        "url": "https://panda.sa/en/p/garlic-bulk-18708"
+      },
+      "capsicum": {
+        "price": 5.99,
+        "listedPrice": 5.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Fresh Green Pepper",
+        "url": "https://panda.sa/en/p/fresh-green-pepper-18742"
+      },
+      "eggplant": {
+        "price": 5.99,
+        "listedPrice": 5.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Round Eggplant Pre Pack 1kg",
+        "url": "https://panda.sa/en/p/round-eggplant-pre-pack-1kg-156999"
+      },
+      "watermelon": {
+        "price": 2.99,
+        "listedPrice": 2.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Local Round Watermelon",
+        "url": "https://panda.sa/en/p/local-round-watermelon-18732"
+      },
+      "grapes": {
+        "price": 11.99,
+        "listedPrice": 11.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Grapes Red Seedless",
+        "url": "https://panda.sa/en/p/grapes-red-seedless-35290"
+      },
+      "avocado": {
+        "price": 19.99,
+        "listedPrice": 19.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Hass Avocado",
+        "url": "https://panda.sa/en/p/hass-avocado-39786"
+      },
+      "labneh": {
+        "price": 18.21,
+        "listedPrice": 12.75,
+        "qty": 0.7,
+        "inStock": true,
+        "name": "Almarai Labneh Turkish Style Full Fat 700g",
+        "url": "https://panda.sa/en/p/almarai-labneh-turkish-style-full-fat-700g-22771"
+      },
+      "feta": {
+        "price": 36.25,
+        "listedPrice": 7.25,
+        "qty": 0.2,
+        "inStock": true,
+        "name": "Almarai Cheese Feta Full Fat 200 G",
+        "url": "https://panda.sa/en/p/almarai-cheese-feta-full-fat-200-g-26169"
+      },
+      "mozzarella": {
+        "price": 27.77,
+        "listedPrice": 24.99,
+        "qty": 0.9,
+        "inStock": true,
+        "name": "Three Cows Cheese Mozzarella Shredded 900G",
+        "url": "https://panda.sa/en/p/three-cows-cheese-mozzarella-shredded-900g-19278"
+      },
+      "cream_cheese": {
+        "price": 47.98,
+        "listedPrice": 23.99,
+        "qty": 0.5,
+        "inStock": true,
+        "name": "Puck Cream Cheese Jar Analogue 500g",
+        "url": "https://panda.sa/en/p/puck-cream-cheese-jar-analogue-500g-38870"
+      },
+      "cooking_cream": {
+        "price": 37,
+        "listedPrice": 18.5,
+        "qty": 0.5,
+        "inStock": true,
+        "name": "Almarai Cooking Cream 500Ml",
+        "url": "https://panda.sa/en/p/almarai-cooking-cream-500ml-38544"
+      },
+      "uht_milk": {
+        "price": 6,
+        "listedPrice": 6,
+        "qty": 1,
+        "inStock": true,
+        "name": "Almarai UHT Full Fat Milk Bottle 1 Liter",
+        "url": "https://panda.sa/en/p/almarai-uht-full-fat-milk-bottle-1-liter-22785"
+      },
+      "chicken_thighs": {
+        "price": 23,
+        "listedPrice": 11.5,
+        "qty": 0.5,
+        "inStock": true,
+        "name": "Entaj Fresh Whole Chicken Thighs 500g",
+        "url": "https://panda.sa/en/p/entaj-fresh-whole-chicken-thighs-500g-34458"
+      },
+      "chicken_wings": {
+        "price": 19.98,
+        "listedPrice": 8.99,
+        "qty": 0.45,
+        "inStock": true,
+        "name": "Tanmiah Chicken Wings 450g",
+        "url": "https://panda.sa/en/p/tanmiah-chicken-wings-450g-34453"
+      },
+      "frozen_chicken": {
+        "price": 20.99,
+        "listedPrice": 20.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Doux Whole Frozen Chicken 1kg",
+        "url": "https://panda.sa/en/p/doux-whole-frozen-chicken-1kg-17200"
+      },
+      "beef_cubes": {
+        "price": 44.99,
+        "listedPrice": 44.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Chilled Brazilian Beef Cubes",
+        "url": "https://panda.sa/en/p/chilled-brazilian-beef-cubes-32650"
+      },
+      "burger_patties": {
+        "price": 42.5,
+        "listedPrice": 42.5,
+        "qty": 1,
+        "inStock": true,
+        "name": "Americana Beef Burger 1kg",
+        "url": "https://panda.sa/en/p/americana-beef-burger-1kg-21185"
+      },
+      "salmon": {
+        "price": 256.87,
+        "listedPrice": 121.5,
+        "qty": 0.473,
+        "inStock": true,
+        "name": "Amwaj Salmon Fillet 473g",
+        "url": "https://panda.sa/en/p/amwaj-salmon-fillet-473g-33551"
+      },
+      "brown_bread": {
+        "price": 7.13,
+        "listedPrice": 4.99,
+        "qty": 0.7,
+        "inStock": true,
+        "name": "Kako Brown Sliced Bread 700g",
+        "url": "https://panda.sa/en/p/kako-brown-sliced-bread-700g-139258"
+      },
+      "burger_buns": {
+        "price": 4.75,
+        "listedPrice": 4.75,
+        "qty": 1,
+        "inStock": true,
+        "name": "Lusine Plain Burger Buns",
+        "url": "https://panda.sa/en/p/lusine-plain-burger-buns-32950"
+      },
+      "tortilla": {
+        "price": 34.72,
+        "listedPrice": 12.5,
+        "qty": 0.36,
+        "inStock": true,
+        "name": "Switz Tortilla Wraps 360g",
+        "url": "https://panda.sa/en/p/switz-tortilla-wraps-360g-134221"
+      },
+      "samoon": {
+        "price": 1.15,
+        "listedPrice": 1.15,
+        "qty": 1,
+        "inStock": true,
+        "name": "Aloumara Bread Samouli White 6x85g",
+        "url": "https://panda.sa/en/p/aloumara-bread-samouli-white-6x85g-156610"
+      },
+      "tuna": {
+        "price": 5,
+        "listedPrice": 5,
+        "qty": 1,
+        "inStock": true,
+        "name": "Alkhair Light Meat Tuna In Sunflower Oil 185g",
+        "url": "https://panda.sa/en/p/alkhair-light-meat-tuna-in-sunflower-oil-185g-29360"
+      },
+      "tomato_paste": {
+        "price": 15.28,
+        "listedPrice": 16.5,
+        "qty": 1.08,
+        "inStock": true,
+        "name": "Saudia Tomato Paste Pack 8x135g",
+        "url": "https://panda.sa/en/p/saudia-tomato-paste-pack-8x135g-17367"
+      },
+      "chickpeas": {
+        "price": 27.49,
+        "listedPrice": 21.99,
+        "qty": 0.8,
+        "inStock": true,
+        "name": "Al MehbaJ Chickpeas No-12 800G",
+        "url": "https://panda.sa/en/p/al-mehbaj-chickpeas-no-12-800g-33132"
+      },
+      "honey": {
+        "price": 85.98,
+        "listedPrice": 42.99,
+        "qty": 0.5,
+        "inStock": true,
+        "name": "Almarai Natural Honey Wild Flower 500g",
+        "url": "https://panda.sa/en/p/almarai-natural-honey-wild-flower-500g-126537"
+      },
+      "salt": {
+        "price": 5.7,
+        "listedPrice": 3.99,
+        "qty": 0.7,
+        "inStock": true,
+        "name": "Sasa Iodized Salt 700G",
+        "url": "https://panda.sa/en/p/sasa-iodized-salt-700g-17393"
+      },
+      "ghee": {
+        "price": 59.97,
+        "listedPrice": 23.99,
+        "qty": 0.4,
+        "inStock": true,
+        "name": "Almarai Butter Ghee Tin 400g",
+        "url": "https://panda.sa/en/p/almarai-butter-ghee-tin-400g-18027"
+      },
+      "oats": {
+        "price": 23.98,
+        "listedPrice": 11.99,
+        "qty": 0.5,
+        "inStock": true,
+        "name": "Quaker White Oats 500g",
+        "url": "https://panda.sa/en/p/quaker-white-oats-500g-159770"
+      },
+      "cornflakes": {
+        "price": 45,
+        "listedPrice": 22.5,
+        "qty": 0.5,
+        "inStock": true,
+        "name": "Nestle Country Cornflakes 500G",
+        "url": "https://panda.sa/en/p/nestle-country-cornflakes-500g-16429"
+      },
+      "instant_coffee": {
+        "price": 136.79,
+        "listedPrice": 25.99,
+        "qty": 0.19,
+        "inStock": true,
+        "name": "Nescafe Classic 190g",
+        "url": "https://panda.sa/en/p/nescafe-classic-190g-21728"
+      },
+      "arabic_coffee": {
+        "price": 73.98,
+        "listedPrice": 36.99,
+        "qty": 0.5,
+        "inStock": true,
+        "name": "Al Khair Premium Saudi Coffee Mix 500g",
+        "url": "https://panda.sa/en/p/al-khair-premium-saudi-coffee-mix-500g-49309"
+      },
+      "ketchup": {
+        "price": 39.55,
+        "listedPrice": 35.99,
+        "qty": 0.91,
+        "inStock": true,
+        "name": "Heinz Tomato Ketchup Sqz 910G",
+        "url": "https://panda.sa/en/p/heinz-tomato-ketchup-sqz-910g-22052"
+      },
+      "mayonnaise": {
+        "price": 21.13,
+        "listedPrice": 19.99,
+        "qty": 0.946,
+        "inStock": true,
+        "name": "Goody Original Mayonnaise 946ml",
+        "url": "https://panda.sa/en/p/goody-original-mayonnaise-946ml-18350"
+      },
+      "apple_juice": {
+        "price": 8.85,
+        "listedPrice": 11.5,
+        "qty": 1.3,
+        "inStock": true,
+        "name": "Nadec Apple Juice 1.3l",
+        "url": "https://panda.sa/en/p/nadec-apple-juice-1-3l-138019"
+      },
+      "mango_juice": {
+        "price": 8.85,
+        "listedPrice": 11.5,
+        "qty": 1.3,
+        "inStock": true,
+        "name": "Nadec Mango Nectar with Mixed Fruit 1.3l",
+        "url": "https://panda.sa/en/p/nadec-mango-nectar-with-mixed-fruit-1-3l-138027"
+      },
+      "sparkling_water": {
+        "price": 6,
+        "listedPrice": 9,
+        "qty": 1.5,
+        "inStock": true,
+        "name": "Aquafina Sparkling Water 6x250ml",
+        "url": "https://panda.sa/en/p/aquafina-sparkling-water-6x250ml-40543"
+      },
+      "lemon_soda": {
+        "price": 8.5,
+        "listedPrice": 12.5,
+        "qty": 1.47,
+        "inStock": true,
+        "name": "7up  6x245ml",
+        "url": "https://panda.sa/en/p/7up-6x245ml-153629"
+      },
+      "garbage_bags": {
+        "price": 12.66,
+        "listedPrice": 18.99,
+        "qty": 1.5,
+        "inStock": true,
+        "name": "Panda Garbage Bags W/Tie 30 bags 50 gal",
+        "url": "https://panda.sa/en/p/panda-garbage-bags-w-tie-30-bags-50-gal-32780"
+      },
+      "kitchen_towels": {
+        "price": 17.99,
+        "listedPrice": 17.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Panda Kitchen Towel 8Pcs",
+        "url": "https://panda.sa/en/p/panda-kitchen-towel-8pcs-33391"
+      },
+      "bleach": {
+        "price": 6.88,
+        "listedPrice": 25.99,
+        "qty": 3.78,
+        "inStock": true,
+        "name": "Clorox Liquid Bleach, 3.78 L",
+        "url": "https://panda.sa/en/p/clorox-liquid-bleach-3-78-l-16996"
+      },
+      "floor_cleaner": {
+        "price": 16.77,
+        "listedPrice": 51.99,
+        "qty": 3.1,
+        "inStock": true,
+        "name": "DAC Multipurpose Cleaner Lavender 3+1L",
+        "url": "https://panda.sa/en/p/dac-multipurpose-cleaner-lavender-3-1l-133377"
+      },
+      "hand_wash": {
+        "price": 53.98,
+        "listedPrice": 26.99,
+        "qty": 0.5,
+        "inStock": true,
+        "name": "Lux Hand Wash, Soft Rose Touch, 500 ml",
+        "url": "https://panda.sa/en/p/lux-hand-wash-soft-rose-touch-500-ml-25814"
+      },
+      "foil": {
+        "price": 16.99,
+        "listedPrice": 16.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Orinex Heavy Duty Aluminium Foil 75 Sqft",
+        "url": "https://panda.sa/en/p/orinex-heavy-duty-aluminium-foil-75-sqft-19866"
       }
     },
     "hungerstation": {
@@ -555,6 +907,302 @@
         "inStock": true,
         "name": "Mouchoir Value Pack Facial Tissue 10x160 Pieces",
         "url": "https://hungerstation.com/sa-en/hmarket/product/mouchoir-value-pack-facial-tissue-10x160-pieces-4V3WK3"
+      },
+      "capsicum": {
+        "price": 11.92,
+        "listedPrice": 5.96,
+        "qty": 0.5,
+        "inStock": true,
+        "name": "Capsicum Green Local 500g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/capsicum-green-local-500g-N20Y33"
+      },
+      "eggplant": {
+        "price": 4.86,
+        "listedPrice": 2.43,
+        "qty": 0.5,
+        "inStock": true,
+        "name": "Eggplant 500g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/eggplant-500g-7ZU5M5"
+      },
+      "grapes": {
+        "price": 21,
+        "listedPrice": 10.5,
+        "qty": 0.5,
+        "inStock": true,
+        "name": "Grapes Red Sharbatly 500g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/grapes-red-sharbatly-500g-2CI3CV"
+      },
+      "avocado": {
+        "price": 27.92,
+        "listedPrice": 13.96,
+        "qty": 0.5,
+        "inStock": true,
+        "name": "Hass Avocado Creamy 500g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/hass-avocado-creamy-500g-5P7MI4"
+      },
+      "labneh": {
+        "price": 21.6,
+        "listedPrice": 15.12,
+        "qty": 0.7,
+        "inStock": true,
+        "name": "Almarai Premium Turkish Style Full Fat Labneh 700g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/almarai-premium-turkish-style-full-fat-labneh-700g-0J8XG4"
+      },
+      "feta": {
+        "price": 28.75,
+        "listedPrice": 5.75,
+        "qty": 0.2,
+        "inStock": true,
+        "name": "Almarai Full Fat Feta Cheese 200g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/almarai-full-fat-feta-cheese-200g-W674SB"
+      },
+      "mozzarella": {
+        "price": 54.89,
+        "listedPrice": 49.4,
+        "qty": 0.9,
+        "inStock": true,
+        "name": "The Three Cows Mozzarella Cheese 900g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/the-three-cows-mozzarella-cheese-900g-ZX0UVP"
+      },
+      "cream_cheese": {
+        "price": 49.98,
+        "listedPrice": 24.99,
+        "qty": 0.5,
+        "inStock": true,
+        "name": "Puck Cream Cheese Spread With Vitamin D Jar 500g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/puck-cream-cheese-spread-with-vitamin-d-jar-500g-588330"
+      },
+      "cooking_cream": {
+        "price": 35,
+        "listedPrice": 17.5,
+        "qty": 0.5,
+        "inStock": true,
+        "name": "Almarai Full Fat Cooking Cream 500Ml",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/almarai-full-fat-cooking-cream-500ml-K9778M"
+      },
+      "uht_milk": {
+        "price": 8.42,
+        "listedPrice": 18.95,
+        "qty": 2.25,
+        "inStock": true,
+        "name": "Nadec Full Fat Uht Milk 18×125Ml",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/nadec-full-fat-uht-milk-18125ml-20058J"
+      },
+      "chicken_thighs": {
+        "price": 19.93,
+        "listedPrice": 8.97,
+        "qty": 0.45,
+        "inStock": true,
+        "name": "Alyoum Premium Fresh Chicken Thigh 450g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/alyoum-premium-fresh-chicken-thigh-450g-LHCLT3"
+      },
+      "chicken_wings": {
+        "price": 12.29,
+        "listedPrice": 5.53,
+        "qty": 0.45,
+        "inStock": true,
+        "name": "Alyoum Premium Fresh Chicken Wings 450g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/alyoum-premium-fresh-chicken-wings-450g-0660QY"
+      },
+      "frozen_chicken": {
+        "price": 18.56,
+        "listedPrice": 18.56,
+        "qty": 1,
+        "inStock": true,
+        "name": "Doux Griller Frozen Chicken 1kg",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/doux-griller-frozen-chicken-1kg-2A0453"
+      },
+      "beef_cubes": {
+        "price": 69,
+        "listedPrice": 31.05,
+        "qty": 0.45,
+        "inStock": true,
+        "name": "Trecot Brazilian Beef Cubes 450g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/trecot-brazilian-beef-cubes-450g-O8N515"
+      },
+      "burger_patties": {
+        "price": 42.25,
+        "listedPrice": 42.25,
+        "qty": 1,
+        "inStock": true,
+        "name": "Americana Quality Beef Burger 20 Pieces",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/americana-quality-beef-burger-20-pieces-5H207O"
+      },
+      "brown_bread": {
+        "price": 10.83,
+        "listedPrice": 6.5,
+        "qty": 0.6,
+        "inStock": true,
+        "name": "Lusine Sliced Brown Bread 600g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/lusine-sliced-brown-bread-600g-V0WJBE"
+      },
+      "burger_buns": {
+        "price": 4.5,
+        "listedPrice": 4.5,
+        "qty": 1,
+        "inStock": true,
+        "name": "Lusine Burger Buns Plain 400g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/lusine-burger-buns-plain-400g-W17K7Y"
+      },
+      "tortilla": {
+        "price": 47.96,
+        "listedPrice": 11.99,
+        "qty": 0.25,
+        "inStock": true,
+        "name": "Switz Tortilla Wraps 250g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/switz-tortilla-wraps-250g-4N9UVM"
+      },
+      "tuna": {
+        "price": 7.31,
+        "listedPrice": 7.31,
+        "qty": 1,
+        "inStock": true,
+        "name": "Alkhair Tuna In Brine 185g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/alkhair-tuna-in-brine-185g-GNFKIZ"
+      },
+      "tomato_paste": {
+        "price": 13.75,
+        "listedPrice": 14.85,
+        "qty": 1.08,
+        "inStock": true,
+        "name": "Saudia Tomato Paste 8×135g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/saudia-tomato-paste-8135g-52ME2E"
+      },
+      "chickpeas": {
+        "price": 25.31,
+        "listedPrice": 20.25,
+        "qty": 0.8,
+        "inStock": true,
+        "name": "Mehbaj 100% Natural Chickpeas 800g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/mehbaj-100-natural-chickpeas-800g-FU3154"
+      },
+      "honey": {
+        "price": 77.9,
+        "listedPrice": 38.95,
+        "qty": 0.5,
+        "inStock": true,
+        "name": "Almarai Wild Flowers Natural Honey 500g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/almarai-wild-flowers-natural-honey-500g-Z175PV"
+      },
+      "ghee": {
+        "price": 67.15,
+        "listedPrice": 26.86,
+        "qty": 0.4,
+        "inStock": true,
+        "name": "Almarai Pure Butter Ghee 400g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/almarai-pure-butter-ghee-400g-E86W9T"
+      },
+      "oats": {
+        "price": 18.5,
+        "listedPrice": 9.25,
+        "qty": 0.5,
+        "inStock": true,
+        "name": "Quaker White Oats 500g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/quaker-white-oats-500g-ENSN24"
+      },
+      "cornflakes": {
+        "price": 53.9,
+        "listedPrice": 26.95,
+        "qty": 0.5,
+        "inStock": true,
+        "name": "Nestlé Country Corn Flakes 500g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/nestl%c3%a9-country-corn-flakes-500g-6TNZL2"
+      },
+      "instant_coffee": {
+        "price": 168.16,
+        "listedPrice": 31.95,
+        "qty": 0.19,
+        "inStock": true,
+        "name": "Nescafe Classic Instant Coffee 190g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/nescafe-classic-instant-coffee-190g-7KAZQ5"
+      },
+      "arabic_coffee": {
+        "price": 56.94,
+        "listedPrice": 28.47,
+        "qty": 0.5,
+        "inStock": true,
+        "name": "Alkhair Authentic Saudi Coffee 500g",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/alkhair-authentic-saudi-coffee-500g-3C5UF2"
+      },
+      "mayonnaise": {
+        "price": 66.13,
+        "listedPrice": 26.45,
+        "qty": 0.4,
+        "inStock": true,
+        "name": "Hellmann's Real Mayonnaise 400ml",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/hellmanns-real-mayonnaise-400ml-16321"
+      },
+      "apple_juice": {
+        "price": 6.93,
+        "listedPrice": 9.01,
+        "qty": 1.3,
+        "inStock": true,
+        "name": "Nadec Apple Juice No Added Sugar 1.3L",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/nadec-apple-juice-no-added-sugar-13l-J3626B"
+      },
+      "mango_juice": {
+        "price": 8.86,
+        "listedPrice": 11.52,
+        "qty": 1.3,
+        "inStock": true,
+        "name": "Nadec Mango Nectar With Fruit Mix 1.3L",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/nadec-mango-nectar-with-fruit-mix-13l-R39PC2"
+      },
+      "sparkling_water": {
+        "price": 5.84,
+        "listedPrice": 8.76,
+        "qty": 1.5,
+        "inStock": true,
+        "name": "Kinza Soda Sparkling Water 6X250Ml",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/kinza-soda-sparkling-water-6x250ml-XZSVMK"
+      },
+      "lemon_soda": {
+        "price": 9.09,
+        "listedPrice": 3,
+        "qty": 0.33,
+        "inStock": true,
+        "name": "7Up Lemon 330Ml",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/7up-lemon-330ml-S28FN1"
+      },
+      "garbage_bags": {
+        "price": 9,
+        "listedPrice": 9,
+        "qty": 1,
+        "inStock": true,
+        "name": "SKP Black Garbage Bags 50 Gallon 20Pieces",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/skp-black-garbage-bags-50-gallon-20pieces-YKSF5N"
+      },
+      "kitchen_towels": {
+        "price": 17,
+        "listedPrice": 17,
+        "qty": 1,
+        "inStock": true,
+        "name": "Mouchoir Jumbo Paper Towel Rolls 8Pieces",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/mouchoir-jumbo-paper-towel-rolls-8pieces-77X437"
+      },
+      "floor_cleaner": {
+        "price": 7.72,
+        "listedPrice": 23.16,
+        "qty": 3,
+        "inStock": true,
+        "name": "DAC Rose Disinfectant Floor Cleaner 3L",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/dac-rose-disinfectant-floor-cleaner-3l-F2L43E"
+      },
+      "hand_wash": {
+        "price": 27.94,
+        "listedPrice": 13.97,
+        "qty": 0.5,
+        "inStock": true,
+        "name": "Lux Perfumed Hand Wash 500Ml",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/lux-perfumed-hand-wash-500ml-A92F29"
+      },
+      "foil": {
+        "price": 17.77,
+        "listedPrice": 11.85,
+        "qty": 0.667,
+        "inStock": true,
+        "name": "Orinex Heavy-Duty Decorated Aluminium Foil 50 Sq.Ft",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/orinex-heavy-duty-decorated-aluminium-foil-50-sqft-RUG682"
       }
     }
   },
