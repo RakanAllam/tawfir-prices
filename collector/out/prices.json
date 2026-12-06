@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:05:17.207Z",
+  "generatedAt": "2026-12-06T16:11:14.502Z",
   "stores": {
     "panda": {
       "tomatoes": {
@@ -11,8 +11,8 @@
         "url": "https://panda.sa/en/p/fresh-tomatoes-18705"
       },
       "cucumbers": {
-        "price": 3.99,
-        "listedPrice": 3.99,
+        "price": 4.99,
+        "listedPrice": 4.99,
         "qty": 1,
         "inStock": true,
         "name": "Fresh Cucumber",
