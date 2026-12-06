@@ -3,80 +3,611 @@
   "panda": {
     "base": "https://panda.sa/en/p/",
     "items": {
-      "tomatoes": { "path": "fresh-tomatoes-18705", "qty": 1 },
-      "cucumbers": { "path": "fresh-cucumber-18720", "qty": 1 },
-      "potatoes": { "path": "fresh-potatoes-18748", "qty": 1 },
-      "onions": { "path": "fresh-red-onions-18713", "qty": 1 },
-      "bananas": { "path": "banana-18743", "qty": 1 },
-      "apples": { "path": "red-apple-26806", "qty": 1 },
-      "oranges": { "path": "orange-navel-pre-pack-hub-1kg-157005", "qty": 1 },
-      "carrots": { "path": "fresh-australian-carrots-19981", "qty": 1 },
-      "lemons": { "path": "fresh-lemon-18725", "qty": 1 },
-      "milk": { "path": "almarai-fresh-milk-full-fat-1l-16447", "qty": 1 },
-      "laban": { "path": "almarai-laban-full-fat-bottle-2l-16459", "qty": 2 },
-      "eggs": { "path": "saha-medium-eggs-30pcs-47888", "qty": 1 },
-      "yoghurt": { "path": "almarai-yoghurt-full-fat-1kg-16440", "qty": 1 },
-      "cheese": { "path": "almarai-cheese-slice-cheddar-full-fat-200-g-19277", "qty": 1 },
-      "butter": { "path": "lurpak-butter-unsalted-200g-16531", "qty": 1 },
-      "chicken_breast": { "path": "alyoum-chicken-breast-fillet-900g-32905", "qty": 0.9 },
-      "beef_mince": { "path": "americana-minced-beef-400g-24755", "qty": 0.4 },
-      "toast_bread": { "path": "lusine-white-toast-600g-15812", "qty": 1 },
-      "croissants": { "path": "croissant-plain-5pcs-127134", "qty": 1 },
-      "rice": { "path": "abu-kass-indian-white-basmati-rice-5kg-48404", "qty": 5 },
-      "olive_oil": { "path": "almarai-extra-virgin-olive-oil-500-ml-20953", "qty": 0.5 },
-      "sunflower_oil": { "path": "afia-pure-sunflower-oil-twin-pack-2-x-1-5l-33232", "qty": 3 },
-      "sugar": { "path": "al-osra-sugar-fine-2kg-17929", "qty": 2 },
-      "flour": { "path": "kuwaiti-all-purpose-flour-1kg-16034", "qty": 1 },
-      "pasta": { "path": "perfetto-spaghetti-450g-15941", "qty": 1 },
-      "lentils": { "path": "zain-red-lentils-800g-48613", "qty": 0.8 },
-      "tea": { "path": "rabea-tea-extra-strong-100-teabags-28186", "qty": 1 },
-      "water": { "path": "nova-drinking-water-40-330ml-32890", "qty": 1 },
-      "orange_juice": { "path": "al-rabie-orange-juice-1l-130228", "qty": 1 },
-      "cola": { "path": "pepsi-cans-18x330ml-43460", "qty": 3 },
-      "dish_soap": { "path": "fairy-plus-lemon-dishwashing-liquid-with-alternative-power-to-bleach-900-ml-161973", "qty": 0.9 },
-      "detergent": { "path": "tide-fast-action-original-laundry-detergent-powder-4kg-153422", "qty": 4 },
-      "tissues": { "path": "mouchoir-facial-tissue-refill-10x160pcs-127403", "qty": 1 }
+      "tomatoes": {
+        "path": "fresh-tomatoes-18705",
+        "qty": 1
+      },
+      "cucumbers": {
+        "path": "fresh-cucumber-18720",
+        "qty": 1
+      },
+      "potatoes": {
+        "path": "fresh-potatoes-18748",
+        "qty": 1
+      },
+      "onions": {
+        "path": "fresh-red-onions-18713",
+        "qty": 1
+      },
+      "bananas": {
+        "path": "banana-18743",
+        "qty": 1
+      },
+      "apples": {
+        "path": "red-apple-26806",
+        "qty": 1
+      },
+      "oranges": {
+        "path": "orange-navel-pre-pack-hub-1kg-157005",
+        "qty": 1
+      },
+      "carrots": {
+        "path": "fresh-australian-carrots-19981",
+        "qty": 1
+      },
+      "lemons": {
+        "path": "fresh-lemon-18725",
+        "qty": 1
+      },
+      "milk": {
+        "path": "almarai-fresh-milk-full-fat-1l-16447",
+        "qty": 1
+      },
+      "laban": {
+        "path": "almarai-laban-full-fat-bottle-2l-16459",
+        "qty": 2
+      },
+      "eggs": {
+        "path": "saha-medium-eggs-30pcs-47888",
+        "qty": 1
+      },
+      "yoghurt": {
+        "path": "almarai-yoghurt-full-fat-1kg-16440",
+        "qty": 1
+      },
+      "cheese": {
+        "path": "almarai-cheese-slice-cheddar-full-fat-200-g-19277",
+        "qty": 1
+      },
+      "butter": {
+        "path": "lurpak-butter-unsalted-200g-16531",
+        "qty": 1
+      },
+      "chicken_breast": {
+        "path": "alyoum-chicken-breast-fillet-900g-32905",
+        "qty": 0.9
+      },
+      "beef_mince": {
+        "path": "americana-minced-beef-400g-24755",
+        "qty": 0.4
+      },
+      "toast_bread": {
+        "path": "lusine-white-toast-600g-15812",
+        "qty": 1
+      },
+      "croissants": {
+        "path": "croissant-plain-5pcs-127134",
+        "qty": 1
+      },
+      "rice": {
+        "path": "abu-kass-indian-white-basmati-rice-5kg-48404",
+        "qty": 5
+      },
+      "olive_oil": {
+        "path": "almarai-extra-virgin-olive-oil-500-ml-20953",
+        "qty": 0.5
+      },
+      "sunflower_oil": {
+        "path": "afia-pure-sunflower-oil-twin-pack-2-x-1-5l-33232",
+        "qty": 3
+      },
+      "sugar": {
+        "path": "al-osra-sugar-fine-2kg-17929",
+        "qty": 2
+      },
+      "flour": {
+        "path": "kuwaiti-all-purpose-flour-1kg-16034",
+        "qty": 1
+      },
+      "pasta": {
+        "path": "perfetto-spaghetti-450g-15941",
+        "qty": 1
+      },
+      "lentils": {
+        "path": "zain-red-lentils-800g-48613",
+        "qty": 0.8
+      },
+      "tea": {
+        "path": "rabea-tea-extra-strong-100-teabags-28186",
+        "qty": 1
+      },
+      "water": {
+        "path": "nova-drinking-water-40-330ml-32890",
+        "qty": 1
+      },
+      "orange_juice": {
+        "path": "al-rabie-orange-juice-1l-130228",
+        "qty": 1
+      },
+      "cola": {
+        "path": "pepsi-cans-18x330ml-43460",
+        "qty": 3
+      },
+      "dish_soap": {
+        "path": "fairy-plus-lemon-dishwashing-liquid-with-alternative-power-to-bleach-900-ml-161973",
+        "qty": 0.9
+      },
+      "detergent": {
+        "path": "tide-fast-action-original-laundry-detergent-powder-4kg-153422",
+        "qty": 4
+      },
+      "tissues": {
+        "path": "mouchoir-facial-tissue-refill-10x160pcs-127403",
+        "qty": 1
+      },
+      "garlic": {
+        "path": "garlic-bulk-18708",
+        "qty": 1
+      },
+      "capsicum": {
+        "path": "fresh-green-pepper-18742",
+        "qty": 1
+      },
+      "eggplant": {
+        "path": "round-eggplant-pre-pack-1kg-156999",
+        "qty": 1
+      },
+      "watermelon": {
+        "path": "local-round-watermelon-18732",
+        "qty": 1
+      },
+      "grapes": {
+        "path": "grapes-red-seedless-35290",
+        "qty": 1
+      },
+      "avocado": {
+        "path": "hass-avocado-39786",
+        "qty": 1
+      },
+      "labneh": {
+        "path": "almarai-labneh-turkish-style-full-fat-700g-22771",
+        "qty": 0.7
+      },
+      "feta": {
+        "path": "almarai-cheese-feta-full-fat-200-g-26169",
+        "qty": 0.2
+      },
+      "mozzarella": {
+        "path": "three-cows-cheese-mozzarella-shredded-900g-19278",
+        "qty": 0.9
+      },
+      "cream_cheese": {
+        "path": "puck-cream-cheese-jar-analogue-500g-38870",
+        "qty": 0.5
+      },
+      "cooking_cream": {
+        "path": "almarai-cooking-cream-500ml-38544",
+        "qty": 0.5
+      },
+      "uht_milk": {
+        "path": "almarai-uht-full-fat-milk-bottle-1-liter-22785",
+        "qty": 1
+      },
+      "chicken_thighs": {
+        "path": "entaj-fresh-whole-chicken-thighs-500g-34458",
+        "qty": 0.5
+      },
+      "chicken_wings": {
+        "path": "tanmiah-chicken-wings-450g-34453",
+        "qty": 0.45
+      },
+      "frozen_chicken": {
+        "path": "doux-whole-frozen-chicken-1kg-17200",
+        "qty": 1
+      },
+      "beef_cubes": {
+        "path": "chilled-brazilian-beef-cubes-32650",
+        "qty": 1
+      },
+      "burger_patties": {
+        "path": "americana-beef-burger-1kg-21185",
+        "qty": 1
+      },
+      "salmon": {
+        "path": "amwaj-salmon-fillet-473g-33551",
+        "qty": 0.473
+      },
+      "brown_bread": {
+        "path": "kako-brown-sliced-bread-700g-139258",
+        "qty": 0.7
+      },
+      "burger_buns": {
+        "path": "lusine-plain-burger-buns-32950",
+        "qty": 1
+      },
+      "tortilla": {
+        "path": "switz-tortilla-wraps-360g-134221",
+        "qty": 0.36
+      },
+      "samoon": {
+        "path": "aloumara-bread-samouli-white-6x85g-156610",
+        "qty": 1
+      },
+      "tuna": {
+        "path": "alkhair-light-meat-tuna-in-sunflower-oil-185g-29360",
+        "qty": 1
+      },
+      "tomato_paste": {
+        "path": "saudia-tomato-paste-pack-8x135g-17367",
+        "qty": 1.08
+      },
+      "chickpeas": {
+        "path": "al-mehbaj-chickpeas-no-12-800g-33132",
+        "qty": 0.8
+      },
+      "honey": {
+        "path": "almarai-natural-honey-wild-flower-500g-126537",
+        "qty": 0.5
+      },
+      "salt": {
+        "path": "sasa-iodized-salt-700g-17393",
+        "qty": 0.7
+      },
+      "ghee": {
+        "path": "almarai-butter-ghee-tin-400g-18027",
+        "qty": 0.4
+      },
+      "oats": {
+        "path": "quaker-white-oats-500g-159770",
+        "qty": 0.5
+      },
+      "cornflakes": {
+        "path": "nestle-country-cornflakes-500g-16429",
+        "qty": 0.5
+      },
+      "instant_coffee": {
+        "path": "nescafe-classic-190g-21728",
+        "qty": 0.19
+      },
+      "arabic_coffee": {
+        "path": "al-khair-premium-saudi-coffee-mix-500g-49309",
+        "qty": 0.5
+      },
+      "ketchup": {
+        "path": "heinz-tomato-ketchup-sqz-910g-22052",
+        "qty": 0.91
+      },
+      "mayonnaise": {
+        "path": "goody-original-mayonnaise-946ml-18350",
+        "qty": 0.946
+      },
+      "apple_juice": {
+        "path": "nadec-apple-juice-1-3l-138019",
+        "qty": 1.3
+      },
+      "mango_juice": {
+        "path": "nadec-mango-nectar-with-mixed-fruit-1-3l-138027",
+        "qty": 1.3
+      },
+      "sparkling_water": {
+        "path": "aquafina-sparkling-water-6x250ml-40543",
+        "qty": 1.5
+      },
+      "lemon_soda": {
+        "path": "7up-6x245ml-153629",
+        "qty": 1.47
+      },
+      "garbage_bags": {
+        "path": "panda-garbage-bags-w-tie-30-bags-50-gal-32780",
+        "qty": 1.5
+      },
+      "kitchen_towels": {
+        "path": "panda-kitchen-towel-8pcs-33391",
+        "qty": 1
+      },
+      "bleach": {
+        "path": "clorox-liquid-bleach-3-78-l-16996",
+        "qty": 3.78
+      },
+      "floor_cleaner": {
+        "path": "dac-multipurpose-cleaner-lavender-3-1l-133377",
+        "qty": 3.1
+      },
+      "hand_wash": {
+        "path": "lux-hand-wash-soft-rose-touch-500-ml-25814",
+        "qty": 0.5
+      },
+      "foil": {
+        "path": "orinex-heavy-duty-aluminium-foil-75-sqft-19866",
+        "qty": 1
+      }
     }
   },
   "hungerstation": {
     "base": "https://hungerstation.com/sa-en/hmarket/product/",
     "items": {
-      "tomatoes": { "path": "fresh-al-qassim-tomatoes-1kg-11EL83", "qty": 1 },
-      "cucumbers": { "path": "cucumber-1kg-9DQ654", "qty": 1 },
-      "potatoes": { "path": "potato-local-1kg-Q22E4C", "qty": 1 },
-      "onions": { "path": "red-onion-egypt-1kg-TWD6GI", "qty": 1 },
-      "bananas": { "path": "sharbatly-banana-cavendish-generic-ecuador-foam-500g-CIWHB3", "qty": 0.5 },
-      "apples": { "path": "red-apple-250g-LG8642", "qty": 0.25 },
-      "oranges": { "path": "orange-navel-1kg-1E82D2", "qty": 1 },
-      "carrots": { "path": "saudi-carrots-crunchy-500g-3K7MJ6", "qty": 0.5 },
-      "lemons": { "path": "sharbatly-girsac-lemon-yellow-500g-ZETWSM", "qty": 0.5 },
-      "lettuce": { "path": "lettuce-iceberg-1piece-66TRUF", "qty": 1 },
-      "milk": { "path": "al-marai-fresh-full-fat-milk-1l-V1L5K7", "qty": 1 },
-      "laban": { "path": "almarai-fresh-full-fat-laban-2l-6QCFNC", "qty": 2 },
-      "eggs": { "path": "saha-extra-fresh-white-eggs-medium-30-pieces-DI5886", "qty": 1 },
-      "cheese": { "path": "puck-cheddar-cheese-10-slices-200g-BNOP27", "qty": 1 },
-      "butter": { "path": "lurpak-soft-butter-unsalted-200g-6C7JV6", "qty": 1 },
-      "chicken_whole": { "path": "entaj-fresh-whole-chicken-1100g-1OITSC", "qty": 1.1 },
-      "chicken_breast": { "path": "alyoum-fresh-chicken-breast-fillet-450g-3A8WR2", "qty": 0.45 },
-      "beef_mince": { "path": "americana-tender-tasty-minced-beef-400g-293N33", "qty": 0.4 },
-      "lamb": { "path": "kabsh-najd-naeemi-lamb-500g-3EVCS2", "qty": 0.5 },
-      "arabic_bread": { "path": "yaumi-arabic-bread-510g-QVKOIT", "qty": 1 },
-      "toast_bread": { "path": "lusine-white-sliced-bread-600g-P88Q74", "qty": 1 },
-      "rice": { "path": "al-taie-punjabi-white-basmati-rice-5kg-16N2XM", "qty": 5 },
-      "olive_oil": { "path": "almarai-extra-virgin-olive-oil-500ml-AKV0M6", "qty": 0.5 },
-      "sunflower_oil": { "path": "afia-pure-sunflower-oil-15l-C7URT3", "qty": 1.5 },
-      "flour": { "path": "kfm-kuwaity-all-purpose-flour-1kg-Z71NEY", "qty": 1 },
-      "pasta": { "path": "perfetto-italian-style-durum-wheat-spaghetti-450g-U2AN0Z", "qty": 1 },
-      "lentils": { "path": "zain-premium-red-lentils-800g-8V8MHQ", "qty": 0.8 },
-      "dates": { "path": "labanh-sukkari-dates-1000g-1A57Z1", "qty": 1 },
-      "tea": { "path": "rabea-extra-strong-tea-bags-100bags-1PX130", "qty": 1 },
-      "water": { "path": "nova-bottled-water-40x330ml-V6PG7U", "qty": 1 },
-      "orange_juice": { "path": "al-rabie-orange-juice-1l-J226NK", "qty": 1 },
-      "cola": { "path": "pepsi-soft-drink-6x330ml-ME5A72", "qty": 1 },
-      "dish_soap": { "path": "fairy-plus-lemon-dish-washing-liquid-1250ml-8JCD7M", "qty": 1.25 },
-      "detergent": { "path": "tide-fast-action-powder-detergent-25kg-7C52RG", "qty": 2.5 },
-      "toilet_paper": { "path": "soft-n-cool-2-ply-toilet-rolls-10x400sheets-1RDG6F", "qty": 1 },
-      "tissues": { "path": "mouchoir-value-pack-facial-tissue-10x160-pieces-4V3WK3", "qty": 1 }
+      "tomatoes": {
+        "path": "fresh-al-qassim-tomatoes-1kg-11EL83",
+        "qty": 1
+      },
+      "cucumbers": {
+        "path": "cucumber-1kg-9DQ654",
+        "qty": 1
+      },
+      "potatoes": {
+        "path": "potato-local-1kg-Q22E4C",
+        "qty": 1
+      },
+      "onions": {
+        "path": "red-onion-egypt-1kg-TWD6GI",
+        "qty": 1
+      },
+      "bananas": {
+        "path": "sharbatly-banana-cavendish-generic-ecuador-foam-500g-CIWHB3",
+        "qty": 0.5
+      },
+      "apples": {
+        "path": "red-apple-250g-LG8642",
+        "qty": 0.25
+      },
+      "oranges": {
+        "path": "orange-navel-1kg-1E82D2",
+        "qty": 1
+      },
+      "carrots": {
+        "path": "saudi-carrots-crunchy-500g-3K7MJ6",
+        "qty": 0.5
+      },
+      "lemons": {
+        "path": "sharbatly-girsac-lemon-yellow-500g-ZETWSM",
+        "qty": 0.5
+      },
+      "lettuce": {
+        "path": "lettuce-iceberg-1piece-66TRUF",
+        "qty": 1
+      },
+      "milk": {
+        "path": "al-marai-fresh-full-fat-milk-1l-V1L5K7",
+        "qty": 1
+      },
+      "laban": {
+        "path": "almarai-fresh-full-fat-laban-2l-6QCFNC",
+        "qty": 2
+      },
+      "eggs": {
+        "path": "saha-extra-fresh-white-eggs-medium-30-pieces-DI5886",
+        "qty": 1
+      },
+      "cheese": {
+        "path": "puck-cheddar-cheese-10-slices-200g-BNOP27",
+        "qty": 1
+      },
+      "butter": {
+        "path": "lurpak-soft-butter-unsalted-200g-6C7JV6",
+        "qty": 1
+      },
+      "chicken_whole": {
+        "path": "entaj-fresh-whole-chicken-1100g-1OITSC",
+        "qty": 1.1
+      },
+      "chicken_breast": {
+        "path": "alyoum-fresh-chicken-breast-fillet-450g-3A8WR2",
+        "qty": 0.45
+      },
+      "beef_mince": {
+        "path": "americana-tender-tasty-minced-beef-400g-293N33",
+        "qty": 0.4
+      },
+      "lamb": {
+        "path": "kabsh-najd-naeemi-lamb-500g-3EVCS2",
+        "qty": 0.5
+      },
+      "arabic_bread": {
+        "path": "yaumi-arabic-bread-510g-QVKOIT",
+        "qty": 1
+      },
+      "toast_bread": {
+        "path": "lusine-white-sliced-bread-600g-P88Q74",
+        "qty": 1
+      },
+      "rice": {
+        "path": "al-taie-punjabi-white-basmati-rice-5kg-16N2XM",
+        "qty": 5
+      },
+      "olive_oil": {
+        "path": "almarai-extra-virgin-olive-oil-500ml-AKV0M6",
+        "qty": 0.5
+      },
+      "sunflower_oil": {
+        "path": "afia-pure-sunflower-oil-15l-C7URT3",
+        "qty": 1.5
+      },
+      "flour": {
+        "path": "kfm-kuwaity-all-purpose-flour-1kg-Z71NEY",
+        "qty": 1
+      },
+      "pasta": {
+        "path": "perfetto-italian-style-durum-wheat-spaghetti-450g-U2AN0Z",
+        "qty": 1
+      },
+      "lentils": {
+        "path": "zain-premium-red-lentils-800g-8V8MHQ",
+        "qty": 0.8
+      },
+      "dates": {
+        "path": "labanh-sukkari-dates-1000g-1A57Z1",
+        "qty": 1
+      },
+      "tea": {
+        "path": "rabea-extra-strong-tea-bags-100bags-1PX130",
+        "qty": 1
+      },
+      "water": {
+        "path": "nova-bottled-water-40x330ml-V6PG7U",
+        "qty": 1
+      },
+      "orange_juice": {
+        "path": "al-rabie-orange-juice-1l-J226NK",
+        "qty": 1
+      },
+      "cola": {
+        "path": "pepsi-soft-drink-6x330ml-ME5A72",
+        "qty": 1
+      },
+      "dish_soap": {
+        "path": "fairy-plus-lemon-dish-washing-liquid-1250ml-8JCD7M",
+        "qty": 1.25
+      },
+      "detergent": {
+        "path": "tide-fast-action-powder-detergent-25kg-7C52RG",
+        "qty": 2.5
+      },
+      "toilet_paper": {
+        "path": "soft-n-cool-2-ply-toilet-rolls-10x400sheets-1RDG6F",
+        "qty": 1
+      },
+      "tissues": {
+        "path": "mouchoir-value-pack-facial-tissue-10x160-pieces-4V3WK3",
+        "qty": 1
+      },
+      "capsicum": {
+        "path": "capsicum-green-local-500g-N20Y33",
+        "qty": 0.5
+      },
+      "eggplant": {
+        "path": "eggplant-500g-7ZU5M5",
+        "qty": 0.5
+      },
+      "grapes": {
+        "path": "grapes-red-sharbatly-500g-2CI3CV",
+        "qty": 0.5
+      },
+      "avocado": {
+        "path": "hass-avocado-creamy-500g-5P7MI4",
+        "qty": 0.5
+      },
+      "labneh": {
+        "path": "almarai-premium-turkish-style-full-fat-labneh-700g-0J8XG4",
+        "qty": 0.7
+      },
+      "feta": {
+        "path": "almarai-full-fat-feta-cheese-200g-W674SB",
+        "qty": 0.2
+      },
+      "mozzarella": {
+        "path": "the-three-cows-mozzarella-cheese-900g-ZX0UVP",
+        "qty": 0.9
+      },
+      "cream_cheese": {
+        "path": "puck-cream-cheese-spread-with-vitamin-d-jar-500g-588330",
+        "qty": 0.5
+      },
+      "cooking_cream": {
+        "path": "almarai-full-fat-cooking-cream-500ml-K9778M",
+        "qty": 0.5
+      },
+      "uht_milk": {
+        "path": "nadec-full-fat-uht-milk-18125ml-20058J",
+        "qty": 2.25
+      },
+      "chicken_thighs": {
+        "path": "alyoum-premium-fresh-chicken-thigh-450g-LHCLT3",
+        "qty": 0.45
+      },
+      "chicken_wings": {
+        "path": "alyoum-premium-fresh-chicken-wings-450g-0660QY",
+        "qty": 0.45
+      },
+      "frozen_chicken": {
+        "path": "doux-griller-frozen-chicken-1kg-2A0453",
+        "qty": 1
+      },
+      "beef_cubes": {
+        "path": "trecot-brazilian-beef-cubes-450g-O8N515",
+        "qty": 0.45
+      },
+      "burger_patties": {
+        "path": "americana-quality-beef-burger-20-pieces-5H207O",
+        "qty": 1
+      },
+      "brown_bread": {
+        "path": "lusine-sliced-brown-bread-600g-V0WJBE",
+        "qty": 0.6
+      },
+      "burger_buns": {
+        "path": "lusine-burger-buns-plain-400g-W17K7Y",
+        "qty": 1
+      },
+      "tortilla": {
+        "path": "switz-tortilla-wraps-250g-4N9UVM",
+        "qty": 0.25
+      },
+      "tuna": {
+        "path": "alkhair-tuna-in-brine-185g-GNFKIZ",
+        "qty": 1
+      },
+      "tomato_paste": {
+        "path": "saudia-tomato-paste-8135g-52ME2E",
+        "qty": 1.08
+      },
+      "chickpeas": {
+        "path": "mehbaj-100-natural-chickpeas-800g-FU3154",
+        "qty": 0.8
+      },
+      "honey": {
+        "path": "almarai-wild-flowers-natural-honey-500g-Z175PV",
+        "qty": 0.5
+      },
+      "ghee": {
+        "path": "almarai-pure-butter-ghee-400g-E86W9T",
+        "qty": 0.4
+      },
+      "oats": {
+        "path": "quaker-white-oats-500g-ENSN24",
+        "qty": 0.5
+      },
+      "cornflakes": {
+        "path": "nestl%c3%a9-country-corn-flakes-500g-6TNZL2",
+        "qty": 0.5
+      },
+      "instant_coffee": {
+        "path": "nescafe-classic-instant-coffee-190g-7KAZQ5",
+        "qty": 0.19
+      },
+      "arabic_coffee": {
+        "path": "alkhair-authentic-saudi-coffee-500g-3C5UF2",
+        "qty": 0.5
+      },
+      "mayonnaise": {
+        "path": "hellmanns-real-mayonnaise-400ml-16321",
+        "qty": 0.4
+      },
+      "apple_juice": {
+        "path": "nadec-apple-juice-no-added-sugar-13l-J3626B",
+        "qty": 1.3
+      },
+      "mango_juice": {
+        "path": "nadec-mango-nectar-with-fruit-mix-13l-R39PC2",
+        "qty": 1.3
+      },
+      "sparkling_water": {
+        "path": "kinza-soda-sparkling-water-6x250ml-XZSVMK",
+        "qty": 1.5
+      },
+      "lemon_soda": {
+        "path": "7up-lemon-330ml-S28FN1",
+        "qty": 0.33
+      },
+      "garbage_bags": {
+        "path": "skp-black-garbage-bags-50-gallon-20pieces-YKSF5N",
+        "qty": 1
+      },
+      "kitchen_towels": {
+        "path": "mouchoir-jumbo-paper-towel-rolls-8pieces-77X437",
+        "qty": 1
+      },
+      "floor_cleaner": {
+        "path": "dac-rose-disinfectant-floor-cleaner-3l-F2L43E",
+        "qty": 3
+      },
+      "hand_wash": {
+        "path": "lux-perfumed-hand-wash-500ml-A92F29",
+        "qty": 0.5
+      },
+      "foil": {
+        "path": "orinex-heavy-duty-decorated-aluminium-foil-50-sqft-RUG682",
+        "qty": 0.667
+      }
     }
   }
 }
