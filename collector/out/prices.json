@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T10:04:14.493Z",
+  "generatedAt": "2026-12-07T15:54:51.422Z",
   "stores": {
     "panda": {
       "tomatoes": {
@@ -81,14 +81,6 @@
         "inStock": true,
         "name": "Almarai Fresh Milk Full Fat 1l",
         "url": "https://panda.sa/en/p/almarai-fresh-milk-full-fat-1l-16447"
-      },
-      "laban": {
-        "price": 6.25,
-        "listedPrice": 12.5,
-        "qty": 2,
-        "inStock": true,
-        "name": "Almarai Laban Full Fat Bottle 2l",
-        "url": "https://panda.sa/en/p/almarai-laban-full-fat-bottle-2l-16459"
       },
       "eggs": {
         "price": 19.99,
@@ -607,7 +599,7 @@
         "listedPrice": 26.99,
         "qty": 0.5,
         "inStock": true,
-        "name": "Lux Hand Wash, Soft Rose Touch, 500 ml",
+        "name": "Lux Perfumed Liquid Hand Wash, Soft Rose,500ml",
         "url": "https://panda.sa/en/p/lux-hand-wash-soft-rose-touch-500-ml-25814"
       },
       "foil": {
@@ -629,8 +621,8 @@
         "url": "https://hungerstation.com/sa-en/hmarket/product/fresh-al-qassim-tomatoes-1kg-11EL83"
       },
       "cucumbers": {
-        "price": 3.93,
-        "listedPrice": 3.93,
+        "price": 2.61,
+        "listedPrice": 2.61,
         "qty": 1,
         "inStock": true,
         "name": "Cucumber 1Kg",
@@ -669,16 +661,16 @@
         "url": "https://hungerstation.com/sa-en/hmarket/product/red-apple-250g-LG8642"
       },
       "oranges": {
-        "price": 6.93,
-        "listedPrice": 6.93,
+        "price": 5.19,
+        "listedPrice": 5.19,
         "qty": 1,
         "inStock": true,
         "name": "Orange Navel 1Kg",
         "url": "https://hungerstation.com/sa-en/hmarket/product/orange-navel-1kg-1E82D2"
       },
       "carrots": {
-        "price": 15.32,
-        "listedPrice": 7.66,
+        "price": 10.02,
+        "listedPrice": 5.01,
         "qty": 0.5,
         "inStock": true,
         "name": "Saudi Carrots Crunchy 500g",
@@ -933,8 +925,8 @@
         "url": "https://hungerstation.com/sa-en/hmarket/product/grapes-red-sharbatly-500g-2CI3CV"
       },
       "avocado": {
-        "price": 27.92,
-        "listedPrice": 13.96,
+        "price": 23.02,
+        "listedPrice": 11.51,
         "qty": 0.5,
         "inStock": true,
         "name": "Hass Avocado Creamy 500g",
@@ -1206,5 +1198,12 @@
       }
     }
   },
-  "errors": []
+  "errors": [
+    {
+      "storeId": "panda",
+      "productId": "laban",
+      "url": "https://panda.sa/en/p/almarai-laban-full-fat-bottle-2l-16459",
+      "error": "no price on page"
+    }
+  ]
 }
