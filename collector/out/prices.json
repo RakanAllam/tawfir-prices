@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:56:24.545Z",
+  "generatedAt": "2026-12-07T10:04:14.493Z",
   "stores": {
     "panda": {
       "tomatoes": {
@@ -81,6 +81,14 @@
         "inStock": true,
         "name": "Almarai Fresh Milk Full Fat 1l",
         "url": "https://panda.sa/en/p/almarai-fresh-milk-full-fat-1l-16447"
+      },
+      "laban": {
+        "price": 6.25,
+        "listedPrice": 12.5,
+        "qty": 2,
+        "inStock": true,
+        "name": "Almarai Laban Full Fat Bottle 2l",
+        "url": "https://panda.sa/en/p/almarai-laban-full-fat-bottle-2l-16459"
       },
       "eggs": {
         "price": 19.99,
@@ -362,6 +370,14 @@
         "name": "Entaj Fresh Whole Chicken Thighs 500g",
         "url": "https://panda.sa/en/p/entaj-fresh-whole-chicken-thighs-500g-34458"
       },
+      "chicken_wings": {
+        "price": 19.98,
+        "listedPrice": 8.99,
+        "qty": 0.45,
+        "inStock": true,
+        "name": "Tanmiah Chicken Wings 450g",
+        "url": "https://panda.sa/en/p/tanmiah-chicken-wings-450g-34453"
+      },
       "frozen_chicken": {
         "price": 20.99,
         "listedPrice": 20.99,
@@ -401,6 +417,14 @@
         "inStock": true,
         "name": "Kako Brown Sliced Bread 700g",
         "url": "https://panda.sa/en/p/kako-brown-sliced-bread-700g-139258"
+      },
+      "burger_buns": {
+        "price": 4.75,
+        "listedPrice": 4.75,
+        "qty": 1,
+        "inStock": true,
+        "name": "Lusine Plain Burger Buns",
+        "url": "https://panda.sa/en/p/lusine-plain-burger-buns-32950"
       },
       "tortilla": {
         "price": 34.72,
@@ -845,8 +869,8 @@
         "url": "https://hungerstation.com/sa-en/hmarket/product/al-rabie-orange-juice-1l-J226NK"
       },
       "cola": {
-        "price": 17.95,
-        "listedPrice": 17.95,
+        "price": 18.75,
+        "listedPrice": 18.75,
         "qty": 1,
         "inStock": true,
         "name": "Pepsi Soft Drink 6x330Ml",
@@ -865,7 +889,7 @@
         "listedPrice": 30.17,
         "qty": 2.5,
         "inStock": true,
-        "name": "Tide Fast Action Powder Detergent 2.5Kg",
+        "name": "Tide Fast Action Original Laundry Detergent Powder 2.5Kg",
         "url": "https://hungerstation.com/sa-en/hmarket/product/tide-fast-action-powder-detergent-25kg-7C52RG"
       },
       "toilet_paper": {
@@ -1182,24 +1206,5 @@
       }
     }
   },
-  "errors": [
-    {
-      "storeId": "panda",
-      "productId": "laban",
-      "url": "https://panda.sa/en/p/almarai-laban-full-fat-bottle-2l-16459",
-      "error": "no price on page"
-    },
-    {
-      "storeId": "panda",
-      "productId": "chicken_wings",
-      "url": "https://panda.sa/en/p/tanmiah-chicken-wings-450g-34453",
-      "error": "no price on page"
-    },
-    {
-      "storeId": "panda",
-      "productId": "burger_buns",
-      "url": "https://panda.sa/en/p/lusine-plain-burger-buns-32950",
-      "error": "no price on page"
-    }
-  ]
+  "errors": []
 }
