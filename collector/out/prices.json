@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:54:51.422Z",
+  "generatedAt": "2026-12-08T03:52:11.723Z",
   "stores": {
     "panda": {
       "tomatoes": {
@@ -299,8 +299,8 @@
         "url": "https://panda.sa/en/p/grapes-red-seedless-35290"
       },
       "avocado": {
-        "price": 19.99,
-        "listedPrice": 19.99,
+        "price": 23.99,
+        "listedPrice": 23.99,
         "qty": 1,
         "inStock": true,
         "name": "Hass Avocado",
@@ -409,14 +409,6 @@
         "inStock": true,
         "name": "Kako Brown Sliced Bread 700g",
         "url": "https://panda.sa/en/p/kako-brown-sliced-bread-700g-139258"
-      },
-      "burger_buns": {
-        "price": 4.75,
-        "listedPrice": 4.75,
-        "qty": 1,
-        "inStock": true,
-        "name": "Lusine Plain Burger Buns",
-        "url": "https://panda.sa/en/p/lusine-plain-burger-buns-32950"
       },
       "tortilla": {
         "price": 34.72,
@@ -1203,6 +1195,12 @@
       "storeId": "panda",
       "productId": "laban",
       "url": "https://panda.sa/en/p/almarai-laban-full-fat-bottle-2l-16459",
+      "error": "no price on page"
+    },
+    {
+      "storeId": "panda",
+      "productId": "burger_buns",
+      "url": "https://panda.sa/en/p/lusine-plain-burger-buns-32950",
       "error": "no price on page"
     }
   ]
