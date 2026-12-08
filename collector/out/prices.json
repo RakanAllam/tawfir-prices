@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T09:58:03.409Z",
+  "generatedAt": "2026-12-08T15:52:42.114Z",
   "stores": {
     "panda": {
       "tomatoes": {
@@ -362,14 +362,6 @@
         "name": "Entaj Fresh Whole Chicken Thighs 500g",
         "url": "https://panda.sa/en/p/entaj-fresh-whole-chicken-thighs-500g-34458"
       },
-      "chicken_wings": {
-        "price": 19.98,
-        "listedPrice": 8.99,
-        "qty": 0.45,
-        "inStock": true,
-        "name": "Tanmiah Chicken Wings 450g",
-        "url": "https://panda.sa/en/p/tanmiah-chicken-wings-450g-34453"
-      },
       "frozen_chicken": {
         "price": 20.99,
         "listedPrice": 20.99,
@@ -604,14 +596,6 @@
       }
     },
     "hungerstation": {
-      "tomatoes": {
-        "price": 12.72,
-        "listedPrice": 12.72,
-        "qty": 1,
-        "inStock": true,
-        "name": "Fresh Al Qassim Tomatoes 1Kg",
-        "url": "https://hungerstation.com/sa-en/hmarket/product/fresh-al-qassim-tomatoes-1kg-11EL83"
-      },
       "cucumbers": {
         "price": 2.61,
         "listedPrice": 2.61,
@@ -1199,8 +1183,20 @@
     },
     {
       "storeId": "panda",
+      "productId": "chicken_wings",
+      "url": "https://panda.sa/en/p/tanmiah-chicken-wings-450g-34453",
+      "error": "no price on page"
+    },
+    {
+      "storeId": "panda",
       "productId": "burger_buns",
       "url": "https://panda.sa/en/p/lusine-plain-burger-buns-32950",
+      "error": "no price on page"
+    },
+    {
+      "storeId": "hungerstation",
+      "productId": "tomatoes",
+      "url": "https://hungerstation.com/sa-en/hmarket/product/fresh-al-qassim-tomatoes-1kg-11EL83",
       "error": "no price on page"
     }
   ]
