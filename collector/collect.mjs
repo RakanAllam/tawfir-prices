@@ -12,6 +12,7 @@
 // honest User-Agent, and only pages the stores' robots.txt allows.
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
+import { readSize } from './size.mjs';
 import { fileURLToPath } from 'node:url';
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -49,6 +50,19 @@ function findProducts(html) {
     }
   }
   return found;
+}
+
+/** The store's own product photo (first https image on the page's product data). */
+function readImage(product) {
+  const list = Array.isArray(product.image) ? product.image : [product.image];
+  for (const i of list) {
+    const url = typeof i === 'string' ? i : i?.url ?? i?.contentUrl;
+    if (typeof url === 'string' && url.startsWith('https://')) {
+      // HungerStation's originals are ~3 MB; its image server resizes on request.
+      return url.includes('.dhmedia.io/') && !url.includes('?') ? url + '?width=400' : url;
+    }
+  }
+  return undefined;
 }
 
 function readOffer(product) {
@@ -101,6 +115,9 @@ async function main() {
           inStock: offer.inStock,
           name: decode(String(product.name ?? '').trim()),
           url,
+          ...(readImage(product) ? { image: readImage(product) } : {}),
+          // Pack size as the store writes it in its own listing name.
+          ...(readSize(product.name) ? { size: readSize(product.name) } : {}),
           ...(item.similar ? { similar: true } : {}),
         };
         console.log(`${storeId.padEnd(14)} ${productId.padEnd(15)} ${offer.price.toFixed(2).padStart(7)} SAR  ${offer.inStock ? '' : '(out of stock) '}${out[productId].name}`);
