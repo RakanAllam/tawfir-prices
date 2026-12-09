@@ -1,5 +1,5 @@
 {
-  "_help": "Which store page each Tawfir product is read from. qty = how many of the product's units (kg, litre or pack) the store's listing contains, so price per unit = listed price / qty. Only stores whose robots.txt allows product pages are listed here (see docs/price-feasibility.md). similar = the store sells a different brand or pack, shown as \"Similar item\".",
+  "_help": "Which store page each Tawfir product is read from. qty = how many of the product's units (kg, litre or pack) the store's listing contains, so price per unit = listed price / qty. Only stores whose robots.txt allows product pages are listed here (see docs/price-feasibility.md). similar = the store sells a different brand or pack, shown as \"Similar item\". listings = whole store departments read from category pages (slug -> Tawfir category).",
   "panda": {
     "base": "https://panda.sa/en/p/",
     "items": {
@@ -412,6 +412,49 @@
         "path": "orinex-heavy-duty-aluminium-foil-75-sqft-19866",
         "qty": 1
       }
+    },
+    "listingBase": "https://panda.sa/{locale}/c/",
+    "listings": {
+      "dairy-and-eggs-356": "dairy_eggs",
+      "cheese-and-labneh-349": "dairy_eggs",
+      "food-basics-466": "pantry",
+      "cooking-essentials-467": "pantry",
+      "breakfast-468": "pantry",
+      "fruits-and-vegetables-352": "fruit_veg",
+      "meat-and-poultry-353": "meat_poultry",
+      "fish-and-seafood-354": "meat_poultry",
+      "bakery-235": "bakery",
+      "beverages-288": "drinks",
+      "water-815": "drinks",
+      "cleaning-415": "household",
+      "laundry-411": "household",
+      "dishwashing-416": "household",
+      "tissues-414": "household",
+      "kitchen-roll-413": "household",
+      "toilet-roll-412": "household",
+      "disposables-805": "household",
+      "household-essentials-and-food-storage-418": "household",
+      "air-freshener-417": "household",
+      "pest-control-474": "household",
+      "brushes-mops-and-buckets-420": "household",
+      "dates-334": "pantry",
+      "snacks-238": "snacks",
+      "candy-corner-733": "snacks",
+      "frozen-211": "frozen",
+      "deli-350": "ready_to_eat",
+      "ready-to-eat-799": "ready_to_eat",
+      "baby-care-228": "baby",
+      "personal-care-209": "personal_care",
+      "beauty-care-427": "personal_care",
+      "pets-care-269": "pets",
+      "houseware-810": "home_kitchen",
+      "kitchen-essentials-339": "home_kitchen",
+      "toys-813": "home_kitchen",
+      "stationary-812": "home_kitchen",
+      "luggage-811": "home_kitchen",
+      "camping-421": "home_kitchen",
+      "electronics-340": "electronics",
+      "health-and-wellness-790": "health"
     }
   },
   "hungerstation": {

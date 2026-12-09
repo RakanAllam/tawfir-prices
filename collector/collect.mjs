@@ -8,11 +8,16 @@
 //   node collector/collect.mjs            -> collector/out/prices.json
 //   node collector/collect.mjs --app      -> also copies it into the app
 //
+// Stores with "listings" in sources.json also have whole departments read from
+// their category pages (30 products a page, English and Arabic). Those products
+// are published in prices.json under "products" so the app can show them.
+//
 // Polite by design: one request at a time, a pause between requests, an
 // honest User-Agent, and only pages the stores' robots.txt allows.
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { readSize } from './size.mjs';
+import { pandaId, readListing } from './listing.mjs';
 import { fileURLToPath } from 'node:url';
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -94,9 +99,81 @@ async function fetchPage(url) {
   }
 }
 
+const MAX_PAGES = 80;
+
+/** One department, page by page, in one language: Map of Panda id -> card. */
+async function readDepartment(cfg, slug, locale, result, storeId) {
+  const cards = new Map();
+  for (let page = 1; page <= MAX_PAGES; page++) {
+    const url = cfg.listingBase.replace('{locale}', locale) + slug + (page > 1 ? `?page=${page}` : '');
+    let found;
+    try {
+      found = readListing(await fetchPage(url), locale);
+    } catch (e) {
+      result.errors.push({ storeId, productId: `listing:${slug}:${locale}:${page}`, url, error: String(e.message ?? e) });
+      break;
+    }
+    await sleep(PAUSE_MS);
+    const fresh = found.filter((c) => !cards.has(c.id));
+    for (const c of fresh) cards.set(c.id, c);
+    if (fresh.length === 0) break; // past the last page
+  }
+  return cards;
+}
+
+/**
+ * Whole departments from the store's category pages. Products already listed
+ * by hand in sources.json keep their own entry; the rest get id "pd<Panda id>".
+ */
+async function collectListings(storeId, cfg, out, result) {
+  // Panda id -> hand-listed product id, so a hand item whose own page failed
+  // can still take its price from the category page.
+  const handIds = new Map(Object.entries(cfg.items).map(([pid, i]) => [pandaId(i.path), pid]));
+  let added = 0;
+  for (const [slug, category] of Object.entries(cfg.listings)) {
+    const en = await readDepartment(cfg, slug, 'en', result, storeId);
+    const ar = await readDepartment(cfg, slug, 'ar', result, storeId);
+    for (const [id, c] of en) {
+      if (handIds.has(id)) {
+        const pid = handIds.get(id);
+        const item = cfg.items[pid];
+        if (!out[pid] && item.qty === 1 && !item.similar) {
+          const size = readSize(c.name);
+          out[pid] = { price: c.price, listedPrice: c.price, qty: 1, inStock: c.inStock, name: c.name, url: cfg.base + item.path, ...(c.image ? { image: c.image } : {}), ...(size ? { size } : {}) };
+          result.errors = result.errors.filter((e) => !(e.storeId === storeId && e.productId === pid));
+        }
+        continue;
+      }
+      const productId = 'pd' + id;
+      if (result.products[productId]) continue; // also in an earlier department
+      const a = ar.get(id);
+      const size = readSize(c.name) ?? readSize(c.sizeText ?? '');
+      result.products[productId] = {
+        category,
+        en: c.name,
+        ar: a?.name ?? c.name,
+        ...(size ? { size } : c.sizeText ? { sizeLabel: [c.sizeText, a?.sizeText ?? c.sizeText] } : {}),
+      };
+      out[productId] = {
+        price: c.price,
+        listedPrice: c.price,
+        qty: 1,
+        inStock: c.inStock,
+        name: c.name, // (the product's own name; kept for the "Similar item" label)
+        url: cfg.base + c.path,
+        ...(c.image ? { image: c.image } : {}),
+        ...(size ? { size } : {}),
+      };
+      added++;
+    }
+    console.log(`${storeId.padEnd(14)} department ${slug}: ${en.size} products (${ar.size} in Arabic)`);
+  }
+  console.log(`${storeId.padEnd(14)} ${added} products from category pages`);
+}
+
 async function main() {
   const sources = JSON.parse(await readFile(join(here, 'sources.json'), 'utf8'));
-  const result = { generatedAt: new Date().toISOString(), stores: {}, errors: [] };
+  const result = { generatedAt: new Date().toISOString(), stores: {}, products: {}, errors: [] };
 
   for (const [storeId, cfg] of Object.entries(sources)) {
     if (storeId.startsWith('_')) continue;
@@ -127,6 +204,7 @@ async function main() {
       }
       await sleep(PAUSE_MS);
     }
+    if (cfg.listings) await collectListings(storeId, cfg, out, result);
   }
 
   const json = JSON.stringify(result, null, 2) + '\n';

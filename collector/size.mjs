@@ -5,8 +5,9 @@
 const UNITS = {
   kg: ['kg', 1], kilo: ['kg', 1], g: ['kg', 0.001], gm: ['kg', 0.001], gram: ['kg', 0.001], grams: ['kg', 0.001],
   l: ['litre', 1], ltr: ['litre', 1], liter: ['litre', 1], litre: ['litre', 1], ml: ['litre', 0.001],
+  litres: ['litre', 1], liters: ['litre', 1], ltrs: ['litre', 1], kgs: ['kg', 1], kilos: ['kg', 1], gms: ['kg', 0.001],
 };
-const U = String.raw`(kg|kilo|grams|gram|gm|g|ml|ltr|liter|litre|l)`;
+const U = String.raw`(kgs|kg|kilos|kilo|grams|gram|gms|gm|g|ml|ltrs|ltr|liters|liter|litres|litre|l)`;
 const NUM = String.raw`(\d+(?:[.,]\d+)?)`;
 const MULTI_A = new RegExp(String.raw`(\d+)\s*(?:x|×|\*)\s*` + NUM + String.raw`\s*` + U + String.raw`\b`);
 const MULTI_B = new RegExp(NUM + String.raw`\s*` + U + String.raw`\s*(?:x|×|\*)\s*(\d+)\b`);
