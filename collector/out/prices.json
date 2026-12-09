@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-08T15:52:42.114Z",
+  "generatedAt": "2026-12-09T04:14:11.600Z",
   "stores": {
     "panda": {
       "tomatoes": {
-        "price": 8.99,
-        "listedPrice": 8.99,
+        "price": 7.99,
+        "listedPrice": 7.99,
         "qty": 1,
         "inStock": true,
         "name": "Fresh Tomatoes",
         "url": "https://panda.sa/en/p/fresh-tomatoes-18705"
       },
       "cucumbers": {
-        "price": 4.99,
-        "listedPrice": 4.99,
+        "price": 3.99,
+        "listedPrice": 3.99,
         "qty": 1,
         "inStock": true,
         "name": "Fresh Cucumber",
@@ -27,16 +27,16 @@
         "url": "https://panda.sa/en/p/fresh-potatoes-18748"
       },
       "onions": {
-        "price": 5.99,
-        "listedPrice": 5.99,
+        "price": 3.99,
+        "listedPrice": 3.99,
         "qty": 1,
         "inStock": true,
         "name": "Fresh Red Onions",
         "url": "https://panda.sa/en/p/fresh-red-onions-18713"
       },
       "bananas": {
-        "price": 6.99,
-        "listedPrice": 6.99,
+        "price": 5.5,
+        "listedPrice": 5.5,
         "qty": 1,
         "inStock": true,
         "name": "Banana",
@@ -59,8 +59,8 @@
         "url": "https://panda.sa/en/p/orange-navel-pre-pack-hub-1kg-157005"
       },
       "carrots": {
-        "price": 5.99,
-        "listedPrice": 5.99,
+        "price": 10.99,
+        "listedPrice": 10.99,
         "qty": 1,
         "inStock": true,
         "name": "Fresh Australian Carrots",
@@ -107,8 +107,8 @@
         "url": "https://panda.sa/en/p/almarai-cheese-slice-cheddar-full-fat-200-g-19277"
       },
       "butter": {
-        "price": 19.5,
-        "listedPrice": 19.5,
+        "price": 12.5,
+        "listedPrice": 12.5,
         "qty": 1,
         "inStock": true,
         "name": "Lurpak Butter Unsalted 200g",
@@ -155,16 +155,16 @@
         "url": "https://panda.sa/en/p/abu-kass-indian-white-basmati-rice-5kg-48404"
       },
       "olive_oil": {
-        "price": 77,
-        "listedPrice": 38.5,
+        "price": 55.98,
+        "listedPrice": 27.99,
         "qty": 0.5,
         "inStock": true,
         "name": "Almarai Extra Virgin Olive Oil 500 Ml",
         "url": "https://panda.sa/en/p/almarai-extra-virgin-olive-oil-500-ml-20953"
       },
       "sunflower_oil": {
-        "price": 14.33,
-        "listedPrice": 42.99,
+        "price": 16.5,
+        "listedPrice": 49.5,
         "qty": 3,
         "inStock": true,
         "name": "Afia Pure Sunflower Oil Twin Pack 2 x 1.5L",
@@ -179,16 +179,16 @@
         "url": "https://panda.sa/en/p/al-osra-sugar-fine-2kg-17929"
       },
       "flour": {
-        "price": 5.5,
-        "listedPrice": 5.5,
+        "price": 6.75,
+        "listedPrice": 6.75,
         "qty": 1,
         "inStock": true,
         "name": "Kuwaiti All Purpose Flour 1kg",
         "url": "https://panda.sa/en/p/kuwaiti-all-purpose-flour-1kg-16034"
       },
       "pasta": {
-        "price": 4.33,
-        "listedPrice": 4.33,
+        "price": 5.25,
+        "listedPrice": 5.25,
         "qty": 1,
         "inStock": true,
         "name": "Perfetto Spaghetti 450g",
@@ -211,8 +211,8 @@
         "url": "https://panda.sa/en/p/rabea-tea-extra-strong-100-teabags-28186"
       },
       "water": {
-        "price": 22.5,
-        "listedPrice": 22.5,
+        "price": 14.99,
+        "listedPrice": 14.99,
         "qty": 1,
         "inStock": true,
         "name": "Nova Drinking Water 40×330ml",
@@ -235,16 +235,16 @@
         "url": "https://panda.sa/en/p/pepsi-cans-18x330ml-43460"
       },
       "dish_soap": {
-        "price": 19.44,
-        "listedPrice": 17.5,
+        "price": 13.32,
+        "listedPrice": 11.99,
         "qty": 0.9,
         "inStock": true,
         "name": "Fairy Plus Lemon Dishwashing Liquid With Alternative Power To Bleach, 900 ml",
         "url": "https://panda.sa/en/p/fairy-plus-lemon-dishwashing-liquid-with-alternative-power-to-bleach-900-ml-161973"
       },
       "detergent": {
-        "price": 7.75,
-        "listedPrice": 30.99,
+        "price": 13.75,
+        "listedPrice": 54.99,
         "qty": 4,
         "inStock": true,
         "name": "Tide Fast Action Original Laundry Detergent Powder, 4KG",
@@ -259,16 +259,16 @@
         "url": "https://panda.sa/en/p/mouchoir-facial-tissue-refill-10x160pcs-127403"
       },
       "garlic": {
-        "price": 10.99,
-        "listedPrice": 10.99,
+        "price": 8.99,
+        "listedPrice": 8.99,
         "qty": 1,
         "inStock": true,
         "name": "Garlic Bulk",
         "url": "https://panda.sa/en/p/garlic-bulk-18708"
       },
       "capsicum": {
-        "price": 5.99,
-        "listedPrice": 5.99,
+        "price": 9.99,
+        "listedPrice": 9.99,
         "qty": 1,
         "inStock": true,
         "name": "Fresh Green Pepper",
@@ -291,40 +291,40 @@
         "url": "https://panda.sa/en/p/local-round-watermelon-18732"
       },
       "grapes": {
-        "price": 11.99,
-        "listedPrice": 11.99,
+        "price": 10.99,
+        "listedPrice": 10.99,
         "qty": 1,
         "inStock": true,
         "name": "Grapes Red Seedless",
         "url": "https://panda.sa/en/p/grapes-red-seedless-35290"
       },
       "avocado": {
-        "price": 23.99,
-        "listedPrice": 23.99,
+        "price": 22.99,
+        "listedPrice": 22.99,
         "qty": 1,
         "inStock": true,
         "name": "Hass Avocado",
         "url": "https://panda.sa/en/p/hass-avocado-39786"
       },
       "labneh": {
-        "price": 18.21,
-        "listedPrice": 12.75,
+        "price": 37.13,
+        "listedPrice": 25.99,
         "qty": 0.7,
         "inStock": true,
         "name": "Almarai Labneh Turkish Style Full Fat 700g",
         "url": "https://panda.sa/en/p/almarai-labneh-turkish-style-full-fat-700g-22771"
       },
       "feta": {
-        "price": 36.25,
-        "listedPrice": 7.25,
+        "price": 27.5,
+        "listedPrice": 5.5,
         "qty": 0.2,
         "inStock": true,
         "name": "Almarai Cheese Feta Full Fat 200 G",
         "url": "https://panda.sa/en/p/almarai-cheese-feta-full-fat-200-g-26169"
       },
       "mozzarella": {
-        "price": 27.77,
-        "listedPrice": 24.99,
+        "price": 49.44,
+        "listedPrice": 44.5,
         "qty": 0.9,
         "inStock": true,
         "name": "Three Cows Cheese Mozzarella Shredded 900G",
@@ -363,16 +363,16 @@
         "url": "https://panda.sa/en/p/entaj-fresh-whole-chicken-thighs-500g-34458"
       },
       "frozen_chicken": {
-        "price": 20.99,
-        "listedPrice": 20.99,
+        "price": 14.99,
+        "listedPrice": 14.99,
         "qty": 1,
         "inStock": true,
         "name": "Doux Whole Frozen Chicken 1kg",
         "url": "https://panda.sa/en/p/doux-whole-frozen-chicken-1kg-17200"
       },
       "beef_cubes": {
-        "price": 44.99,
-        "listedPrice": 44.99,
+        "price": 36.99,
+        "listedPrice": 36.99,
         "qty": 1,
         "inStock": true,
         "name": "Chilled Brazilian Beef Cubes",
@@ -395,16 +395,16 @@
         "url": "https://panda.sa/en/p/amwaj-salmon-fillet-473g-33551"
       },
       "brown_bread": {
-        "price": 7.13,
-        "listedPrice": 4.99,
+        "price": 9.64,
+        "listedPrice": 6.75,
         "qty": 0.7,
         "inStock": true,
         "name": "Kako Brown Sliced Bread 700g",
         "url": "https://panda.sa/en/p/kako-brown-sliced-bread-700g-139258"
       },
       "tortilla": {
-        "price": 34.72,
-        "listedPrice": 12.5,
+        "price": 33.31,
+        "listedPrice": 11.99,
         "qty": 0.36,
         "inStock": true,
         "name": "Switz Tortilla Wraps 360g",
@@ -419,48 +419,48 @@
         "url": "https://panda.sa/en/p/aloumara-bread-samouli-white-6x85g-156610"
       },
       "tuna": {
-        "price": 5,
-        "listedPrice": 5,
+        "price": 10.5,
+        "listedPrice": 10.5,
         "qty": 1,
         "inStock": true,
         "name": "Alkhair Light Meat Tuna In Sunflower Oil 185g",
         "url": "https://panda.sa/en/p/alkhair-light-meat-tuna-in-sunflower-oil-185g-29360"
       },
       "tomato_paste": {
-        "price": 15.28,
-        "listedPrice": 16.5,
+        "price": 10.18,
+        "listedPrice": 10.99,
         "qty": 1.08,
         "inStock": true,
         "name": "Saudia Tomato Paste Pack 8x135g",
         "url": "https://panda.sa/en/p/saudia-tomato-paste-pack-8x135g-17367"
       },
       "chickpeas": {
-        "price": 27.49,
-        "listedPrice": 21.99,
+        "price": 21.24,
+        "listedPrice": 16.99,
         "qty": 0.8,
         "inStock": true,
         "name": "Al MehbaJ Chickpeas No-12 800G",
         "url": "https://panda.sa/en/p/al-mehbaj-chickpeas-no-12-800g-33132"
       },
       "honey": {
-        "price": 85.98,
-        "listedPrice": 42.99,
+        "price": 47.98,
+        "listedPrice": 23.99,
         "qty": 0.5,
         "inStock": true,
         "name": "Almarai Natural Honey Wild Flower 500g",
         "url": "https://panda.sa/en/p/almarai-natural-honey-wild-flower-500g-126537"
       },
       "salt": {
-        "price": 5.7,
-        "listedPrice": 3.99,
+        "price": 5,
+        "listedPrice": 3.5,
         "qty": 0.7,
         "inStock": true,
         "name": "Sasa Iodized Salt 700G",
         "url": "https://panda.sa/en/p/sasa-iodized-salt-700g-17393"
       },
       "ghee": {
-        "price": 59.97,
-        "listedPrice": 23.99,
+        "price": 79.97,
+        "listedPrice": 31.99,
         "qty": 0.4,
         "inStock": true,
         "name": "Almarai Butter Ghee Tin 400g",
@@ -475,16 +475,16 @@
         "url": "https://panda.sa/en/p/quaker-white-oats-500g-159770"
       },
       "cornflakes": {
-        "price": 45,
-        "listedPrice": 22.5,
+        "price": 37.98,
+        "listedPrice": 18.99,
         "qty": 0.5,
         "inStock": true,
         "name": "Nestle Country Cornflakes 500G",
         "url": "https://panda.sa/en/p/nestle-country-cornflakes-500g-16429"
       },
       "instant_coffee": {
-        "price": 136.79,
-        "listedPrice": 25.99,
+        "price": 168.37,
+        "listedPrice": 31.99,
         "qty": 0.19,
         "inStock": true,
         "name": "Nescafe Classic 190g",
@@ -499,16 +499,16 @@
         "url": "https://panda.sa/en/p/al-khair-premium-saudi-coffee-mix-500g-49309"
       },
       "ketchup": {
-        "price": 39.55,
-        "listedPrice": 35.99,
+        "price": 19.77,
+        "listedPrice": 17.99,
         "qty": 0.91,
         "inStock": true,
         "name": "Heinz Tomato Ketchup Sqz 910G",
         "url": "https://panda.sa/en/p/heinz-tomato-ketchup-sqz-910g-22052"
       },
       "mayonnaise": {
-        "price": 21.13,
-        "listedPrice": 19.99,
+        "price": 32.24,
+        "listedPrice": 30.5,
         "qty": 0.946,
         "inStock": true,
         "name": "Goody Original Mayonnaise 946ml",
@@ -539,8 +539,8 @@
         "url": "https://panda.sa/en/p/aquafina-sparkling-water-6x250ml-40543"
       },
       "lemon_soda": {
-        "price": 8.5,
-        "listedPrice": 12.5,
+        "price": 6.8,
+        "listedPrice": 9.99,
         "qty": 1.47,
         "inStock": true,
         "name": "7up  6x245ml",
@@ -579,8 +579,8 @@
         "url": "https://panda.sa/en/p/dac-multipurpose-cleaner-lavender-3-1l-133377"
       },
       "hand_wash": {
-        "price": 53.98,
-        "listedPrice": 26.99,
+        "price": 27.98,
+        "listedPrice": 13.99,
         "qty": 0.5,
         "inStock": true,
         "name": "Lux Perfumed Liquid Hand Wash, Soft Rose,500ml",
@@ -596,6 +596,14 @@
       }
     },
     "hungerstation": {
+      "tomatoes": {
+        "price": 12.72,
+        "listedPrice": 12.72,
+        "qty": 1,
+        "inStock": true,
+        "name": "Fresh Al Qassim Tomatoes 1Kg",
+        "url": "https://hungerstation.com/sa-en/hmarket/product/fresh-al-qassim-tomatoes-1kg-11EL83"
+      },
       "cucumbers": {
         "price": 2.61,
         "listedPrice": 2.61,
@@ -1191,12 +1199,6 @@
       "storeId": "panda",
       "productId": "burger_buns",
       "url": "https://panda.sa/en/p/lusine-plain-burger-buns-32950",
-      "error": "no price on page"
-    },
-    {
-      "storeId": "hungerstation",
-      "productId": "tomatoes",
-      "url": "https://hungerstation.com/sa-en/hmarket/product/fresh-al-qassim-tomatoes-1kg-11EL83",
       "error": "no price on page"
     }
   ]
