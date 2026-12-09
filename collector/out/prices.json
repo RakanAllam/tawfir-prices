@@ -1,55 +1,7 @@
 {
-  "generatedAt": "2026-12-09T04:14:11.600Z",
+  "generatedAt": "2026-12-09T10:34:38.125Z",
   "stores": {
     "panda": {
-      "tomatoes": {
-        "price": 7.99,
-        "listedPrice": 7.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Fresh Tomatoes",
-        "url": "https://panda.sa/en/p/fresh-tomatoes-18705"
-      },
-      "cucumbers": {
-        "price": 3.99,
-        "listedPrice": 3.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Fresh Cucumber",
-        "url": "https://panda.sa/en/p/fresh-cucumber-18720"
-      },
-      "potatoes": {
-        "price": 6.99,
-        "listedPrice": 6.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Fresh Potatoes",
-        "url": "https://panda.sa/en/p/fresh-potatoes-18748"
-      },
-      "onions": {
-        "price": 3.99,
-        "listedPrice": 3.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Fresh Red Onions",
-        "url": "https://panda.sa/en/p/fresh-red-onions-18713"
-      },
-      "bananas": {
-        "price": 5.5,
-        "listedPrice": 5.5,
-        "qty": 1,
-        "inStock": true,
-        "name": "Banana",
-        "url": "https://panda.sa/en/p/banana-18743"
-      },
-      "apples": {
-        "price": 11.99,
-        "listedPrice": 11.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Red Apple",
-        "url": "https://panda.sa/en/p/red-apple-26806"
-      },
       "oranges": {
         "price": 6.99,
         "listedPrice": 6.99,
@@ -57,22 +9,6 @@
         "inStock": true,
         "name": "Orange Navel Pre Pack Hub 1kg",
         "url": "https://panda.sa/en/p/orange-navel-pre-pack-hub-1kg-157005"
-      },
-      "carrots": {
-        "price": 10.99,
-        "listedPrice": 10.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Fresh Australian Carrots",
-        "url": "https://panda.sa/en/p/fresh-australian-carrots-19981"
-      },
-      "lemons": {
-        "price": 4.99,
-        "listedPrice": 4.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Fresh Lemon",
-        "url": "https://panda.sa/en/p/fresh-lemon-18725"
       },
       "milk": {
         "price": 7,
@@ -266,14 +202,6 @@
         "name": "Garlic Bulk",
         "url": "https://panda.sa/en/p/garlic-bulk-18708"
       },
-      "capsicum": {
-        "price": 9.99,
-        "listedPrice": 9.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Fresh Green Pepper",
-        "url": "https://panda.sa/en/p/fresh-green-pepper-18742"
-      },
       "eggplant": {
         "price": 5.99,
         "listedPrice": 5.99,
@@ -282,14 +210,6 @@
         "name": "Round Eggplant Pre Pack 1kg",
         "url": "https://panda.sa/en/p/round-eggplant-pre-pack-1kg-156999"
       },
-      "watermelon": {
-        "price": 2.99,
-        "listedPrice": 2.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Local Round Watermelon",
-        "url": "https://panda.sa/en/p/local-round-watermelon-18732"
-      },
       "grapes": {
         "price": 10.99,
         "listedPrice": 10.99,
@@ -297,14 +217,6 @@
         "inStock": true,
         "name": "Grapes Red Seedless",
         "url": "https://panda.sa/en/p/grapes-red-seedless-35290"
-      },
-      "avocado": {
-        "price": 22.99,
-        "listedPrice": 22.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Hass Avocado",
-        "url": "https://panda.sa/en/p/hass-avocado-39786"
       },
       "labneh": {
         "price": 37.13,
@@ -605,32 +517,32 @@
         "url": "https://hungerstation.com/sa-en/hmarket/product/fresh-al-qassim-tomatoes-1kg-11EL83"
       },
       "cucumbers": {
-        "price": 2.61,
-        "listedPrice": 2.61,
+        "price": 5.95,
+        "listedPrice": 5.95,
         "qty": 1,
         "inStock": true,
         "name": "Cucumber 1Kg",
         "url": "https://hungerstation.com/sa-en/hmarket/product/cucumber-1kg-9DQ654"
       },
       "potatoes": {
-        "price": 8.45,
-        "listedPrice": 8.45,
+        "price": 9.95,
+        "listedPrice": 9.95,
         "qty": 1,
         "inStock": true,
         "name": "Potato Local 1Kg",
         "url": "https://hungerstation.com/sa-en/hmarket/product/potato-local-1kg-Q22E4C"
       },
       "onions": {
-        "price": 6.71,
-        "listedPrice": 6.71,
+        "price": 8.95,
+        "listedPrice": 8.95,
         "qty": 1,
         "inStock": true,
         "name": "Red Onion Egypt 1Kg",
         "url": "https://hungerstation.com/sa-en/hmarket/product/red-onion-egypt-1kg-TWD6GI"
       },
       "bananas": {
-        "price": 6.48,
-        "listedPrice": 3.24,
+        "price": 9,
+        "listedPrice": 4.5,
         "qty": 0.5,
         "inStock": true,
         "name": "Sharbatly Banana Cavendish Generic Ecuador Foam 500g",
@@ -645,8 +557,8 @@
         "url": "https://hungerstation.com/sa-en/hmarket/product/red-apple-250g-LG8642"
       },
       "oranges": {
-        "price": 5.19,
-        "listedPrice": 5.19,
+        "price": 8.95,
+        "listedPrice": 8.95,
         "qty": 1,
         "inStock": true,
         "name": "Orange Navel 1Kg",
@@ -885,8 +797,8 @@
         "url": "https://hungerstation.com/sa-en/hmarket/product/mouchoir-value-pack-facial-tissue-10x160-pieces-4V3WK3"
       },
       "capsicum": {
-        "price": 11.92,
-        "listedPrice": 5.96,
+        "price": 15.9,
+        "listedPrice": 7.95,
         "qty": 0.5,
         "inStock": true,
         "name": "Capsicum Green Local 500g",
@@ -1185,8 +1097,74 @@
   "errors": [
     {
       "storeId": "panda",
+      "productId": "tomatoes",
+      "url": "https://panda.sa/en/p/fresh-tomatoes-18705",
+      "error": "no price on page"
+    },
+    {
+      "storeId": "panda",
+      "productId": "cucumbers",
+      "url": "https://panda.sa/en/p/fresh-cucumber-18720",
+      "error": "no price on page"
+    },
+    {
+      "storeId": "panda",
+      "productId": "potatoes",
+      "url": "https://panda.sa/en/p/fresh-potatoes-18748",
+      "error": "no price on page"
+    },
+    {
+      "storeId": "panda",
+      "productId": "onions",
+      "url": "https://panda.sa/en/p/fresh-red-onions-18713",
+      "error": "no price on page"
+    },
+    {
+      "storeId": "panda",
+      "productId": "bananas",
+      "url": "https://panda.sa/en/p/banana-18743",
+      "error": "no price on page"
+    },
+    {
+      "storeId": "panda",
+      "productId": "apples",
+      "url": "https://panda.sa/en/p/red-apple-26806",
+      "error": "no price on page"
+    },
+    {
+      "storeId": "panda",
+      "productId": "carrots",
+      "url": "https://panda.sa/en/p/fresh-australian-carrots-19981",
+      "error": "no price on page"
+    },
+    {
+      "storeId": "panda",
+      "productId": "lemons",
+      "url": "https://panda.sa/en/p/fresh-lemon-18725",
+      "error": "no price on page"
+    },
+    {
+      "storeId": "panda",
       "productId": "laban",
       "url": "https://panda.sa/en/p/almarai-laban-full-fat-bottle-2l-16459",
+      "error": "no price on page"
+    },
+    {
+      "storeId": "panda",
+      "productId": "capsicum",
+      "url": "https://panda.sa/en/p/fresh-green-pepper-18742",
+      "error": "no price on page"
+    },
+    {
+      "storeId": "panda",
+      "productId": "watermelon",
+      "url": "https://panda.sa/en/p/local-round-watermelon-18732",
+      "error": "no price on page"
+    },
+    {
+      "storeId": "panda",
+      "productId": "avocado",
+      "url": "https://panda.sa/en/p/hass-avocado-39786",
       "error": "no price on page"
     },
     {
