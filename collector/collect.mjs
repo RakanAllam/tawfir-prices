@@ -101,6 +101,7 @@ async function main() {
           inStock: offer.inStock,
           name: decode(String(product.name ?? '').trim()),
           url,
+          ...(item.similar ? { similar: true } : {}),
         };
         console.log(`${storeId.padEnd(14)} ${productId.padEnd(15)} ${offer.price.toFixed(2).padStart(7)} SAR  ${offer.inStock ? '' : '(out of stock) '}${out[productId].name}`);
       } catch (e) {
