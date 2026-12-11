@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T16:30:22.386Z",
+  "generatedAt": "2026-12-11T04:29:22.555Z",
   "stores": {
     "panda": {
       "tomatoes": {
@@ -1334,20 +1334,6 @@
           "label": "6 × 170 g"
         }
       },
-      "pd22793": {
-        "price": 16.5,
-        "listedPrice": 16.5,
-        "qty": 1,
-        "inStock": true,
-        "name": "Almarai Full Fat Fresh Milk Bottle 2.85 Liter",
-        "url": "https://panda.sa/en/p/almarai-full-fat-fresh-milk-bottle-2-85-liter-22793",
-        "image": "https://images.todoorstep.com/product/100095088/Ar.jpg?t=1780480064",
-        "size": {
-          "amount": 2.85,
-          "unit": "litre",
-          "label": "2.85 L"
-        }
-      },
       "pd36861": {
         "price": 12,
         "listedPrice": 12,
@@ -1360,20 +1346,6 @@
           "amount": 1.02,
           "unit": "kg",
           "label": "6 × 170 g"
-        }
-      },
-      "pd32954": {
-        "price": 16.5,
-        "listedPrice": 16.5,
-        "qty": 1,
-        "inStock": true,
-        "name": "Almarai Laban Full Fat 2.85L",
-        "url": "https://panda.sa/en/p/almarai-laban-full-fat-2-85l-32954",
-        "image": "https://images.todoorstep.com/product/3905935/Ar.jpg?t=1790854102",
-        "size": {
-          "amount": 2.85,
-          "unit": "litre",
-          "label": "2.85 L"
         }
       },
       "pd33330": {
@@ -1678,20 +1650,6 @@
           "label": "160 g"
         }
       },
-      "pd16489": {
-        "price": 4,
-        "listedPrice": 4,
-        "qty": 1,
-        "inStock": true,
-        "name": "Almarai Breakfast Cream Light 100g",
-        "url": "https://panda.sa/en/p/almarai-breakfast-cream-light-100g-16489",
-        "image": "https://images.todoorstep.com/product/2148260/Ar.jpg?t=1744675200",
-        "size": {
-          "amount": 0.1,
-          "unit": "kg",
-          "label": "100 g"
-        }
-      },
       "pd23016": {
         "price": 14,
         "listedPrice": 14,
@@ -1797,20 +1755,6 @@
           "amount": 0.6,
           "unit": "kg",
           "label": "8 × 75 g"
-        }
-      },
-      "pd22804": {
-        "price": 8.5,
-        "listedPrice": 8.5,
-        "qty": 1,
-        "inStock": true,
-        "name": "Almarai Full Cream Fresh Sour Yogurt Pack 1 Kilo",
-        "url": "https://panda.sa/en/p/almarai-full-cream-fresh-sour-yogurt-pack-1-kilo-22804",
-        "image": "https://images.todoorstep.com/product/100101679/Ar.jpg?t=1780480184",
-        "size": {
-          "amount": 1,
-          "unit": "kg",
-          "label": "1 kg"
         }
       },
       "pd48253": {
@@ -1965,20 +1909,6 @@
           "amount": 1.5,
           "unit": "litre",
           "label": "1.5 L"
-        }
-      },
-      "pd33336": {
-        "price": 2,
-        "listedPrice": 2,
-        "qty": 1,
-        "inStock": true,
-        "name": "Almarai Yogurt Set Mango 150g",
-        "url": "https://panda.sa/en/p/almarai-yogurt-set-mango-150g-33336",
-        "image": "https://images.todoorstep.com/product/100179523/Ar.jpg?t=1780482209",
-        "size": {
-          "amount": 0.15,
-          "unit": "kg",
-          "label": "150 g"
         }
       },
       "pd27908": {
@@ -2713,20 +2643,6 @@
           "label": "4 × 93 ml"
         }
       },
-      "pd24225": {
-        "price": 2,
-        "listedPrice": 2,
-        "qty": 1,
-        "inStock": true,
-        "name": "Nadec Ayran Laban Bottle 180 Ml",
-        "url": "https://panda.sa/en/p/nadec-ayran-laban-bottle-180-ml-24225",
-        "image": "https://images.todoorstep.com/product/100132442/Ar.jpg?t=1780480920",
-        "size": {
-          "amount": 0.18,
-          "unit": "litre",
-          "label": "180 ml"
-        }
-      },
       "pd48236": {
         "price": 23.5,
         "listedPrice": 23.5,
@@ -3005,20 +2921,6 @@
           "amount": 0.33,
           "unit": "litre",
           "label": "330 ml"
-        }
-      },
-      "pd33529": {
-        "price": 6,
-        "listedPrice": 6,
-        "qty": 1,
-        "inStock": true,
-        "name": "Alsafi Laban Full Fat 850Ml",
-        "url": "https://panda.sa/en/p/alsafi-laban-full-fat-850ml-33529",
-        "image": "https://images.todoorstep.com/product/100144934/Ar.jpg?t=1785748663",
-        "size": {
-          "amount": 0.85,
-          "unit": "litre",
-          "label": "850 ml"
         }
       },
       "pd42020": {
@@ -4083,34 +3985,6 @@
           "amount": 0.51,
           "unit": "kg",
           "label": "6 × 85 g"
-        }
-      },
-      "pd161992": {
-        "price": 11.99,
-        "listedPrice": 11.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Almarai Cherry Layered Yogurt Dessert 6×140g",
-        "url": "https://panda.sa/en/p/almarai-cherry-layered-yogurt-dessert-6-140g-161992",
-        "image": "https://images.todoorstep.com/product/198951361/Ar.jpg?t=1781446149",
-        "size": {
-          "amount": 0.84,
-          "unit": "kg",
-          "label": "6 × 140 g"
-        }
-      },
-      "pd161993": {
-        "price": 9.5,
-        "listedPrice": 9.5,
-        "qty": 1,
-        "inStock": true,
-        "name": "Almarai Creme Caramel Dessert 6×100g",
-        "url": "https://panda.sa/en/p/almarai-creme-caramel-dessert-6-100g-161993",
-        "image": "https://images.todoorstep.com/product/198951370/Ar.jpg",
-        "size": {
-          "amount": 0.6,
-          "unit": "kg",
-          "label": "6 × 100 g"
         }
       },
       "pd161994": {
@@ -10342,15 +10216,6 @@
           "label": "500 g"
         }
       },
-      "pd49967": {
-        "price": 15.75,
-        "listedPrice": 15.75,
-        "qty": 1,
-        "inStock": true,
-        "name": "Greek Grillable Cheese",
-        "url": "https://panda.sa/en/p/greek-grillable-cheese-49967",
-        "image": "https://images.todoorstep.com/product/100224280/Ar.jpg?t=1794989725"
-      },
       "pd52202": {
         "price": 30.99,
         "listedPrice": 30.99,
@@ -11569,6 +11434,20 @@
         "name": "Duch Graviera Cheese",
         "url": "https://panda.sa/en/p/duch-graviera-cheese-164722",
         "image": "https://images.todoorstep.com/product/203301807/Ar.jpg"
+      },
+      "pd165240": {
+        "price": 24.99,
+        "listedPrice": 24.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Philadelphia Cream Tub Promo Bundle Light 2x180g",
+        "url": "https://panda.sa/en/p/philadelphia-cream-tub-promo-bundle-light-2x180g-165240",
+        "image": "https://images.todoorstep.com/product/218152875/Ar.jpg",
+        "size": {
+          "amount": 0.36,
+          "unit": "kg",
+          "label": "2 × 180 g"
+        }
       },
       "pd165241": {
         "price": 24.99,
@@ -14962,6 +14841,20 @@
           "amount": 1.5,
           "unit": "litre",
           "label": "1.5 L"
+        }
+      },
+      "pd164874": {
+        "price": 49.99,
+        "listedPrice": 49.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Afia Organic Extra Virgin Tin Olive Oil 1l",
+        "url": "https://panda.sa/en/p/afia-organic-extra-virgin-tin-olive-oil-1l-164874",
+        "image": "https://images.todoorstep.com/product/219852890/Ar.jpg",
+        "size": {
+          "amount": 1,
+          "unit": "litre",
+          "label": "1 L"
         }
       },
       "pd165355": {
@@ -20563,20 +20456,6 @@
           "label": "250 ml"
         }
       },
-      "pd23679": {
-        "price": 11.99,
-        "listedPrice": 11.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "American Garden Caesar Dressing 473ml",
-        "url": "https://panda.sa/en/p/american-garden-caesar-dressing-473ml-23679",
-        "image": "https://images.todoorstep.com/product/3752895/Ar.jpg?t=1744675200",
-        "size": {
-          "amount": 0.473,
-          "unit": "litre",
-          "label": "473 ml"
-        }
-      },
       "pd18303": {
         "price": 21.99,
         "listedPrice": 21.99,
@@ -22971,8 +22850,8 @@
         }
       },
       "pd28050": {
-        "price": 1.99,
-        "listedPrice": 1.99,
+        "price": 2.25,
+        "listedPrice": 2.25,
         "qty": 1,
         "inStock": true,
         "name": "Heinz Tomato Paste 135g",
@@ -38328,6 +38207,20 @@
           "label": "285 g"
         }
       },
+      "pd48741": {
+        "price": 18.99,
+        "listedPrice": 18.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Quanta Adore Dark Chocolate Chips 300g",
+        "url": "https://panda.sa/en/p/quanta-adore-dark-chocolate-chips-300g-48741",
+        "image": "https://images.todoorstep.com/product/100215878/Ar.jpg?t=1780483625",
+        "size": {
+          "amount": 0.3,
+          "unit": "kg",
+          "label": "300 g"
+        }
+      },
       "pd158100": {
         "price": 22.5,
         "listedPrice": 22.5,
@@ -38676,20 +38569,6 @@
           "amount": 0.5,
           "unit": "kg",
           "label": "500 g"
-        }
-      },
-      "pd18670": {
-        "price": 12.99,
-        "listedPrice": 12.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Betty Crocker Strawberry Cake Mix 400g",
-        "url": "https://panda.sa/en/p/betty-crocker-strawberry-cake-mix-400g-18670",
-        "image": "https://images.todoorstep.com/product/171475/Ar.jpg?t=1773224484",
-        "size": {
-          "amount": 0.4,
-          "unit": "kg",
-          "label": "400 g"
         }
       },
       "pd138111": {
@@ -49899,20 +49778,6 @@
           "label": "18 × 125 ml"
         }
       },
-      "pd159367": {
-        "price": 40.99,
-        "listedPrice": 40.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Noug Camel Strawberry Milk 18×125ml",
-        "url": "https://panda.sa/en/p/noug-camel-strawberry-milk-18-125ml-159367",
-        "image": "https://images.todoorstep.com/product/202051906/Ar.jpg",
-        "size": {
-          "amount": 2.25,
-          "unit": "litre",
-          "label": "18 × 125 ml"
-        }
-      },
       "pd159713": {
         "price": 68.5,
         "listedPrice": 68.5,
@@ -50713,20 +50578,6 @@
           "label": "250 g"
         }
       },
-      "pd18688": {
-        "price": 1.99,
-        "listedPrice": 1.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Fresh Local Green Onion (Bunch)",
-        "url": "https://panda.sa/en/p/fresh-local-green-onion-bunch-18688",
-        "image": "https://images.todoorstep.com/product/452010/Ar.jpg?t=1744675200",
-        "size": {
-          "amount": 0.4,
-          "unit": "kg",
-          "label": "400 g"
-        }
-      },
       "pd18719": {
         "price": 2.5,
         "listedPrice": 2.5,
@@ -50735,20 +50586,6 @@
         "name": "Beetroot",
         "url": "https://panda.sa/en/p/beetroot-18719",
         "image": "https://images.todoorstep.com/product/447970/Ar.jpg?t=1744675200"
-      },
-      "pd33091": {
-        "price": 6.99,
-        "listedPrice": 6.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Local Hydro Lollo Bionda Lettuce (Punnet, Approx. 250g)",
-        "url": "https://panda.sa/en/p/local-hydro-lollo-bionda-lettuce-punnet-approx-250g-33091",
-        "image": "https://images.todoorstep.com/product/100193814/Ar.jpg?t=1780482687",
-        "size": {
-          "amount": 0.25,
-          "unit": "kg",
-          "label": "250 g"
-        }
       },
       "pd26817": {
         "price": 4,
@@ -50852,8 +50689,8 @@
         }
       },
       "pd18751": {
-        "price": 14.97,
-        "listedPrice": 14.97,
+        "price": 20.97,
+        "listedPrice": 20.97,
         "qty": 1,
         "inStock": true,
         "name": "Sweet Melon",
@@ -50909,20 +50746,6 @@
           "amount": 0.35,
           "unit": "kg",
           "label": "350 g"
-        }
-      },
-      "pd20031": {
-        "price": 8.99,
-        "listedPrice": 8.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Gala Apples Punnet Approx. 900g–1kg",
-        "url": "https://panda.sa/en/p/gala-apples-punnet-approx-900g-1kg-20031",
-        "image": "https://images.todoorstep.com/product/100108625/Ar.jpg?t=1793776244",
-        "size": {
-          "amount": 1,
-          "unit": "kg",
-          "label": "1 kg"
         }
       },
       "pd18718": {
@@ -52929,20 +52752,6 @@
           "label": "900 g"
         }
       },
-      "pd33193": {
-        "price": 14.99,
-        "listedPrice": 14.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Al Watania Whole Marinated Chicken 600g",
-        "url": "https://panda.sa/en/p/al-watania-whole-marinated-chicken-600g-33193",
-        "image": "https://images.todoorstep.com/product/2142170/Ar.jpg?t=1769694438",
-        "size": {
-          "amount": 0.6,
-          "unit": "kg",
-          "label": "600 g"
-        }
-      },
       "pd27437": {
         "price": 7.99,
         "listedPrice": 7.99,
@@ -53761,20 +53570,6 @@
         "url": "https://panda.sa/en/p/chilled-brazilain-beef-roast-34613",
         "image": "https://images.todoorstep.com/product/100135634/Ar.jpg?t=1789299636"
       },
-      "pd36284": {
-        "price": 15.99,
-        "listedPrice": 15.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Fakieh Chicken Bag 1000g",
-        "url": "https://panda.sa/en/p/fakieh-chicken-bag-1000g-36284",
-        "image": "https://images.todoorstep.com/product/1819600/Ar.jpg?t=1796033068",
-        "size": {
-          "amount": 1,
-          "unit": "kg",
-          "label": "1000 g"
-        }
-      },
       "pd36285": {
         "price": 21.99,
         "listedPrice": 21.99,
@@ -54253,8 +54048,8 @@
         "image": "https://images.todoorstep.com/product/1348520/Ar.jpg?t=1744675200"
       },
       "pd93009": {
-        "price": 15.49,
-        "listedPrice": 15.49,
+        "price": 15.99,
+        "listedPrice": 15.99,
         "qty": 1,
         "inStock": true,
         "name": "Fresh Big Harid Fish",
@@ -54971,20 +54766,6 @@
         "url": "https://panda.sa/en/p/fonte-sub-sandwich-sesame-jumbo-37424",
         "image": "https://images.todoorstep.com/product/3082790/Ar.jpg?t=1780563947"
       },
-      "pd39381": {
-        "price": 6.99,
-        "listedPrice": 6.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Tanour Healthy Barley Bread 6×40g",
-        "url": "https://panda.sa/en/p/tanour-healthy-barley-bread-6-40g-39381",
-        "image": "https://images.todoorstep.com/product/100104801/Ar.jpg?t=1780480268",
-        "size": {
-          "amount": 0.24,
-          "unit": "kg",
-          "label": "6 × 40 g"
-        }
-      },
       "pd23554": {
         "price": 9.2,
         "listedPrice": 9.2,
@@ -55179,20 +54960,6 @@
           "label": "280 g"
         }
       },
-      "pd45608": {
-        "price": 6.25,
-        "listedPrice": 6.25,
-        "qty": 1,
-        "inStock": true,
-        "name": "Almithali Healthy Mini Samoli  Bread 230gm",
-        "url": "https://panda.sa/en/p/almithali-healthy-mini-samoli-bread-230gm-45608",
-        "image": "https://images.todoorstep.com/product/100200773/Ar.jpg?t=1780482945",
-        "size": {
-          "amount": 0.23,
-          "unit": "kg",
-          "label": "230 g"
-        }
-      },
       "pd134126": {
         "price": 4.99,
         "listedPrice": 4.99,
@@ -55335,15 +55102,6 @@
           "unit": "kg",
           "label": "240 g"
         }
-      },
-      "pd21351": {
-        "price": 2.99,
-        "listedPrice": 2.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Fuchsia Sesame Burger Pcs",
-        "url": "https://panda.sa/en/p/fuchsia-sesame-burger-pcs-21351",
-        "image": "https://images.todoorstep.com/product/3403550/Ar.jpg?t=1780563979"
       },
       "pd34086": {
         "price": 9.99,
@@ -55624,20 +55382,6 @@
           "label": "260 g"
         }
       },
-      "pd45607": {
-        "price": 6.25,
-        "listedPrice": 6.25,
-        "qty": 1,
-        "inStock": true,
-        "name": "Almithali Healthy Samoli Bread 300gm",
-        "url": "https://panda.sa/en/p/almithali-healthy-samoli-bread-300gm-45607",
-        "image": "https://images.todoorstep.com/product/100200771/Ar.jpg?t=1780483020",
-        "size": {
-          "amount": 0.3,
-          "unit": "kg",
-          "label": "300 g"
-        }
-      },
       "pd159550": {
         "price": 14.99,
         "listedPrice": 14.99,
@@ -55681,8 +55425,8 @@
         }
       },
       "pd161669": {
-        "price": 16.99,
-        "listedPrice": 16.99,
+        "price": 18.99,
+        "listedPrice": 18.99,
         "qty": 1,
         "inStock": true,
         "name": "Dulcesol Crustless Whole Wheat Toast 450g",
@@ -57137,20 +56881,6 @@
           "label": "6 × 40 g"
         }
       },
-      "pd131886": {
-        "price": 3,
-        "listedPrice": 3,
-        "qty": 1,
-        "inStock": true,
-        "name": "7Days Mini Croissant Chocolate 99g",
-        "url": "https://panda.sa/en/p/7days-mini-croissant-chocolate-99g-131886",
-        "image": "https://images.todoorstep.com/product/100253146/Ar.jpg?t=1780484914",
-        "size": {
-          "amount": 0.099,
-          "unit": "kg",
-          "label": "99 g"
-        }
-      },
       "pd38980": {
         "price": 2.03,
         "listedPrice": 2.03,
@@ -57420,20 +57150,6 @@
           "label": "5 × 35 g"
         }
       },
-      "pd27465": {
-        "price": 3,
-        "listedPrice": 3,
-        "qty": 1,
-        "inStock": true,
-        "name": "Lusine Pizza Puff 94g",
-        "url": "https://panda.sa/en/p/lusine-pizza-puff-94g-27465",
-        "image": "https://images.todoorstep.com/product/100143010/Ar.jpg?t=1780481222",
-        "size": {
-          "amount": 0.094,
-          "unit": "kg",
-          "label": "94 g"
-        }
-      },
       "pd151690": {
         "price": 2,
         "listedPrice": 2,
@@ -57590,20 +57306,6 @@
           "amount": 0.035,
           "unit": "kg",
           "label": "35 g"
-        }
-      },
-      "pd15782": {
-        "price": 2.03,
-        "listedPrice": 2.03,
-        "qty": 1,
-        "inStock": true,
-        "name": "7 Days Croissant Vanilla+Cocoa 55G",
-        "url": "https://panda.sa/en/p/7-days-croissant-vanilla-cocoa-55g-15782",
-        "image": "https://images.todoorstep.com/product/3556170/Ar.jpg?t=1744675200",
-        "size": {
-          "amount": 0.055,
-          "unit": "kg",
-          "label": "55 g"
         }
       },
       "pd15785": {
@@ -57938,8 +57640,8 @@
         }
       },
       "pd161679": {
-        "price": 14.99,
-        "listedPrice": 14.99,
+        "price": 16.99,
+        "listedPrice": 16.99,
         "qty": 1,
         "inStock": true,
         "name": "Dulcesol Mini Croissants 270g",
@@ -58656,20 +58358,6 @@
           "label": "200 g"
         }
       },
-      "pd52574": {
-        "price": 11.99,
-        "listedPrice": 11.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Al Fakherat Dates Cake 12x350g",
-        "url": "https://panda.sa/en/p/al-fakherat-dates-cake-12x350g-52574",
-        "image": "https://images.todoorstep.com/product/100246581/Ar.jpg?t=1780484616",
-        "size": {
-          "amount": 4.2,
-          "unit": "kg",
-          "label": "12 × 350 g"
-        }
-      },
       "pd15908": {
         "price": 17.5,
         "listedPrice": 17.5,
@@ -58696,6 +58384,20 @@
           "amount": 0.3,
           "unit": "kg",
           "label": "300 g"
+        }
+      },
+      "pd140203": {
+        "price": 11.5,
+        "listedPrice": 11.5,
+        "qty": 1,
+        "inStock": true,
+        "name": "Aloumara Pearl Sugar Waffle 5X35gm",
+        "url": "https://panda.sa/en/p/aloumara-pearl-sugar-waffle-5x35gm-140203",
+        "image": "https://images.todoorstep.com/product/147650403/Ar.jpg?t=1744675200",
+        "size": {
+          "amount": 0.175,
+          "unit": "kg",
+          "label": "5 × 35 g"
         }
       },
       "pd25886": {
@@ -60295,20 +59997,6 @@
           "amount": 0.42,
           "unit": "kg",
           "label": "12 × 35 g"
-        }
-      },
-      "pd138250": {
-        "price": 8.99,
-        "listedPrice": 8.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Luppo Dream Bar Caramel 5x30g",
-        "url": "https://panda.sa/en/p/luppo-dream-bar-caramel-5x30g-138250",
-        "image": "https://images.todoorstep.com/product/162550064/Ar.jpg?t=1796032030",
-        "size": {
-          "amount": 0.15,
-          "unit": "kg",
-          "label": "5 × 30 g"
         }
       },
       "pd138251": {
@@ -64826,6 +64514,34 @@
           "label": "6 × 330 ml"
         }
       },
+      "pd160029": {
+        "price": 30,
+        "listedPrice": 30,
+        "qty": 1,
+        "inStock": true,
+        "name": "Mountain Dew Zero 12x330ml",
+        "url": "https://panda.sa/en/p/mountain-dew-zero-12x330ml-160029",
+        "image": "https://images.todoorstep.com/product/213202280/Ar.jpg",
+        "size": {
+          "amount": 3.96,
+          "unit": "litre",
+          "label": "12 × 330 ml"
+        }
+      },
+      "pd160030": {
+        "price": 60,
+        "listedPrice": 60,
+        "qty": 1,
+        "inStock": true,
+        "name": "Mountain Dew Zero 24x330ml",
+        "url": "https://panda.sa/en/p/mountain-dew-zero-24x330ml-160030",
+        "image": "https://images.todoorstep.com/product/213202301/Ar.jpg",
+        "size": {
+          "amount": 7.92,
+          "unit": "litre",
+          "label": "24 × 330 ml"
+        }
+      },
       "pd160031": {
         "price": 2.5,
         "listedPrice": 2.5,
@@ -64838,6 +64554,20 @@
           "amount": 0.33,
           "unit": "litre",
           "label": "330 ml"
+        }
+      },
+      "pd160032": {
+        "price": 12.99,
+        "listedPrice": 12.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Mountain Dew Zero 6x330ml",
+        "url": "https://panda.sa/en/p/mountain-dew-zero-6x330ml-160032",
+        "image": "https://images.todoorstep.com/product/213202298/Ar.jpg",
+        "size": {
+          "amount": 1.98,
+          "unit": "litre",
+          "label": "6 × 330 ml"
         }
       },
       "pd160033": {
@@ -64952,6 +64682,20 @@
           "label": "395 ml"
         }
       },
+      "pd161577": {
+        "price": 2,
+        "listedPrice": 2,
+        "qty": 1,
+        "inStock": true,
+        "name": "Pepsi Zero 245ml",
+        "url": "https://panda.sa/en/p/pepsi-zero-245ml-161577",
+        "image": "https://images.todoorstep.com/product/215652217/Ar.jpg",
+        "size": {
+          "amount": 0.245,
+          "unit": "litre",
+          "label": "245 ml"
+        }
+      },
       "pd161578": {
         "price": 2.5,
         "listedPrice": 2.5,
@@ -65048,6 +64792,20 @@
           "amount": 5.88,
           "unit": "litre",
           "label": "24 × 245 ml"
+        }
+      },
+      "pd161587": {
+        "price": 9.99,
+        "listedPrice": 9.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Pepsi Zero 6x245ml",
+        "url": "https://panda.sa/en/p/pepsi-zero-6x245ml-161587",
+        "image": "https://images.todoorstep.com/product/215652313/Ar.jpg",
+        "size": {
+          "amount": 1.47,
+          "unit": "litre",
+          "label": "6 × 245 ml"
         }
       },
       "pd161588": {
@@ -68380,20 +68138,6 @@
           "amount": 0.18,
           "unit": "litre",
           "label": "180 ml"
-        }
-      },
-      "pd132862": {
-        "price": 3.25,
-        "listedPrice": 3.25,
-        "qty": 1,
-        "inStock": true,
-        "name": "Almarai Juice Mix Pomegranate 300Ml",
-        "url": "https://panda.sa/en/p/almarai-juice-mix-pomegranate-300ml-132862",
-        "image": "https://images.todoorstep.com/product/100251036/Ar.jpg?t=1780484686",
-        "size": {
-          "amount": 0.3,
-          "unit": "litre",
-          "label": "300 ml"
         }
       },
       "pd40445": {
@@ -76445,6 +76189,20 @@
           "label": "5 × 12 g"
         }
       },
+      "pd164905": {
+        "price": 16.99,
+        "listedPrice": 16.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Bunna Ufo Drip Bags Coffee Colombian 5x12g",
+        "url": "https://panda.sa/en/p/bunna-ufo-drip-bags-coffee-colombian-5x12g-164905",
+        "image": "https://images.todoorstep.com/product/220453108/Ar.jpg",
+        "size": {
+          "amount": 0.06,
+          "unit": "kg",
+          "label": "5 × 12 g"
+        }
+      },
       "pd164915": {
         "price": 56.99,
         "listedPrice": 56.99,
@@ -76571,6 +76329,48 @@
           "label": "250 g"
         }
       },
+      "pd165173": {
+        "price": 21.99,
+        "listedPrice": 21.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Dunkin' Rise N Shine 10 Capsules",
+        "url": "https://panda.sa/en/p/dunkin-rise-n-shine-10-capsules-165173",
+        "image": "https://images.todoorstep.com/product/219202192/Ar.jpg",
+        "size": {
+          "amount": 0.052,
+          "unit": "kg",
+          "label": "52 g"
+        }
+      },
+      "pd165174": {
+        "price": 21.99,
+        "listedPrice": 21.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Dunkin' Dark Roast 10 Capsules",
+        "url": "https://panda.sa/en/p/dunkin-dark-roast-10-capsules-165174",
+        "image": "https://images.todoorstep.com/product/219202205/Ar.jpg",
+        "size": {
+          "amount": 0.052,
+          "unit": "kg",
+          "label": "52 g"
+        }
+      },
+      "pd165175": {
+        "price": 21.99,
+        "listedPrice": 21.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Dunkin' Original Blend 10 Capsules",
+        "url": "https://panda.sa/en/p/dunkin-original-blend-10-capsules-165175",
+        "image": "https://images.todoorstep.com/product/219202213/Ar.jpg",
+        "size": {
+          "amount": 0.052,
+          "unit": "kg",
+          "label": "52 g"
+        }
+      },
       "pd165176": {
         "price": 21.99,
         "listedPrice": 21.99,
@@ -76579,6 +76379,20 @@
         "name": "Dunkin' Vanilla 10 Capsules",
         "url": "https://panda.sa/en/p/dunkin-vanilla-10-capsules-165176",
         "image": "https://images.todoorstep.com/product/219202221/Ar.jpg",
+        "size": {
+          "amount": 0.052,
+          "unit": "kg",
+          "label": "52 g"
+        }
+      },
+      "pd165177": {
+        "price": 21.99,
+        "listedPrice": 21.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Dunkin' Brazil Blend 10 Capsules",
+        "url": "https://panda.sa/en/p/dunkin-brazil-blend-10-capsules-165177",
+        "image": "https://images.todoorstep.com/product/219202230/Ar.jpg",
         "size": {
           "amount": 0.052,
           "unit": "kg",
@@ -86231,15 +86045,6 @@
         "url": "https://panda.sa/en/p/city-facial-tissue-refill-10-150pcs-32252",
         "image": "https://images.todoorstep.com/product/100150880/Ar.jpg?t=1780481471"
       },
-      "pd51273": {
-        "price": 118.99,
-        "listedPrice": 118.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Panda Facial Tissue Refill 5x10x200pcs (Case)",
-        "url": "https://panda.sa/en/p/panda-facial-tissue-refill-5x10x200pcs-case-51273",
-        "image": "https://images.todoorstep.com/product/999812320/Ar.jpg?t=1784556042"
-      },
       "pd32625": {
         "price": 34.99,
         "listedPrice": 34.99,
@@ -87100,15 +86905,6 @@
         "url": "https://panda.sa/en/p/fine-toilet-paper-comfort-32pcs-145860",
         "image": "https://images.todoorstep.com/product/163250143/Ar.jpg?t=1788164442"
       },
-      "pd33924": {
-        "price": 4.99,
-        "listedPrice": 4.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Plastinet Plastic Plate Rectangular 1/2Inch 50Pcs",
-        "url": "https://panda.sa/en/p/plastinet-plastic-plate-rectangular-1-2inch-50pcs-33924",
-        "image": "https://images.todoorstep.com/product/100169816/Ar.jpg?t=1786882086"
-      },
       "pd36144": {
         "price": 9.99,
         "listedPrice": 9.99,
@@ -87118,14 +86914,55 @@
         "url": "https://panda.sa/en/p/plastinet-aluminum-tray-oval-medium-850-3pcs-36144",
         "image": "https://images.todoorstep.com/product/1562425/Ar.jpg?t=1786882068"
       },
-      "pd33921": {
-        "price": 13.99,
-        "listedPrice": 13.99,
+      "pd38478": {
+        "price": 6.99,
+        "listedPrice": 6.99,
         "qty": 1,
         "inStock": true,
-        "name": "Plastinet Plastic Plate Rectangular 3Inch 50Pcs",
-        "url": "https://panda.sa/en/p/plastinet-plastic-plate-rectangular-3inch-50pcs-33921",
-        "image": "https://images.todoorstep.com/product/100169824/Ar.jpg?t=1786882080"
+        "name": "U-Do Durable Glove Small 2Pcs",
+        "url": "https://panda.sa/en/p/u-do-durable-glove-small-2pcs-38478",
+        "image": "https://images.todoorstep.com/product/3631595/Ar.jpg?t=1786882076"
+      },
+      "pd42722": {
+        "price": 20.99,
+        "listedPrice": 20.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Plastinet Plastic Plate Round 26Cm 50Pcs",
+        "url": "https://panda.sa/en/p/plastinet-plastic-plate-round-26cm-50pcs-42722",
+        "image": "https://images.todoorstep.com/product/100169840/Ar.jpg?t=1786882077"
+      },
+      "pd116972": {
+        "price": 20.99,
+        "listedPrice": 20.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Plastinet Plastic Plate Rectangular 4Inch 50Pcs",
+        "url": "https://panda.sa/en/p/plastinet-plastic-plate-rectangular-4inch-50pcs-116972",
+        "image": "https://images.todoorstep.com/product/100169826/Ar.jpg?t=1786882077"
+      },
+      "pd140602": {
+        "price": 17.99,
+        "listedPrice": 17.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Hala Trash Bag 5G 96 Bags",
+        "url": "https://panda.sa/en/p/hala-trash-bag-5g-96-bags-140602",
+        "image": "https://images.todoorstep.com/product/144950574/Ar.jpg?t=1786882082",
+        "size": {
+          "amount": 0.005,
+          "unit": "kg",
+          "label": "5 g"
+        }
+      },
+      "pd142281": {
+        "price": 16.99,
+        "listedPrice": 16.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Shiraa Table Cover Folded High Thickness 100X110Cm 30Pcs",
+        "url": "https://panda.sa/en/p/shiraa-table-cover-folded-high-thickness-100x110cm-30pcs-142281",
+        "image": "https://images.todoorstep.com/product/137350079/Ar.jpg?t=1786882081"
       },
       "pd33930": {
         "price": 6.99,
@@ -95204,6 +95041,20 @@
           "label": "90 g"
         }
       },
+      "pd25385": {
+        "price": 7.5,
+        "listedPrice": 7.5,
+        "qty": 1,
+        "inStock": true,
+        "name": "Godiva Milk Chocolate Caramel Bar 32g",
+        "url": "https://panda.sa/en/p/godiva-milk-chocolate-caramel-bar-32g-25385",
+        "image": "https://images.todoorstep.com/product/100129887/Ar.jpg?t=1787573767",
+        "size": {
+          "amount": 0.032,
+          "unit": "kg",
+          "label": "32 g"
+        }
+      },
       "pd36989": {
         "price": 99.99,
         "listedPrice": 99.99,
@@ -95401,8 +95252,8 @@
         }
       },
       "pd139102": {
-        "price": 4.25,
-        "listedPrice": 4.25,
+        "price": 3.5,
+        "listedPrice": 3.5,
         "qty": 1,
         "inStock": true,
         "name": "Ozmo Cream 35g",
@@ -96000,6 +95851,62 @@
           "amount": 0.07,
           "unit": "kg",
           "label": "70 g"
+        }
+      },
+      "pd165233": {
+        "price": 18.99,
+        "listedPrice": 18.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Toblerone Crunchy Almonds Chocolate 100g",
+        "url": "https://panda.sa/en/p/toblerone-crunchy-almonds-chocolate-100g-165233",
+        "image": "https://images.todoorstep.com/product/214853121/Ar.jpg",
+        "size": {
+          "amount": 0.1,
+          "unit": "kg",
+          "label": "100 g"
+        }
+      },
+      "pd165234": {
+        "price": 65,
+        "listedPrice": 65,
+        "qty": 1,
+        "inStock": true,
+        "name": "Toblerone Milk Chocolate 340g",
+        "url": "https://panda.sa/en/p/toblerone-milk-chocolate-340g-165234",
+        "image": "https://images.todoorstep.com/product/214853130/Ar.jpg",
+        "size": {
+          "amount": 0.34,
+          "unit": "kg",
+          "label": "340 g"
+        }
+      },
+      "pd165239": {
+        "price": 9.99,
+        "listedPrice": 9.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Cadburay Selection 80g",
+        "url": "https://panda.sa/en/p/cadburay-selection-80g-165239",
+        "image": "https://images.todoorstep.com/product/217952361/Ar.jpg",
+        "size": {
+          "amount": 0.08,
+          "unit": "kg",
+          "label": "80 g"
+        }
+      },
+      "pd165277": {
+        "price": 9.99,
+        "listedPrice": 9.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Roshen Cracker With Milk-Vanilla Filling 190g",
+        "url": "https://panda.sa/en/p/roshen-cracker-with-milk-vanilla-filling-190g-165277",
+        "image": "https://images.todoorstep.com/product/218353204/Ar.jpg",
+        "size": {
+          "amount": 0.19,
+          "unit": "kg",
+          "label": "190 g"
         }
       },
       "pd165286": {
@@ -99278,6 +99185,34 @@
           "label": "56 g"
         }
       },
+      "pd162401": {
+        "price": 9.5,
+        "listedPrice": 9.5,
+        "qty": 1,
+        "inStock": true,
+        "name": "XL Twister Honey BBQ Chips 150g",
+        "url": "https://panda.sa/en/p/xl-twister-honey-bbq-chips-150g-162401",
+        "image": "https://images.todoorstep.com/product/192402345/Ar.jpg?t=1787576609",
+        "size": {
+          "amount": 0.15,
+          "unit": "kg",
+          "label": "150 g"
+        }
+      },
+      "pd162406": {
+        "price": 9.5,
+        "listedPrice": 9.5,
+        "qty": 1,
+        "inStock": true,
+        "name": "XL Twister Himalayan Salt Chips 150g",
+        "url": "https://panda.sa/en/p/xl-twister-himalayan-salt-chips-150g-162406",
+        "image": "https://images.todoorstep.com/product/192402425/Ar.jpg?t=1787576640",
+        "size": {
+          "amount": 0.15,
+          "unit": "kg",
+          "label": "150 g"
+        }
+      },
       "pd162409": {
         "price": 11,
         "listedPrice": 11,
@@ -99376,6 +99311,62 @@
           "label": "12 × 25 g"
         }
       },
+      "pd164838": {
+        "price": 8.99,
+        "listedPrice": 8.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Lays Chilli Party Pack 240g",
+        "url": "https://panda.sa/en/p/lays-chilli-party-pack-240g-164838",
+        "image": "https://images.todoorstep.com/product/220352702/Ar.jpg",
+        "size": {
+          "amount": 0.24,
+          "unit": "kg",
+          "label": "240 g"
+        }
+      },
+      "pd164839": {
+        "price": 8.99,
+        "listedPrice": 8.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Lays Cheese Party Pack 240g",
+        "url": "https://panda.sa/en/p/lays-cheese-party-pack-240g-164839",
+        "image": "https://images.todoorstep.com/product/220352711/Ar.jpg",
+        "size": {
+          "amount": 0.24,
+          "unit": "kg",
+          "label": "240 g"
+        }
+      },
+      "pd164840": {
+        "price": 8.99,
+        "listedPrice": 8.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Lays Ketchup Party Pack 240g",
+        "url": "https://panda.sa/en/p/lays-ketchup-party-pack-240g-164840",
+        "image": "https://images.todoorstep.com/product/220352729/Ar.jpg",
+        "size": {
+          "amount": 0.24,
+          "unit": "kg",
+          "label": "240 g"
+        }
+      },
+      "pd164841": {
+        "price": 8.25,
+        "listedPrice": 8.25,
+        "qty": 1,
+        "inStock": true,
+        "name": "Tasali Spicy Pickled Lemon 180g",
+        "url": "https://panda.sa/en/p/tasali-spicy-pickled-lemon-180g-164841",
+        "image": "https://images.todoorstep.com/product/221353395/Ar.jpg",
+        "size": {
+          "amount": 0.18,
+          "unit": "kg",
+          "label": "180 g"
+        }
+      },
       "pd164843": {
         "price": 8.25,
         "listedPrice": 8.25,
@@ -99412,6 +99403,20 @@
         "name": "Takis Blue Heat Bag 92.3g",
         "url": "https://panda.sa/en/p/takis-blue-heat-bag-92-3g-164967",
         "image": "https://images.todoorstep.com/product/220903658/Ar.jpg",
+        "size": {
+          "amount": 0.092,
+          "unit": "kg",
+          "label": "92.3 g"
+        }
+      },
+      "pd164968": {
+        "price": 21.99,
+        "listedPrice": 21.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Takis Fuego Bag 92.3g",
+        "url": "https://panda.sa/en/p/takis-fuego-bag-92-3g-164968",
+        "image": "https://images.todoorstep.com/product/220903674/Ar.jpg",
         "size": {
           "amount": 0.092,
           "unit": "kg",
@@ -99460,6 +99465,62 @@
           "label": "50 g"
         }
       },
+      "pd165004": {
+        "price": 7.99,
+        "listedPrice": 7.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Mr.Tito Mini Puffs Chili & Lemon 14x12g",
+        "url": "https://panda.sa/en/p/mr-tito-mini-puffs-chili-and-lemon-14x12g-165004",
+        "image": "https://images.todoorstep.com/product/220952898/Ar.jpg",
+        "size": {
+          "amount": 0.168,
+          "unit": "kg",
+          "label": "14 × 12 g"
+        }
+      },
+      "pd165005": {
+        "price": 7.99,
+        "listedPrice": 7.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Mr.Tito Mini Puffs Bbq 14x12g",
+        "url": "https://panda.sa/en/p/mr-tito-mini-puffs-bbq-14x12g-165005",
+        "image": "https://images.todoorstep.com/product/220952901/Ar.jpg",
+        "size": {
+          "amount": 0.168,
+          "unit": "kg",
+          "label": "14 × 12 g"
+        }
+      },
+      "pd165007": {
+        "price": 7.99,
+        "listedPrice": 7.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Mr.Tito Corn Puffs With Ketchup Flavor 10x18g",
+        "url": "https://panda.sa/en/p/mr-tito-corn-puffs-with-ketchup-flavor-10x18g-165007",
+        "image": "https://images.todoorstep.com/product/220952935/Ar.jpg",
+        "size": {
+          "amount": 0.18,
+          "unit": "kg",
+          "label": "10 × 18 g"
+        }
+      },
+      "pd165009": {
+        "price": 7.99,
+        "listedPrice": 7.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Mr.Tito Corn Puffs Pizza Flavor 10x18g",
+        "url": "https://panda.sa/en/p/mr-tito-corn-puffs-pizza-flavor-10x18g-165009",
+        "image": "https://images.todoorstep.com/product/220952951/Ar.jpg",
+        "size": {
+          "amount": 0.18,
+          "unit": "kg",
+          "label": "10 × 18 g"
+        }
+      },
       "pd165010": {
         "price": 7.99,
         "listedPrice": 7.99,
@@ -99500,6 +99561,104 @@
           "amount": 0.163,
           "unit": "kg",
           "label": "163 g"
+        }
+      },
+      "pd165089": {
+        "price": 3.33,
+        "listedPrice": 3.33,
+        "qty": 1,
+        "inStock": true,
+        "name": "Deemah Cruxx Habanero & Lime 75g",
+        "url": "https://panda.sa/en/p/deemah-cruxx-habanero-and-lime-75g-165089",
+        "image": "https://images.todoorstep.com/product/220204144/Ar.jpg",
+        "size": {
+          "amount": 0.075,
+          "unit": "kg",
+          "label": "75 g"
+        }
+      },
+      "pd165090": {
+        "price": 3.33,
+        "listedPrice": 3.33,
+        "qty": 1,
+        "inStock": true,
+        "name": "Deemah Cruxx Chili 75g",
+        "url": "https://panda.sa/en/p/deemah-cruxx-chili-75g-165090",
+        "image": "https://images.todoorstep.com/product/220204152/Ar.jpg",
+        "size": {
+          "amount": 0.075,
+          "unit": "kg",
+          "label": "75 g"
+        }
+      },
+      "pd165092": {
+        "price": 3.33,
+        "listedPrice": 3.33,
+        "qty": 1,
+        "inStock": true,
+        "name": "Deemah Cruxx Labneh & Herbs 75g",
+        "url": "https://panda.sa/en/p/deemah-cruxx-labneh-and-herbs-75g-165092",
+        "image": "https://images.todoorstep.com/product/220204179/Ar.jpg",
+        "size": {
+          "amount": 0.075,
+          "unit": "kg",
+          "label": "75 g"
+        }
+      },
+      "pd165093": {
+        "price": 3.33,
+        "listedPrice": 3.33,
+        "qty": 1,
+        "inStock": true,
+        "name": "Deemah Cruxx Spicy Ketchup 75g",
+        "url": "https://panda.sa/en/p/deemah-cruxx-spicy-ketchup-75g-165093",
+        "image": "https://images.todoorstep.com/product/220204187/Ar.jpg",
+        "size": {
+          "amount": 0.075,
+          "unit": "kg",
+          "label": "75 g"
+        }
+      },
+      "pd165094": {
+        "price": 3.33,
+        "listedPrice": 3.33,
+        "qty": 1,
+        "inStock": true,
+        "name": "Deemah Cruxx Daqoos 75g",
+        "url": "https://panda.sa/en/p/deemah-cruxx-daqoos-75g-165094",
+        "image": "https://images.todoorstep.com/product/220204195/Ar.jpg",
+        "size": {
+          "amount": 0.075,
+          "unit": "kg",
+          "label": "75 g"
+        }
+      },
+      "pd165186": {
+        "price": 6.99,
+        "listedPrice": 6.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Bugles Nacho Cheese Flavor 75g",
+        "url": "https://panda.sa/en/p/bugles-nacho-cheese-flavor-75g-165186",
+        "image": "https://images.todoorstep.com/product/217702142/Ar.jpg",
+        "size": {
+          "amount": 0.075,
+          "unit": "kg",
+          "label": "75 g"
+        }
+      },
+      "pd165187": {
+        "price": 6.99,
+        "listedPrice": 6.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Bugles Smokin Barbeque Flavor 75g",
+        "url": "https://panda.sa/en/p/bugles-smokin-barbeque-flavor-75g-165187",
+        "image": "https://images.todoorstep.com/product/217702151/Ar.jpg",
+        "size": {
+          "amount": 0.075,
+          "unit": "kg",
+          "label": "75 g"
         }
       },
       "pd165295": {
@@ -102078,6 +102237,20 @@
           "label": "16 g"
         }
       },
+      "pd139932": {
+        "price": 1.25,
+        "listedPrice": 1.25,
+        "qty": 1,
+        "inStock": true,
+        "name": "Ulker Cinnamon Tea Biscuits 70g",
+        "url": "https://panda.sa/en/p/ulker-cinnamon-tea-biscuits-70g-139932",
+        "image": "https://images.todoorstep.com/product/149650052/Ar.jpg?t=1787575568",
+        "size": {
+          "amount": 0.07,
+          "unit": "kg",
+          "label": "70 g"
+        }
+      },
       "pd128534": {
         "price": 8.75,
         "listedPrice": 8.75,
@@ -103311,8 +103484,8 @@
         }
       },
       "pd21876": {
-        "price": 3.25,
-        "listedPrice": 3.25,
+        "price": 2.99,
+        "listedPrice": 2.99,
         "qty": 1,
         "inStock": true,
         "name": "Amada Star Milk Chocolate 82g",
@@ -103786,6 +103959,20 @@
           "label": "30 g"
         }
       },
+      "pd62140": {
+        "price": 4.5,
+        "listedPrice": 4.5,
+        "qty": 1,
+        "inStock": true,
+        "name": "Meiji Yan Yan Chocolate Flavour 50g",
+        "url": "https://panda.sa/en/p/meiji-yan-yan-chocolate-flavour-50g-62140",
+        "image": "https://images.todoorstep.com/product/2495875/Ar.jpg?t=1795431021",
+        "size": {
+          "amount": 0.05,
+          "unit": "kg",
+          "label": "50 g"
+        }
+      },
       "pd105105": {
         "price": 3.5,
         "listedPrice": 3.5,
@@ -103927,8 +104114,8 @@
         }
       },
       "pd139475": {
-        "price": 12.99,
-        "listedPrice": 12.99,
+        "price": 12.5,
+        "listedPrice": 12.5,
         "qty": 1,
         "inStock": true,
         "name": "Amada More Coconut 100g",
@@ -103938,20 +104125,6 @@
           "amount": 0.1,
           "unit": "kg",
           "label": "100 g"
-        }
-      },
-      "pd139478": {
-        "price": 9.99,
-        "listedPrice": 9.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Coffe Joy Biscuit Family 312g",
-        "url": "https://panda.sa/en/p/coffe-joy-biscuit-family-312g-139478",
-        "image": "https://images.todoorstep.com/product/153100686/Ar.jpg?t=1796032118",
-        "size": {
-          "amount": 0.312,
-          "unit": "kg",
-          "label": "312 g"
         }
       },
       "pd139930": {
@@ -103966,6 +104139,20 @@
           "amount": 0.432,
           "unit": "kg",
           "label": "24 × 18 g"
+        }
+      },
+      "pd139935": {
+        "price": 34.99,
+        "listedPrice": 34.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Meiji Hello Panda Chocolate 360g",
+        "url": "https://panda.sa/en/p/meiji-hello-panda-chocolate-360g-139935",
+        "image": "https://images.todoorstep.com/product/149650116/Ar.jpg?t=1796032136",
+        "size": {
+          "amount": 0.36,
+          "unit": "kg",
+          "label": "360 g"
         }
       },
       "pd139959": {
@@ -104092,6 +104279,20 @@
           "amount": 0.15,
           "unit": "kg",
           "label": "150 g"
+        }
+      },
+      "pd150324": {
+        "price": 3.99,
+        "listedPrice": 3.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Roshen Wafers Hazelnut 72g",
+        "url": "https://panda.sa/en/p/roshen-wafers-hazelnut-72g-150324",
+        "image": "https://images.todoorstep.com/product/161150641/Ar.jpg?t=1796032053",
+        "size": {
+          "amount": 0.072,
+          "unit": "kg",
+          "label": "72 g"
         }
       },
       "pd151258": {
@@ -104430,6 +104631,20 @@
           "label": "380 g"
         }
       },
+      "pd164170": {
+        "price": 4.5,
+        "listedPrice": 4.5,
+        "qty": 1,
+        "inStock": true,
+        "name": "Oreo Chocolate Pistachio 34 gm",
+        "url": "https://panda.sa/en/p/oreo-chocolate-pistachio-34-gm-164170",
+        "image": "https://images.todoorstep.com/product/219852902/Ar.jpg",
+        "size": {
+          "amount": 0.034,
+          "unit": "kg",
+          "label": "34 g"
+        }
+      },
       "pd164171": {
         "price": 39.99,
         "listedPrice": 39.99,
@@ -104500,6 +104715,20 @@
           "label": "100 g"
         }
       },
+      "pd164733": {
+        "price": 16.99,
+        "listedPrice": 16.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Bitecone Mini Cone Filled With Hazelnut And Chocolate 100g",
+        "url": "https://panda.sa/en/p/bitecone-mini-cone-filled-with-hazelnut-and-chocolate-100g-164733",
+        "image": "https://images.todoorstep.com/product/213851976/Ar.jpg?t=1796749149",
+        "size": {
+          "amount": 0.1,
+          "unit": "kg",
+          "label": "100 g"
+        }
+      },
       "pd164800": {
         "price": 1.5,
         "listedPrice": 1.5,
@@ -104514,6 +104743,20 @@
           "label": "39.5 g"
         }
       },
+      "pd164921": {
+        "price": 4.25,
+        "listedPrice": 4.25,
+        "qty": 1,
+        "inStock": true,
+        "name": "Eti Darelo Milk Wafer 50g",
+        "url": "https://panda.sa/en/p/eti-darelo-milk-wafer-50g-164921",
+        "image": "https://images.todoorstep.com/product/213602443/Ar.jpg",
+        "size": {
+          "amount": 0.05,
+          "unit": "kg",
+          "label": "50 g"
+        }
+      },
       "pd165043": {
         "price": 1.5,
         "listedPrice": 1.5,
@@ -104526,6 +104769,48 @@
           "amount": 0.038,
           "unit": "kg",
           "label": "38 g"
+        }
+      },
+      "pd165046": {
+        "price": 1.66,
+        "listedPrice": 1.66,
+        "qty": 1,
+        "inStock": true,
+        "name": "Roshen Roshetto Peanut Wafer Bars With Peanut Filling In Cocoa Compound Coating 34g",
+        "url": "https://panda.sa/en/p/roshen-roshetto-peanut-wafer-bars-with-peanut-filling-in-cocoa-compound-coating-34g-165046",
+        "image": "https://images.todoorstep.com/product/211702096/Ar.jpg",
+        "size": {
+          "amount": 0.034,
+          "unit": "kg",
+          "label": "34 g"
+        }
+      },
+      "pd165047": {
+        "price": 14.99,
+        "listedPrice": 14.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Roshen Johnny Krocker Choco Wafers With Chocolate Flavoured Cream In Chocolate 350g",
+        "url": "https://panda.sa/en/p/roshen-johnny-krocker-choco-wafers-with-chocolate-flavoured-cream-in-chocolate-350g-165047",
+        "image": "https://images.todoorstep.com/product/211702117/Ar.jpg",
+        "size": {
+          "amount": 0.35,
+          "unit": "kg",
+          "label": "350 g"
+        }
+      },
+      "pd165048": {
+        "price": 14.99,
+        "listedPrice": 14.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Roshen Johnny Krocker Milk Wafers With Milky Cream In Chocolate 350g",
+        "url": "https://panda.sa/en/p/roshen-johnny-krocker-milk-wafers-with-milky-cream-in-chocolate-350g-165048",
+        "image": "https://images.todoorstep.com/product/211702125/Ar.jpg",
+        "size": {
+          "amount": 0.35,
+          "unit": "kg",
+          "label": "350 g"
         }
       },
       "pd165086": {
@@ -104554,6 +104839,20 @@
           "amount": 0.234,
           "unit": "kg",
           "label": "234 g"
+        }
+      },
+      "pd165088": {
+        "price": 4.5,
+        "listedPrice": 4.5,
+        "qty": 1,
+        "inStock": true,
+        "name": "Yan Yan Hazelnut 44g",
+        "url": "https://panda.sa/en/p/yan-yan-hazelnut-44g-165088",
+        "image": "https://images.todoorstep.com/product/214552396/Ar.jpg",
+        "size": {
+          "amount": 0.044,
+          "unit": "kg",
+          "label": "44 g"
         }
       },
       "pd165194": {
@@ -104612,6 +104911,34 @@
           "label": "39.5 g"
         }
       },
+      "pd165237": {
+        "price": 12.99,
+        "listedPrice": 12.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Ritz Sour Cream 12x39.5g",
+        "url": "https://panda.sa/en/p/ritz-sour-cream-12x39-5g-165237",
+        "image": "https://images.todoorstep.com/product/217702118/Ar.jpg",
+        "size": {
+          "amount": 0.474,
+          "unit": "kg",
+          "label": "12 × 39.5 g"
+        }
+      },
+      "pd165238": {
+        "price": 12.99,
+        "listedPrice": 12.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Ritz Pizza 12x39.5g",
+        "url": "https://panda.sa/en/p/ritz-pizza-12x39-5g-165238",
+        "image": "https://images.todoorstep.com/product/217702126/Ar.jpg",
+        "size": {
+          "amount": 0.474,
+          "unit": "kg",
+          "label": "12 × 39.5 g"
+        }
+      },
       "pd165271": {
         "price": 1.25,
         "listedPrice": 1.25,
@@ -104620,6 +104947,20 @@
         "name": "Mcvities Joy C-Cake Raspberry Mini 28g",
         "url": "https://panda.sa/en/p/mcvities-joy-c-cake-raspberry-mini-28g-165271",
         "image": "https://images.todoorstep.com/product/216251925/Ar.jpg",
+        "size": {
+          "amount": 0.028,
+          "unit": "kg",
+          "label": "28 g"
+        }
+      },
+      "pd165272": {
+        "price": 1.25,
+        "listedPrice": 1.25,
+        "qty": 1,
+        "inStock": true,
+        "name": "Mcvities Joy Toffee Car Mini 28g",
+        "url": "https://panda.sa/en/p/mcvities-joy-toffee-car-mini-28g-165272",
+        "image": "https://images.todoorstep.com/product/216251933/Ar.jpg",
         "size": {
           "amount": 0.028,
           "unit": "kg",
@@ -104666,6 +105007,48 @@
           "amount": 0.38,
           "unit": "kg",
           "label": "380 g"
+        }
+      },
+      "pd165287": {
+        "price": 15,
+        "listedPrice": 15,
+        "qty": 1,
+        "inStock": true,
+        "name": "Roma Apetito Bbq 12x18.5g",
+        "url": "https://panda.sa/en/p/roma-apetito-bbq-12x18-5g-165287",
+        "image": "https://images.todoorstep.com/product/216602115/Ar.jpg",
+        "size": {
+          "amount": 0.222,
+          "unit": "kg",
+          "label": "12 × 18.5 g"
+        }
+      },
+      "pd165288": {
+        "price": 15,
+        "listedPrice": 15,
+        "qty": 1,
+        "inStock": true,
+        "name": "Roma Apetito Sour Cream 12x18.5g",
+        "url": "https://panda.sa/en/p/roma-apetito-sour-cream-12x18-5g-165288",
+        "image": "https://images.todoorstep.com/product/216602123/Ar.jpg",
+        "size": {
+          "amount": 0.222,
+          "unit": "kg",
+          "label": "12 × 18.5 g"
+        }
+      },
+      "pd165289": {
+        "price": 15,
+        "listedPrice": 15,
+        "qty": 1,
+        "inStock": true,
+        "name": "Roma Apetito Pizza 12x18.5g",
+        "url": "https://panda.sa/en/p/roma-apetito-pizza-12x18-5g-165289",
+        "image": "https://images.todoorstep.com/product/216602131/Ar.jpg",
+        "size": {
+          "amount": 0.222,
+          "unit": "kg",
+          "label": "12 × 18.5 g"
         }
       },
       "pd165302": {
@@ -104750,6 +105133,62 @@
           "amount": 0.085,
           "unit": "kg",
           "label": "85 g"
+        }
+      },
+      "pd165308": {
+        "price": 8.99,
+        "listedPrice": 8.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Deemah Choco Cream Biscuit 12x27g",
+        "url": "https://panda.sa/en/p/deemah-choco-cream-biscuit-12x27g-165308",
+        "image": "https://images.todoorstep.com/product/219052518/Ar.jpg",
+        "size": {
+          "amount": 0.324,
+          "unit": "kg",
+          "label": "12 × 27 g"
+        }
+      },
+      "pd165311": {
+        "price": 8.99,
+        "listedPrice": 8.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Deemah Neo Vanilla Cream Biscuit 12x30g",
+        "url": "https://panda.sa/en/p/deemah-neo-vanilla-cream-biscuit-12x30g-165311",
+        "image": "https://images.todoorstep.com/product/219052542/Ar.jpg",
+        "size": {
+          "amount": 0.36,
+          "unit": "kg",
+          "label": "12 × 30 g"
+        }
+      },
+      "pd165312": {
+        "price": 8.99,
+        "listedPrice": 8.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Deemah Vanilla Cream Biscuit 12x27g",
+        "url": "https://panda.sa/en/p/deemah-vanilla-cream-biscuit-12x27g-165312",
+        "image": "https://images.todoorstep.com/product/219052551/Ar.jpg",
+        "size": {
+          "amount": 0.324,
+          "unit": "kg",
+          "label": "12 × 27 g"
+        }
+      },
+      "pd165313": {
+        "price": 8.99,
+        "listedPrice": 8.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Deemah Coconut Cream Biscuit 12x27g",
+        "url": "https://panda.sa/en/p/deemah-coconut-cream-biscuit-12x27g-165313",
+        "image": "https://images.todoorstep.com/product/219052569/Ar.jpg",
+        "size": {
+          "amount": 0.324,
+          "unit": "kg",
+          "label": "12 × 27 g"
         }
       },
       "pd165347": {
@@ -106224,20 +106663,6 @@
           "amount": 0.12,
           "unit": "kg",
           "label": "120 g"
-        }
-      },
-      "pd17591": {
-        "price": 56.99,
-        "listedPrice": 56.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Baja Barbeque Mixed Nuts 450g",
-        "url": "https://panda.sa/en/p/baja-barbeque-mixed-nuts-450g-17591",
-        "image": "https://images.todoorstep.com/product/3877865/Ar.jpg?t=1783237162",
-        "size": {
-          "amount": 0.45,
-          "unit": "kg",
-          "label": "450 g"
         }
       },
       "pd156675": {
@@ -107992,20 +108417,6 @@
           "amount": 0.038,
           "unit": "kg",
           "label": "38 g"
-        }
-      },
-      "pd19893": {
-        "price": 5,
-        "listedPrice": 5,
-        "qty": 1,
-        "inStock": true,
-        "name": "Borgat Bears Tubs 160g",
-        "url": "https://panda.sa/en/p/borgat-bears-tubs-160g-19893",
-        "image": "https://images.todoorstep.com/product/3610275/Ar.jpg?t=1787573222",
-        "size": {
-          "amount": 0.16,
-          "unit": "kg",
-          "label": "160 g"
         }
       },
       "pd34391": {
@@ -110198,6 +110609,20 @@
           "amount": 0.15,
           "unit": "kg",
           "label": "150 g"
+        }
+      },
+      "pd164856": {
+        "price": 5,
+        "listedPrice": 5,
+        "qty": 1,
+        "inStock": true,
+        "name": "Haribo Harry Potter 70g",
+        "url": "https://panda.sa/en/p/haribo-harry-potter-70g-164856",
+        "image": "https://images.todoorstep.com/product/219704221/Ar.jpg",
+        "size": {
+          "amount": 0.07,
+          "unit": "kg",
+          "label": "70 g"
         }
       },
       "pd164920": {
@@ -116453,20 +116878,6 @@
           "label": "750 g"
         }
       },
-      "pd24850": {
-        "price": 21.99,
-        "listedPrice": 21.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Al Kabeer Chicken Burger Jumbo 1kg",
-        "url": "https://panda.sa/en/p/al-kabeer-chicken-burger-jumbo-1kg-24850",
-        "image": "https://images.todoorstep.com/product/100125519/Ar.jpg?t=1793864963",
-        "size": {
-          "amount": 1,
-          "unit": "kg",
-          "label": "1 kg"
-        }
-      },
       "pd52002": {
         "price": 21.99,
         "listedPrice": 21.99,
@@ -118411,20 +118822,6 @@
           "amount": 0.35,
           "unit": "kg",
           "label": "350 g"
-        }
-      },
-      "pd15376": {
-        "price": 20.99,
-        "listedPrice": 20.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Sunbulah Frozen Beef Burger 1kg",
-        "url": "https://panda.sa/en/p/sunbulah-frozen-beef-burger-1kg-15376",
-        "image": "https://images.todoorstep.com/product/1716965/Ar.jpg?t=1744675200",
-        "size": {
-          "amount": 1,
-          "unit": "kg",
-          "label": "1 kg"
         }
       },
       "pd40007": {
@@ -120516,6 +120913,20 @@
         "name": "Bashayer Frozen Breaded Chicken Popcorn 750g",
         "url": "https://panda.sa/en/p/bashayer-frozen-breaded-chicken-popcorn-750g-162206",
         "image": "https://images.todoorstep.com/product/214751897/Ar.jpg",
+        "size": {
+          "amount": 0.75,
+          "unit": "kg",
+          "label": "750 g"
+        }
+      },
+      "pd162207": {
+        "price": 21.99,
+        "listedPrice": 21.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Bashayer Frozen Chicken Nuggets 750g",
+        "url": "https://panda.sa/en/p/bashayer-frozen-chicken-nuggets-750g-162207",
+        "image": "https://images.todoorstep.com/product/214751918/Ar.jpg",
         "size": {
           "amount": 0.75,
           "unit": "kg",
@@ -123490,20 +123901,6 @@
           "label": "500 ml"
         }
       },
-      "pd23434": {
-        "price": 16.99,
-        "listedPrice": 16.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Kwality Ice Cream Mango 500ml",
-        "url": "https://panda.sa/en/p/kwality-ice-cream-mango-500ml-23434",
-        "image": "https://images.todoorstep.com/product/338280/Ar.jpg?t=1787572110",
-        "size": {
-          "amount": 0.5,
-          "unit": "litre",
-          "label": "500 ml"
-        }
-      },
       "pd147755": {
         "price": 3.99,
         "listedPrice": 3.99,
@@ -124680,6 +125077,34 @@
           "label": "40 g"
         }
       },
+      "pd161132": {
+        "price": 32.99,
+        "listedPrice": 32.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Trü Frü Frozen Pineapples Double Immersed White Chocolate & Coconut 200g",
+        "url": "https://panda.sa/en/p/tr-fr-frozen-pineapples-double-immersed-white-chocolate-and-coconut-200g-161132",
+        "image": "https://images.todoorstep.com/product/214701988/Ar.jpg?t=1787577782",
+        "size": {
+          "amount": 0.2,
+          "unit": "kg",
+          "label": "200 g"
+        }
+      },
+      "pd152399": {
+        "price": 34.5,
+        "listedPrice": 34.5,
+        "qty": 1,
+        "inStock": true,
+        "name": "Good Seoul Frozen Korean Style Cheese Corn Dog 320g",
+        "url": "https://panda.sa/en/p/good-seoul-frozen-korean-style-cheese-corn-dog-320g-152399",
+        "image": "https://images.todoorstep.com/product/184550655/Ar.jpg?t=1771328922",
+        "size": {
+          "amount": 0.32,
+          "unit": "kg",
+          "label": "320 g"
+        }
+      },
       "pd17187": {
         "price": 21.5,
         "listedPrice": 21.5,
@@ -125528,15 +125953,6 @@
         "name": "Greenland Grilled Olive Stuffed with Labneh",
         "url": "https://panda.sa/en/p/greenland-grilled-olive-stuffed-with-labneh-138678",
         "image": "https://images.todoorstep.com/product/159600577/Ar.jpg?t=1759151465"
-      },
-      "pd137982": {
-        "price": 10,
-        "listedPrice": 10,
-        "qty": 1,
-        "inStock": true,
-        "name": "Makdous Stuffed Eggplant",
-        "url": "https://panda.sa/en/p/makdous-stuffed-eggplant-137982",
-        "image": "https://images.todoorstep.com/product/164800055/Ar.jpg?t=1744675200"
       },
       "pd29701": {
         "price": 18.99,
@@ -143378,6 +143794,15 @@
           "label": "3 L"
         }
       },
+      "pd51312": {
+        "price": 8,
+        "listedPrice": 8,
+        "qty": 1,
+        "inStock": true,
+        "name": "Panda Pure Long Loofah",
+        "url": "https://panda.sa/en/p/panda-pure-long-loofah-51312",
+        "image": "https://images.todoorstep.com/product/999814295/Ar.jpg?t=1795675099"
+      },
       "pd64063": {
         "price": 19.5,
         "listedPrice": 19.5,
@@ -145802,15 +146227,6 @@
         "name": "Sofy Clean & Pure Large Fresh Pantyliners 114 Pads",
         "url": "https://panda.sa/en/p/sofy-clean-and-pure-large-fresh-pantyliners-114-pads-162677",
         "image": "https://images.todoorstep.com/product/204101866/Ar.jpg?t=1783331016"
-      },
-      "pd162678": {
-        "price": 43.99,
-        "listedPrice": 43.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Sofy Clean & Pure Large Unscented Pantyliners 114 Pads",
-        "url": "https://panda.sa/en/p/sofy-clean-and-pure-large-unscented-pantyliners-114-pads-162678",
-        "image": "https://images.todoorstep.com/product/204101807/Ar.jpg?t=1783331046"
       },
       "pd162679": {
         "price": 63.99,
@@ -157297,16 +157713,6 @@
         "label": "6 × 170 g"
       }
     },
-    "pd22793": {
-      "category": "dairy_eggs",
-      "en": "Almarai Full Fat Fresh Milk Bottle 2.85 Liter",
-      "ar": "المراعي الحليب كامل الدسم 2.85 لتر",
-      "size": {
-        "amount": 2.85,
-        "unit": "litre",
-        "label": "2.85 L"
-      }
-    },
     "pd36861": {
       "category": "dairy_eggs",
       "en": "Nadec Fresh Full Fat Yoghurt Multi Pack 170g  x 6",
@@ -157315,16 +157721,6 @@
         "amount": 1.02,
         "unit": "kg",
         "label": "6 × 170 g"
-      }
-    },
-    "pd32954": {
-      "category": "dairy_eggs",
-      "en": "Almarai Laban Full Fat 2.85L",
-      "ar": "المراعي لبن كامل دسم 2.85 لتر",
-      "size": {
-        "amount": 2.85,
-        "unit": "litre",
-        "label": "2.85 L"
       }
     },
     "pd33330": {
@@ -157553,16 +157949,6 @@
         "label": "160 g"
       }
     },
-    "pd16489": {
-      "category": "dairy_eggs",
-      "en": "Almarai Breakfast Cream Light 100g",
-      "ar": "المراعي كريمة خفيفة 100 جرام",
-      "size": {
-        "amount": 0.1,
-        "unit": "kg",
-        "label": "100 g"
-      }
-    },
     "pd23016": {
       "category": "dairy_eggs",
       "en": "Danette Creme Caramel Dessert 8×80g",
@@ -157640,16 +158026,6 @@
         "amount": 0.6,
         "unit": "kg",
         "label": "8 × 75 g"
-      }
-    },
-    "pd22804": {
-      "category": "dairy_eggs",
-      "en": "Almarai Full Cream Fresh Sour Yogurt Pack 1 Kilo",
-      "ar": "المراعي زبادي حامض 1 كيلو",
-      "size": {
-        "amount": 1,
-        "unit": "kg",
-        "label": "1 kg"
       }
     },
     "pd48253": {
@@ -157760,16 +158136,6 @@
         "amount": 1.5,
         "unit": "litre",
         "label": "1.5 L"
-      }
-    },
-    "pd33336": {
-      "category": "dairy_eggs",
-      "en": "Almarai Yogurt Set Mango 150g",
-      "ar": "المراعي زبادي طقم مانجو 150 جرام",
-      "size": {
-        "amount": 0.15,
-        "unit": "kg",
-        "label": "150 g"
       }
     },
     "pd27908": {
@@ -158300,16 +158666,6 @@
         "label": "4 × 93 ml"
       }
     },
-    "pd24225": {
-      "category": "dairy_eggs",
-      "en": "Nadec Ayran Laban Bottle 180 Ml",
-      "ar": "نادك لبن عيران 180مل",
-      "size": {
-        "amount": 0.18,
-        "unit": "litre",
-        "label": "180 ml"
-      }
-    },
     "pd48236": {
       "category": "dairy_eggs",
       "en": "Lurpak Salted Soft Butter 400g",
@@ -158508,16 +158864,6 @@
         "amount": 0.33,
         "unit": "litre",
         "label": "330 ml"
-      }
-    },
-    "pd33529": {
-      "category": "dairy_eggs",
-      "en": "Alsafi Laban Full Fat 850Ml",
-      "ar": "الصافي لبن كامل الدسم عبوة 850مل",
-      "size": {
-        "amount": 0.85,
-        "unit": "litre",
-        "label": "850 ml"
       }
     },
     "pd42020": {
@@ -159278,26 +159624,6 @@
         "amount": 0.51,
         "unit": "kg",
         "label": "6 × 85 g"
-      }
-    },
-    "pd161992": {
-      "category": "dairy_eggs",
-      "en": "Almarai Cherry Layered Yogurt Dessert 6×140g",
-      "ar": "المراعي زبادي طبقات فيتال بالكرز 6×140 جم",
-      "size": {
-        "amount": 0.84,
-        "unit": "kg",
-        "label": "6 × 140 g"
-      }
-    },
-    "pd161993": {
-      "category": "dairy_eggs",
-      "en": "Almarai Creme Caramel Dessert 6×100g",
-      "ar": "المراعي حلى كريم كراميل 6×100 جم",
-      "size": {
-        "amount": 0.6,
-        "unit": "kg",
-        "label": "6 × 100 g"
       }
     },
     "pd161994": {
@@ -163649,11 +163975,6 @@
         "label": "500 g"
       }
     },
-    "pd49967": {
-      "category": "dairy_eggs",
-      "en": "Greek Grillable Cheese",
-      "ar": "جبنة يونانية حلوم للشوي"
-    },
     "pd52202": {
       "category": "dairy_eggs",
       "en": "Cyprus Halloumi Cheese 250g",
@@ -164488,6 +164809,16 @@
       "category": "dairy_eggs",
       "en": "Duch Graviera Cheese",
       "ar": "جبنة هولندية جرافييرا"
+    },
+    "pd165240": {
+      "category": "dairy_eggs",
+      "en": "Philadelphia Cream Tub Promo Bundle Light 2x180g",
+      "ar": "فيلادليلفيا لايت 2*180ج",
+      "size": {
+        "amount": 0.36,
+        "unit": "kg",
+        "label": "2 × 180 g"
+      }
     },
     "pd165241": {
       "category": "dairy_eggs",
@@ -166897,6 +167228,16 @@
         "amount": 1.5,
         "unit": "litre",
         "label": "1.5 L"
+      }
+    },
+    "pd164874": {
+      "category": "pantry",
+      "en": "Afia Organic Extra Virgin Tin Olive Oil 1l",
+      "ar": "عافية زيت زيتون بكر1 لتر",
+      "size": {
+        "amount": 1,
+        "unit": "litre",
+        "label": "1 L"
       }
     },
     "pd165355": {
@@ -170919,16 +171260,6 @@
         "amount": 0.25,
         "unit": "litre",
         "label": "250 ml"
-      }
-    },
-    "pd23679": {
-      "category": "pantry",
-      "en": "American Garden Caesar Dressing 473ml",
-      "ar": "أمريكان جاردن صوص سيزر 473 مل",
-      "size": {
-        "amount": 0.473,
-        "unit": "litre",
-        "label": "473 ml"
       }
     },
     "pd18303": {
@@ -183611,6 +183942,16 @@
         "label": "285 g"
       }
     },
+    "pd48741": {
+      "category": "pantry",
+      "en": "Quanta Adore Dark Chocolate Chips 300g",
+      "ar": "كوانتا أدور رقائق شوكولاتة داكنة 300 جم",
+      "size": {
+        "amount": 0.3,
+        "unit": "kg",
+        "label": "300 g"
+      }
+    },
     "pd158100": {
       "category": "pantry",
       "en": "Betty Crocker Cocoa Chips Milk 200g",
@@ -183859,16 +184200,6 @@
         "amount": 0.5,
         "unit": "kg",
         "label": "500 g"
-      }
-    },
-    "pd18670": {
-      "category": "pantry",
-      "en": "Betty Crocker Strawberry Cake Mix 400g",
-      "ar": "بيتي كروكر خليط كيك فراولة 400 جم",
-      "size": {
-        "amount": 0.4,
-        "unit": "kg",
-        "label": "400 g"
       }
     },
     "pd138111": {
@@ -191866,16 +192197,6 @@
         "label": "18 × 125 ml"
       }
     },
-    "pd159367": {
-      "category": "pantry",
-      "en": "Noug Camel Strawberry Milk 18×125ml",
-      "ar": "نوق حليب إبل بالفراولة 18×125 مل",
-      "size": {
-        "amount": 2.25,
-        "unit": "litre",
-        "label": "18 × 125 ml"
-      }
-    },
     "pd159713": {
       "category": "pantry",
       "en": "Juhayna Full Cream Milk 8×1.5L",
@@ -192416,30 +192737,10 @@
         "label": "250 g"
       }
     },
-    "pd18688": {
-      "category": "fruit_veg",
-      "en": "Fresh Local Green Onion (Bunch)",
-      "ar": "بصل أخضر محلي طازج (حزمة)",
-      "size": {
-        "amount": 0.4,
-        "unit": "kg",
-        "label": "400 g"
-      }
-    },
     "pd18719": {
       "category": "fruit_veg",
       "en": "Beetroot",
       "ar": "شمندر"
-    },
-    "pd33091": {
-      "category": "fruit_veg",
-      "en": "Local Hydro Lollo Bionda Lettuce (Punnet, Approx. 250g)",
-      "ar": "خس لولو بيوندا زراعة مائية محلي (للعلبة)",
-      "size": {
-        "amount": 0.25,
-        "unit": "kg",
-        "label": "250 g"
-      }
     },
     "pd26817": {
       "category": "fruit_veg",
@@ -192544,16 +192845,6 @@
         "amount": 0.35,
         "unit": "kg",
         "label": "350 g"
-      }
-    },
-    "pd20031": {
-      "category": "fruit_veg",
-      "en": "Gala Apples Punnet Approx. 900g–1kg",
-      "ar": "تفاح جالا علبة تقريباً 900 جم–1 كجم",
-      "size": {
-        "amount": 1,
-        "unit": "kg",
-        "label": "1 kg"
       }
     },
     "pd18718": {
@@ -193920,16 +194211,6 @@
         "label": "900 g"
       }
     },
-    "pd33193": {
-      "category": "meat_poultry",
-      "en": "Al Watania Whole Marinated Chicken 600g",
-      "ar": "الوطنية دجاج متبل حار 600ج",
-      "size": {
-        "amount": 0.6,
-        "unit": "kg",
-        "label": "600 g"
-      }
-    },
     "pd27437": {
       "category": "meat_poultry",
       "en": "Tanmiah Chicken Liver 450g",
@@ -194463,16 +194744,6 @@
       "category": "meat_poultry",
       "en": "Chilled Brazilain Beef Roast",
       "ar": "روست بقر برازيلي مبرد"
-    },
-    "pd36284": {
-      "category": "meat_poultry",
-      "en": "Fakieh Chicken Bag 1000g",
-      "ar": "كيس دجاج فقية طازج1000ج",
-      "size": {
-        "amount": 1,
-        "unit": "kg",
-        "label": "1000 g"
-      }
     },
     "pd36285": {
       "category": "meat_poultry",
@@ -195266,16 +195537,6 @@
         "3 قطع"
       ]
     },
-    "pd39381": {
-      "category": "bakery",
-      "en": "Tanour Healthy Barley Bread 6×40g",
-      "ar": "تنور خبز صحي بالشعير 6×40 جم",
-      "size": {
-        "amount": 0.24,
-        "unit": "kg",
-        "label": "6 × 40 g"
-      }
-    },
     "pd23554": {
       "category": "bakery",
       "en": "Reef Oat Bread 1pcs",
@@ -195430,16 +195691,6 @@
         "label": "280 g"
       }
     },
-    "pd45608": {
-      "category": "bakery",
-      "en": "Almithali Healthy Mini Samoli  Bread 230gm",
-      "ar": "المثالي ميني صامولي  صحي 230 جم",
-      "size": {
-        "amount": 0.23,
-        "unit": "kg",
-        "label": "230 g"
-      }
-    },
     "pd134126": {
       "category": "bakery",
       "en": "Yaumi Sliced Bread Seeds Junior 300g",
@@ -195554,15 +195805,6 @@
         "unit": "kg",
         "label": "240 g"
       }
-    },
-    "pd21351": {
-      "category": "bakery",
-      "en": "Fuchsia Sesame Burger Pcs",
-      "ar": "فوشيا خبز برجر سمسم قطع",
-      "sizeLabel": [
-        "6 Pieces",
-        "6 قطع"
-      ]
     },
     "pd34086": {
       "category": "bakery",
@@ -195754,7 +195996,7 @@
     "pd45563": {
       "category": "bakery",
       "en": "Almithali Healthy Baguette Bread 400g",
-      "ar": "Almithali Healthy Baguette Bread 400g",
+      "ar": "المثالي خبز باكيت  صحي 400 جم",
       "size": {
         "amount": 0.4,
         "unit": "kg",
@@ -195769,16 +196011,6 @@
         "amount": 0.26,
         "unit": "kg",
         "label": "260 g"
-      }
-    },
-    "pd45607": {
-      "category": "bakery",
-      "en": "Almithali Healthy Samoli Bread 300gm",
-      "ar": "المثالي خبز صامولي صحي 300 جم",
-      "size": {
-        "amount": 0.3,
-        "unit": "kg",
-        "label": "300 g"
       }
     },
     "pd159550": {
@@ -196880,16 +197112,6 @@
         "label": "6 × 40 g"
       }
     },
-    "pd131886": {
-      "category": "bakery",
-      "en": "7Days Mini Croissant Chocolate 99g",
-      "ar": "٧ ديز ميني كرواسون شوكولاتة ٩٩ جم",
-      "size": {
-        "amount": 0.099,
-        "unit": "kg",
-        "label": "99 g"
-      }
-    },
     "pd38980": {
       "category": "bakery",
       "en": "7Days Croissant Mini Cocoa 44g",
@@ -197095,16 +197317,6 @@
         "label": "5 × 35 g"
       }
     },
-    "pd27465": {
-      "category": "bakery",
-      "en": "Lusine Pizza Puff 94g",
-      "ar": "لوزين فطيرة بيتزا 94 جم",
-      "size": {
-        "amount": 0.094,
-        "unit": "kg",
-        "label": "94 g"
-      }
-    },
     "pd151690": {
       "category": "bakery",
       "en": "Mini Pain au Chocolat, 28 g",
@@ -197221,16 +197433,6 @@
         "amount": 0.035,
         "unit": "kg",
         "label": "35 g"
-      }
-    },
-    "pd15782": {
-      "category": "bakery",
-      "en": "7 Days Croissant Vanilla+Cocoa 55G",
-      "ar": "سفن دايز كرواسون فانيليا وكاكاو ٥٥ غرام",
-      "size": {
-        "amount": 0.055,
-        "unit": "kg",
-        "label": "55 g"
       }
     },
     "pd15785": {
@@ -197991,16 +198193,6 @@
         "label": "200 g"
       }
     },
-    "pd52574": {
-      "category": "bakery",
-      "en": "Al Fakherat Dates Cake 12x350g",
-      "ar": "الفاخرة كيك بالتمر 12×350 جم",
-      "size": {
-        "amount": 4.2,
-        "unit": "kg",
-        "label": "12 × 350 g"
-      }
-    },
     "pd15908": {
       "category": "bakery",
       "en": "Lu Coqueline Strawberry Cake 165G",
@@ -198019,6 +198211,16 @@
         "amount": 0.3,
         "unit": "kg",
         "label": "300 g"
+      }
+    },
+    "pd140203": {
+      "category": "bakery",
+      "en": "Aloumara Pearl Sugar Waffle 5X35gm",
+      "ar": "الأمراء وافل بسكر اللؤلؤ 5X35 جرام",
+      "size": {
+        "amount": 0.175,
+        "unit": "kg",
+        "label": "5 × 35 g"
       }
     },
     "pd25886": {
@@ -199172,16 +199374,6 @@
         "label": "12 × 35 g"
       }
     },
-    "pd138250": {
-      "category": "bakery",
-      "en": "Luppo Dream Bar Caramel 5x30g",
-      "ar": "لوبو دريم بار كراميل 5*30 جم",
-      "size": {
-        "amount": 0.15,
-        "unit": "kg",
-        "label": "5 × 30 g"
-      }
-    },
     "pd138251": {
       "category": "bakery",
       "en": "Luppo Dream Bar Chocolates 5x30g",
@@ -200058,7 +200250,7 @@
     "pd38912": {
       "category": "bakery",
       "en": "Fonte Cake Bar Vanilla Cream 12×25g",
-      "ar": "Fonte Cake Bar Vanilla Cream 12×25g",
+      "ar": "فونتي كعكة بالفانيليا كريمة 12×25 جم",
       "size": {
         "amount": 0.3,
         "unit": "kg",
@@ -200068,7 +200260,7 @@
     "pd44171": {
       "category": "bakery",
       "en": "Americana Pound Cake Vanilla 220g",
-      "ar": "Americana Pound Cake Vanilla 220g",
+      "ar": "أمريكانا باوند كيك فانيلا 220 جم",
       "size": {
         "amount": 0.22,
         "unit": "kg",
@@ -200078,7 +200270,7 @@
     "pd38914": {
       "category": "bakery",
       "en": "Fonte Jumbo Swiss Roll Chocolate Vanilla 360g",
-      "ar": "Fonte Jumbo Swiss Roll Chocolate Vanilla 360g",
+      "ar": "فونتي سويس رول شوكولاتة وفانيليا 360 جم",
       "size": {
         "amount": 0.36,
         "unit": "kg",
@@ -202425,6 +202617,26 @@
         "label": "6 × 330 ml"
       }
     },
+    "pd160029": {
+      "category": "drinks",
+      "en": "Mountain Dew Zero 12x330ml",
+      "ar": "ماونتن ديو زيرو مشروب غازي خالي من السكر 12×330 مل",
+      "size": {
+        "amount": 3.96,
+        "unit": "litre",
+        "label": "12 × 330 ml"
+      }
+    },
+    "pd160030": {
+      "category": "drinks",
+      "en": "Mountain Dew Zero 24x330ml",
+      "ar": "ماونتن ديو زيرو مشروب غازي خالي من السكر 24×330 مل",
+      "size": {
+        "amount": 7.92,
+        "unit": "litre",
+        "label": "24 × 330 ml"
+      }
+    },
     "pd160031": {
       "category": "drinks",
       "en": "Mountain Dew Zero 330ml",
@@ -202433,6 +202645,16 @@
         "amount": 0.33,
         "unit": "litre",
         "label": "330 ml"
+      }
+    },
+    "pd160032": {
+      "category": "drinks",
+      "en": "Mountain Dew Zero 6x330ml",
+      "ar": "ماونتن ديو زيرو مشروب غازي خالي من السكر 6×330 مل",
+      "size": {
+        "amount": 1.98,
+        "unit": "litre",
+        "label": "6 × 330 ml"
       }
     },
     "pd160033": {
@@ -202515,6 +202737,16 @@
         "label": "395 ml"
       }
     },
+    "pd161577": {
+      "category": "drinks",
+      "en": "Pepsi Zero 245ml",
+      "ar": "بيبسي زيرو مشروب غازي زجاج 245 مل",
+      "size": {
+        "amount": 0.245,
+        "unit": "litre",
+        "label": "245 ml"
+      }
+    },
     "pd161578": {
       "category": "drinks",
       "en": "Mirinda Orange 395ml",
@@ -202583,6 +202815,16 @@
         "amount": 5.88,
         "unit": "litre",
         "label": "24 × 245 ml"
+      }
+    },
+    "pd161587": {
+      "category": "drinks",
+      "en": "Pepsi Zero 6x245ml",
+      "ar": "بيبسي زيرو مشروب غازي زجاج 6×245 مل",
+      "size": {
+        "amount": 1.47,
+        "unit": "litre",
+        "label": "6 × 245 ml"
       }
     },
     "pd161588": {
@@ -202998,7 +203240,7 @@
     "pd135066": {
       "category": "drinks",
       "en": "Power Horse Energy Drink 250ml",
-      "ar": "Power Horse Energy Drink 250ml",
+      "ar": "باور هورس مشروب طاقة 250 مل",
       "size": {
         "amount": 0.25,
         "unit": "litre",
@@ -204965,16 +205207,6 @@
         "label": "180 ml"
       }
     },
-    "pd132862": {
-      "category": "drinks",
-      "en": "Almarai Juice Mix Pomegranate 300Ml",
-      "ar": "المراعي عصير فواكه رمان 300 مل",
-      "size": {
-        "amount": 0.3,
-        "unit": "litre",
-        "label": "300 ml"
-      }
-    },
     "pd40445": {
       "category": "drinks",
       "en": "KDD Cocktail Fruit Drink 180ml",
@@ -205668,7 +205900,7 @@
     "pd17449": {
       "category": "drinks",
       "en": "Rani Mango Fruit Drink Bottle 200Ml",
-      "ar": "Rani Mango Fruit Drink Bottle 200Ml",
+      "ar": "راني عصير مانجو عبوة 200مل",
       "size": {
         "amount": 0.2,
         "unit": "litre",
@@ -206568,7 +206800,7 @@
     "pd126783": {
       "category": "drinks",
       "en": "Dandanah Saudi Cocktail Drink 250ml",
-      "ar": "Dandanah Saudi Cocktail Drink 250ml",
+      "ar": "دندنة مشروب كوكتيل سعودي 250 مل",
       "size": {
         "amount": 0.25,
         "unit": "litre",
@@ -210912,6 +211144,16 @@
         "label": "5 × 12 g"
       }
     },
+    "pd164905": {
+      "category": "drinks",
+      "en": "Bunna Ufo Drip Bags Coffee Colombian 5x12g",
+      "ar": "بونا اظرف تقطير كولومبي 5*12جم",
+      "size": {
+        "amount": 0.06,
+        "unit": "kg",
+        "label": "5 × 12 g"
+      }
+    },
     "pd164915": {
       "category": "drinks",
       "en": "Tim Hortons Instant Coffee Dark Roast 200g",
@@ -211002,10 +211244,50 @@
         "label": "250 g"
       }
     },
+    "pd165173": {
+      "category": "drinks",
+      "en": "Dunkin' Rise N Shine 10 Capsules",
+      "ar": "دنكن رايز شاين 10 كبسولات",
+      "size": {
+        "amount": 0.052,
+        "unit": "kg",
+        "label": "52 g"
+      }
+    },
+    "pd165174": {
+      "category": "drinks",
+      "en": "Dunkin' Dark Roast 10 Capsules",
+      "ar": "دنكن دارك روست 10كبسولات",
+      "size": {
+        "amount": 0.052,
+        "unit": "kg",
+        "label": "52 g"
+      }
+    },
+    "pd165175": {
+      "category": "drinks",
+      "en": "Dunkin' Original Blend 10 Capsules",
+      "ar": "دنكن اوريجنال 10 كبسولات",
+      "size": {
+        "amount": 0.052,
+        "unit": "kg",
+        "label": "52 g"
+      }
+    },
     "pd165176": {
       "category": "drinks",
       "en": "Dunkin' Vanilla 10 Capsules",
       "ar": "دنكن فانيليا 10كبسولات",
+      "size": {
+        "amount": 0.052,
+        "unit": "kg",
+        "label": "52 g"
+      }
+    },
+    "pd165177": {
+      "category": "drinks",
+      "en": "Dunkin' Brazil Blend 10 Capsules",
+      "ar": "دنكن برازيل 10كبسولات",
       "size": {
         "amount": 0.052,
         "unit": "kg",
@@ -218060,15 +218342,6 @@
         "10 قطع"
       ]
     },
-    "pd51273": {
-      "category": "household",
-      "en": "Panda Facial Tissue Refill 5x10x200pcs (Case)",
-      "ar": "بندة مناديل وجه للتعبئة 5*10*200 حبة",
-      "sizeLabel": [
-        "50 Pieces",
-        "50 قطعة"
-      ]
-    },
     "pd32625": {
       "category": "household",
       "en": "Panda Facial Tissue Refill 10X200",
@@ -218925,15 +219198,6 @@
         "32 رول"
       ]
     },
-    "pd33924": {
-      "category": "household",
-      "en": "Plastinet Plastic Plate Rectangular 1/2Inch 50Pcs",
-      "ar": "بلاستينت صحن مستطيل 1/2 انش 50 حبة",
-      "sizeLabel": [
-        "50 Pieces",
-        "50 قطعة"
-      ]
-    },
     "pd36144": {
       "category": "household",
       "en": "Plastinet Aluminum Tray Oval Medium #850 3Pcs",
@@ -218943,13 +219207,50 @@
         "3 قطع"
       ]
     },
-    "pd33921": {
+    "pd38478": {
       "category": "household",
-      "en": "Plastinet Plastic Plate Rectangular 3Inch 50Pcs",
-      "ar": "بلاستينت صحن مستطيل 3 انش 50 حبة",
+      "en": "U-Do Durable Glove Small 2Pcs",
+      "ar": "يودو قفاز مطاط صغير 2 حبة",
+      "sizeLabel": [
+        "2 Pieces",
+        "2 قطع"
+      ]
+    },
+    "pd42722": {
+      "category": "household",
+      "en": "Plastinet Plastic Plate Round 26Cm 50Pcs",
+      "ar": "بلاستينت صحن دائري 26 سم 50 حبة",
       "sizeLabel": [
         "50 Pieces",
         "50 قطعة"
+      ]
+    },
+    "pd116972": {
+      "category": "household",
+      "en": "Plastinet Plastic Plate Rectangular 4Inch 50Pcs",
+      "ar": "بلاستينت صحن مستطيل 4 انش 50 حبة",
+      "sizeLabel": [
+        "50 Pieces",
+        "50 قطعة"
+      ]
+    },
+    "pd140602": {
+      "category": "household",
+      "en": "Hala Trash Bag 5G 96 Bags",
+      "ar": "هلا كيس نفاية رول 5 جالون 96 حبة",
+      "size": {
+        "amount": 0.005,
+        "unit": "kg",
+        "label": "5 g"
+      }
+    },
+    "pd142281": {
+      "category": "household",
+      "en": "Shiraa Table Cover Folded High Thickness 100X110Cm 30Pcs",
+      "ar": "شراع سفرة مطوية 100*110 سم 30 حبة",
+      "sizeLabel": [
+        "30 Pieces",
+        "30 قطعة"
       ]
     },
     "pd33930": {
@@ -225557,6 +225858,16 @@
         "label": "90 g"
       }
     },
+    "pd25385": {
+      "category": "snacks",
+      "en": "Godiva Milk Chocolate Caramel Bar 32g",
+      "ar": "جوديفا شوكولاتة بالحليب والكراميل 32 جم",
+      "size": {
+        "amount": 0.032,
+        "unit": "kg",
+        "label": "32 g"
+      }
+    },
     "pd36989": {
       "category": "snacks",
       "en": "Kinder Bueno White T2 30x39g",
@@ -226125,6 +226436,46 @@
         "amount": 0.07,
         "unit": "kg",
         "label": "70 g"
+      }
+    },
+    "pd165233": {
+      "category": "snacks",
+      "en": "Toblerone Crunchy Almonds Chocolate 100g",
+      "ar": "توبليرون شوكولاتة لوز ١٠٠جم",
+      "size": {
+        "amount": 0.1,
+        "unit": "kg",
+        "label": "100 g"
+      }
+    },
+    "pd165234": {
+      "category": "snacks",
+      "en": "Toblerone Milk Chocolate 340g",
+      "ar": "توبليرون شوكولاتة حليب ٣٤٠جم",
+      "size": {
+        "amount": 0.34,
+        "unit": "kg",
+        "label": "340 g"
+      }
+    },
+    "pd165239": {
+      "category": "snacks",
+      "en": "Cadburay Selection 80g",
+      "ar": "كادبوري شوكولاته 80جم",
+      "size": {
+        "amount": 0.08,
+        "unit": "kg",
+        "label": "80 g"
+      }
+    },
+    "pd165277": {
+      "category": "snacks",
+      "en": "Roshen Cracker With Milk-Vanilla Filling 190g",
+      "ar": "روشن كراكر حليب فانيلا 190ج",
+      "size": {
+        "amount": 0.19,
+        "unit": "kg",
+        "label": "190 g"
       }
     },
     "pd165286": {
@@ -228467,6 +228818,26 @@
         "label": "56 g"
       }
     },
+    "pd162401": {
+      "category": "snacks",
+      "en": "XL Twister Honey BBQ Chips 150g",
+      "ar": "إكس ال رقائق بطاطس بنكهة الشواء بالعسل 150 جم",
+      "size": {
+        "amount": 0.15,
+        "unit": "kg",
+        "label": "150 g"
+      }
+    },
+    "pd162406": {
+      "category": "snacks",
+      "en": "XL Twister Himalayan Salt Chips 150g",
+      "ar": "إكس ال تويستر رقائق بطاطس بملح الهيمالايا 150 جم",
+      "size": {
+        "amount": 0.15,
+        "unit": "kg",
+        "label": "150 g"
+      }
+    },
     "pd162409": {
       "category": "snacks",
       "en": "XL Red Chili Chips 250g",
@@ -228537,6 +228908,46 @@
         "label": "12 × 25 g"
       }
     },
+    "pd164838": {
+      "category": "snacks",
+      "en": "Lays Chilli Party Pack 240g",
+      "ar": "ليز فلفل عبوة الحفلات 240ج",
+      "size": {
+        "amount": 0.24,
+        "unit": "kg",
+        "label": "240 g"
+      }
+    },
+    "pd164839": {
+      "category": "snacks",
+      "en": "Lays Cheese Party Pack 240g",
+      "ar": "ليز جبنة عبوة الحفلات 240ج",
+      "size": {
+        "amount": 0.24,
+        "unit": "kg",
+        "label": "240 g"
+      }
+    },
+    "pd164840": {
+      "category": "snacks",
+      "en": "Lays Ketchup Party Pack 240g",
+      "ar": "ليز كاتشب عبوة الحفلات 240ج",
+      "size": {
+        "amount": 0.24,
+        "unit": "kg",
+        "label": "240 g"
+      }
+    },
+    "pd164841": {
+      "category": "snacks",
+      "en": "Tasali Spicy Pickled Lemon 180g",
+      "ar": "تسالي مخلل ليمون حار 180ج",
+      "size": {
+        "amount": 0.18,
+        "unit": "kg",
+        "label": "180 g"
+      }
+    },
     "pd164843": {
       "category": "snacks",
       "en": "Tasali Yogurt Herbs 180g",
@@ -228561,6 +228972,16 @@
       "category": "snacks",
       "en": "Takis Blue Heat Bag 92.3g",
       "ar": "تاكيس زرقاء بالفلفل الحار92.3ج",
+      "size": {
+        "amount": 0.092,
+        "unit": "kg",
+        "label": "92.3 g"
+      }
+    },
+    "pd164968": {
+      "category": "snacks",
+      "en": "Takis Fuego Bag 92.3g",
+      "ar": "تاكيس فيغوالفلفل والليمون92.3ج",
       "size": {
         "amount": 0.092,
         "unit": "kg",
@@ -228597,6 +229018,46 @@
         "label": "50 g"
       }
     },
+    "pd165004": {
+      "category": "snacks",
+      "en": "Mr.Tito Mini Puffs Chili & Lemon 14x12g",
+      "ar": "مستر تيتو ميني حار ليم ١٤×١٢جم",
+      "size": {
+        "amount": 0.168,
+        "unit": "kg",
+        "label": "14 × 12 g"
+      }
+    },
+    "pd165005": {
+      "category": "snacks",
+      "en": "Mr.Tito Mini Puffs Bbq 14x12g",
+      "ar": "مستر تيتو ميني باربكيو ١٤×١٢جم",
+      "size": {
+        "amount": 0.168,
+        "unit": "kg",
+        "label": "14 × 12 g"
+      }
+    },
+    "pd165007": {
+      "category": "snacks",
+      "en": "Mr.Tito Corn Puffs With Ketchup Flavor 10x18g",
+      "ar": "مستر تيتو ذرة كاتشب ١٠×١٨جم",
+      "size": {
+        "amount": 0.18,
+        "unit": "kg",
+        "label": "10 × 18 g"
+      }
+    },
+    "pd165009": {
+      "category": "snacks",
+      "en": "Mr.Tito Corn Puffs Pizza Flavor 10x18g",
+      "ar": "مستر تيتو ذرة بيتزا ١٠×١٨جم",
+      "size": {
+        "amount": 0.18,
+        "unit": "kg",
+        "label": "10 × 18 g"
+      }
+    },
     "pd165010": {
       "category": "snacks",
       "en": "Mr.Tito Mini Puffs Ketchup 14x12g",
@@ -228625,6 +229086,76 @@
         "amount": 0.163,
         "unit": "kg",
         "label": "163 g"
+      }
+    },
+    "pd165089": {
+      "category": "snacks",
+      "en": "Deemah Cruxx Habanero & Lime 75g",
+      "ar": "ديمة كركس حبحر و ليمون 75جم",
+      "size": {
+        "amount": 0.075,
+        "unit": "kg",
+        "label": "75 g"
+      }
+    },
+    "pd165090": {
+      "category": "snacks",
+      "en": "Deemah Cruxx Chili 75g",
+      "ar": "ديمة كركس حار 75جم",
+      "size": {
+        "amount": 0.075,
+        "unit": "kg",
+        "label": "75 g"
+      }
+    },
+    "pd165092": {
+      "category": "snacks",
+      "en": "Deemah Cruxx Labneh & Herbs 75g",
+      "ar": "ديمة كركس لبنة و أعشاب 75جم",
+      "size": {
+        "amount": 0.075,
+        "unit": "kg",
+        "label": "75 g"
+      }
+    },
+    "pd165093": {
+      "category": "snacks",
+      "en": "Deemah Cruxx Spicy Ketchup 75g",
+      "ar": "ديمة كركس كاتشب حار 75جم",
+      "size": {
+        "amount": 0.075,
+        "unit": "kg",
+        "label": "75 g"
+      }
+    },
+    "pd165094": {
+      "category": "snacks",
+      "en": "Deemah Cruxx Daqoos 75g",
+      "ar": "ديمة كركس دقوس 75جم",
+      "size": {
+        "amount": 0.075,
+        "unit": "kg",
+        "label": "75 g"
+      }
+    },
+    "pd165186": {
+      "category": "snacks",
+      "en": "Bugles Nacho Cheese Flavor 75g",
+      "ar": "بيوقلز جبنة ناتشو 75 جم",
+      "size": {
+        "amount": 0.075,
+        "unit": "kg",
+        "label": "75 g"
+      }
+    },
+    "pd165187": {
+      "category": "snacks",
+      "en": "Bugles Smokin Barbeque Flavor 75g",
+      "ar": "بيوقلز باربكيو مدخنة 75 جم",
+      "size": {
+        "amount": 0.075,
+        "unit": "kg",
+        "label": "75 g"
       }
     },
     "pd165295": {
@@ -230467,6 +230998,16 @@
         "label": "16 g"
       }
     },
+    "pd139932": {
+      "category": "snacks",
+      "en": "Ulker Cinnamon Tea Biscuits 70g",
+      "ar": "أولكر بسكويت شاي بالقرفة 70 جم",
+      "size": {
+        "amount": 0.07,
+        "unit": "kg",
+        "label": "70 g"
+      }
+    },
     "pd128534": {
       "category": "snacks",
       "en": "Americana Premium Hershey’s Choco Cookies 6x35g",
@@ -231687,6 +232228,16 @@
         "label": "30 g"
       }
     },
+    "pd62140": {
+      "category": "snacks",
+      "en": "Meiji Yan Yan Chocolate Flavour 50g",
+      "ar": "يان يان شوكلاتة 50ج",
+      "size": {
+        "amount": 0.05,
+        "unit": "kg",
+        "label": "50 g"
+      }
+    },
     "pd105105": {
       "category": "snacks",
       "en": "Lago Plaisir Dark Fonde 38g",
@@ -231797,16 +232348,6 @@
         "label": "100 g"
       }
     },
-    "pd139478": {
-      "category": "snacks",
-      "en": "Coffe Joy Biscuit Family 312g",
-      "ar": "كوفي جوي بسكويت312جم",
-      "size": {
-        "amount": 0.312,
-        "unit": "kg",
-        "label": "312 g"
-      }
-    },
     "pd139930": {
       "category": "snacks",
       "en": "TeaShop Ringo Chocolate Wafer 24x18g",
@@ -231815,6 +232356,16 @@
         "amount": 0.432,
         "unit": "kg",
         "label": "24 × 18 g"
+      }
+    },
+    "pd139935": {
+      "category": "snacks",
+      "en": "Meiji Hello Panda Chocolate 360g",
+      "ar": "هالو باندا شوكولاتة 360ج",
+      "size": {
+        "amount": 0.36,
+        "unit": "kg",
+        "label": "360 g"
       }
     },
     "pd139959": {
@@ -231905,6 +232456,16 @@
         "amount": 0.15,
         "unit": "kg",
         "label": "150 g"
+      }
+    },
+    "pd150324": {
+      "category": "snacks",
+      "en": "Roshen Wafers Hazelnut 72g",
+      "ar": "ويفر مع كريمة البندق 72ج",
+      "size": {
+        "amount": 0.072,
+        "unit": "kg",
+        "label": "72 g"
       }
     },
     "pd151258": {
@@ -232147,6 +232708,16 @@
         "label": "380 g"
       }
     },
+    "pd164170": {
+      "category": "snacks",
+      "en": "Oreo Chocolate Pistachio 34 gm",
+      "ar": "أوريو بسكوت شوكولاته بالفستق 34 جم",
+      "size": {
+        "amount": 0.034,
+        "unit": "kg",
+        "label": "34 g"
+      }
+    },
     "pd164171": {
       "category": "snacks",
       "en": "Oreo Chocolate Pistachio 12 pcs 34 gm",
@@ -232197,6 +232768,16 @@
         "label": "100 g"
       }
     },
+    "pd164733": {
+      "category": "snacks",
+      "en": "Bitecone Mini Cone Filled With Hazelnut And Chocolate 100g",
+      "ar": "بايتكون مخروطة بندق وشوكو 100غ",
+      "size": {
+        "amount": 0.1,
+        "unit": "kg",
+        "label": "100 g"
+      }
+    },
     "pd164800": {
       "category": "snacks",
       "en": "Ritz Cheese 39.5g",
@@ -232207,6 +232788,16 @@
         "label": "39.5 g"
       }
     },
+    "pd164921": {
+      "category": "snacks",
+      "en": "Eti Darelo Milk Wafer 50g",
+      "ar": "إيتي داريلو ويفر حليب ٥٠جم",
+      "size": {
+        "amount": 0.05,
+        "unit": "kg",
+        "label": "50 g"
+      }
+    },
     "pd165043": {
       "category": "snacks",
       "en": "Tiffany Chunok's Choco Dip Chookies 38g",
@@ -232215,6 +232806,36 @@
         "amount": 0.038,
         "unit": "kg",
         "label": "38 g"
+      }
+    },
+    "pd165046": {
+      "category": "snacks",
+      "en": "Roshen Roshetto Peanut Wafer Bars With Peanut Filling In Cocoa Compound Coating 34g",
+      "ar": "روشن روشيتو لوح ويفر فول ٣٤جم",
+      "size": {
+        "amount": 0.034,
+        "unit": "kg",
+        "label": "34 g"
+      }
+    },
+    "pd165047": {
+      "category": "snacks",
+      "en": "Roshen Johnny Krocker Choco Wafers With Chocolate Flavoured Cream In Chocolate 350g",
+      "ar": "روشن جوني ويفر شوكو ٣٥٠جم",
+      "size": {
+        "amount": 0.35,
+        "unit": "kg",
+        "label": "350 g"
+      }
+    },
+    "pd165048": {
+      "category": "snacks",
+      "en": "Roshen Johnny Krocker Milk Wafers With Milky Cream In Chocolate 350g",
+      "ar": "روشن جوني ويفر حليب ٣٥٠جم",
+      "size": {
+        "amount": 0.35,
+        "unit": "kg",
+        "label": "350 g"
       }
     },
     "pd165086": {
@@ -232235,6 +232856,16 @@
         "amount": 0.234,
         "unit": "kg",
         "label": "234 g"
+      }
+    },
+    "pd165088": {
+      "category": "snacks",
+      "en": "Yan Yan Hazelnut 44g",
+      "ar": "يان يان بالبندق 44 جم",
+      "size": {
+        "amount": 0.044,
+        "unit": "kg",
+        "label": "44 g"
       }
     },
     "pd165194": {
@@ -232277,10 +232908,40 @@
         "label": "39.5 g"
       }
     },
+    "pd165237": {
+      "category": "snacks",
+      "en": "Ritz Sour Cream 12x39.5g",
+      "ar": "ريتز بسكويت بالبهارات12*39.9جم",
+      "size": {
+        "amount": 0.474,
+        "unit": "kg",
+        "label": "12 × 39.5 g"
+      }
+    },
+    "pd165238": {
+      "category": "snacks",
+      "en": "Ritz Pizza 12x39.5g",
+      "ar": "ريتز بسكويت بالبيتزا 12*39.9جم",
+      "size": {
+        "amount": 0.474,
+        "unit": "kg",
+        "label": "12 × 39.5 g"
+      }
+    },
     "pd165271": {
       "category": "snacks",
       "en": "Mcvities Joy C-Cake Raspberry Mini 28g",
       "ar": "مكفيتز جوي توت تشيزكيك 28ج",
+      "size": {
+        "amount": 0.028,
+        "unit": "kg",
+        "label": "28 g"
+      }
+    },
+    "pd165272": {
+      "category": "snacks",
+      "en": "Mcvities Joy Toffee Car Mini 28g",
+      "ar": "مكفيتز جوي كراميل حلوى 28ج",
       "size": {
         "amount": 0.028,
         "unit": "kg",
@@ -232315,6 +232976,36 @@
         "amount": 0.38,
         "unit": "kg",
         "label": "380 g"
+      }
+    },
+    "pd165287": {
+      "category": "snacks",
+      "en": "Roma Apetito Bbq 12x18.5g",
+      "ar": "روما أبيتيتو باربيكيو12*18.5ج",
+      "size": {
+        "amount": 0.222,
+        "unit": "kg",
+        "label": "12 × 18.5 g"
+      }
+    },
+    "pd165288": {
+      "category": "snacks",
+      "en": "Roma Apetito Sour Cream 12x18.5g",
+      "ar": "روما أبيتيتو كريمة حامض12*18ج",
+      "size": {
+        "amount": 0.222,
+        "unit": "kg",
+        "label": "12 × 18.5 g"
+      }
+    },
+    "pd165289": {
+      "category": "snacks",
+      "en": "Roma Apetito Pizza 12x18.5g",
+      "ar": "روما أبيتيتو باربيكيو12*18.5جم",
+      "size": {
+        "amount": 0.222,
+        "unit": "kg",
+        "label": "12 × 18.5 g"
       }
     },
     "pd165302": {
@@ -232375,6 +233066,46 @@
         "amount": 0.085,
         "unit": "kg",
         "label": "85 g"
+      }
+    },
+    "pd165308": {
+      "category": "snacks",
+      "en": "Deemah Choco Cream Biscuit 12x27g",
+      "ar": "ديمة بسكويت كريمة شيكو12*27غ",
+      "size": {
+        "amount": 0.324,
+        "unit": "kg",
+        "label": "12 × 27 g"
+      }
+    },
+    "pd165311": {
+      "category": "snacks",
+      "en": "Deemah Neo Vanilla Cream Biscuit 12x30g",
+      "ar": "ديمة بسكوت كريمةفانيلا12*30 غ",
+      "size": {
+        "amount": 0.36,
+        "unit": "kg",
+        "label": "12 × 30 g"
+      }
+    },
+    "pd165312": {
+      "category": "snacks",
+      "en": "Deemah Vanilla Cream Biscuit 12x27g",
+      "ar": "ديمة بسكويت كريمة فانيليا1*27غ",
+      "size": {
+        "amount": 0.324,
+        "unit": "kg",
+        "label": "12 × 27 g"
+      }
+    },
+    "pd165313": {
+      "category": "snacks",
+      "en": "Deemah Coconut Cream Biscuit 12x27g",
+      "ar": "ديمة بسكويت كريمة جوزهند12*27غ",
+      "size": {
+        "amount": 0.324,
+        "unit": "kg",
+        "label": "12 × 27 g"
       }
     },
     "pd165347": {
@@ -232600,7 +233331,7 @@
     "pd25484": {
       "category": "snacks",
       "en": "Batook Nova Chewing Gum Spearmint Sugar-Free 20 x 12.5g",
-      "ar": "Batook Nova Chewing Gum Spearmint Sugar-Free 20 x 12.5g",
+      "ar": "باتوك نوفا علكة نعناع بارد خالية من السكر 20 × 12.5 جم",
       "size": {
         "amount": 0.25,
         "unit": "kg",
@@ -233469,16 +234200,6 @@
         "amount": 0.12,
         "unit": "kg",
         "label": "120 g"
-      }
-    },
-    "pd17591": {
-      "category": "snacks",
-      "en": "Baja Barbeque Mixed Nuts 450g",
-      "ar": "باجة مكسرات باربكيو مشكلة 450 جم",
-      "size": {
-        "amount": 0.45,
-        "unit": "kg",
-        "label": "450 g"
       }
     },
     "pd156675": {
@@ -234729,16 +235450,6 @@
         "amount": 0.038,
         "unit": "kg",
         "label": "38 g"
-      }
-    },
-    "pd19893": {
-      "category": "snacks",
-      "en": "Borgat Bears Tubs 160g",
-      "ar": "بورغات بيرز توبس 160جم",
-      "size": {
-        "amount": 0.16,
-        "unit": "kg",
-        "label": "160 g"
       }
     },
     "pd34391": {
@@ -236180,7 +236891,7 @@
     "pd162022": {
       "category": "snacks",
       "en": "Sour Strips Pink Lemonade Candy 96g",
-      "ar": "Sour Strips Pink Lemonade Candy 96g",
+      "ar": "سور ستريبس حلوى ليمون وردي 96 جم",
       "size": {
         "amount": 0.096,
         "unit": "kg",
@@ -236315,6 +237026,16 @@
         "amount": 0.15,
         "unit": "kg",
         "label": "150 g"
+      }
+    },
+    "pd164856": {
+      "category": "snacks",
+      "en": "Haribo Harry Potter 70g",
+      "ar": "هاريبو هاري بوتر70 جم",
+      "size": {
+        "amount": 0.07,
+        "unit": "kg",
+        "label": "70 g"
       }
     },
     "pd164920": {
@@ -240786,16 +241507,6 @@
         "label": "750 g"
       }
     },
-    "pd24850": {
-      "category": "frozen",
-      "en": "Al Kabeer Chicken Burger Jumbo 1kg",
-      "ar": "Al Kabeer Chicken Burger Jumbo 1kg",
-      "size": {
-        "amount": 1,
-        "unit": "kg",
-        "label": "1 kg"
-      }
-    },
     "pd52002": {
       "category": "frozen",
       "en": "Sadia Chicken Nuggets 400g",
@@ -242186,16 +242897,6 @@
         "label": "350 g"
       }
     },
-    "pd15376": {
-      "category": "frozen",
-      "en": "Sunbulah Frozen Beef Burger 1kg",
-      "ar": "السنبلة برجر لحم مجمد 1كجم",
-      "size": {
-        "amount": 1,
-        "unit": "kg",
-        "label": "1 kg"
-      }
-    },
     "pd40007": {
       "category": "frozen",
       "en": "Dari Frozen Quail 600g",
@@ -243108,7 +243809,7 @@
     "pd35165": {
       "category": "frozen",
       "en": "Al Watania Frozen Chicken 1300 gm",
-      "ar": "Al Watania Frozen Chicken 1300 gm",
+      "ar": "الوطنية دجاج مجمد 1300 جرام",
       "size": {
         "amount": 1.3,
         "unit": "kg",
@@ -243689,6 +244390,16 @@
       "category": "frozen",
       "en": "Bashayer Frozen Breaded Chicken Popcorn 750g",
       "ar": "بشاير فشار دجاج مغلف بالبقسماط مجمد 750 جم",
+      "size": {
+        "amount": 0.75,
+        "unit": "kg",
+        "label": "750 g"
+      }
+    },
+    "pd162207": {
+      "category": "frozen",
+      "en": "Bashayer Frozen Chicken Nuggets 750g",
+      "ar": "بشاير ناجتس دجاج مجمدة 750 جم",
       "size": {
         "amount": 0.75,
         "unit": "kg",
@@ -245815,16 +246526,6 @@
         "label": "500 ml"
       }
     },
-    "pd23434": {
-      "category": "frozen",
-      "en": "Kwality Ice Cream Mango 500ml",
-      "ar": "كواليتي آيس كريم مانجو 500 مل",
-      "size": {
-        "amount": 0.5,
-        "unit": "litre",
-        "label": "500 ml"
-      }
-    },
     "pd147755": {
       "category": "frozen",
       "en": "Almarai Ice Cream Sandwich Cookie Vanilla 100ml",
@@ -246665,6 +247366,26 @@
         "label": "40 g"
       }
     },
+    "pd161132": {
+      "category": "frozen",
+      "en": "Trü Frü Frozen Pineapples Double Immersed White Chocolate & Coconut 200g",
+      "ar": "ترو فرو أناناس مجمد مغطى بطبقتين من الشوكولاتة البيضاء وجوز الهند 200 جم",
+      "size": {
+        "amount": 0.2,
+        "unit": "kg",
+        "label": "200 g"
+      }
+    },
+    "pd152399": {
+      "category": "frozen",
+      "en": "Good Seoul Frozen Korean Style Cheese Corn Dog 320g",
+      "ar": "جود سول كورندوج مجمد على طريقة كورية بالجبن 320 جم",
+      "size": {
+        "amount": 0.32,
+        "unit": "kg",
+        "label": "320 g"
+      }
+    },
     "pd17187": {
       "category": "frozen",
       "en": "Americana Shish Taouk 400g",
@@ -247189,11 +247910,6 @@
       "category": "ready_to_eat",
       "en": "Greenland Grilled Olive Stuffed with Labneh",
       "ar": "جرينلاند زيتون مشوي محشي لبنة"
-    },
-    "pd137982": {
-      "category": "ready_to_eat",
-      "en": "Makdous Stuffed Eggplant",
-      "ar": "مكدوس"
     },
     "pd29701": {
       "category": "ready_to_eat",
@@ -260607,6 +261323,15 @@
         "label": "3 L"
       }
     },
+    "pd51312": {
+      "category": "personal_care",
+      "en": "Panda Pure Long Loofah",
+      "ar": "ليفة طبيعية بنده",
+      "sizeLabel": [
+        "1 Piece",
+        "1 قطعة"
+      ]
+    },
     "pd64063": {
       "category": "personal_care",
       "en": "Enchanteur Perfumed Shower Gel Allure 250ml",
@@ -262674,15 +263399,6 @@
       "sizeLabel": [
         "114 Pieces",
         "114 قطعة"
-      ]
-    },
-    "pd162678": {
-      "category": "personal_care",
-      "en": "Sofy Clean & Pure Large Unscented Pantyliners 114 Pads",
-      "ar": "سوفي فوط صحية يومية كلين آند بيور كبيرة غير معطرة 114 فوطة",
-      "sizeLabel": [
-        "114 Pieces",
-        "114 قطع"
       ]
     },
     "pd162679": {
