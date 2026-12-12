@@ -864,6 +864,12 @@
         "path": "soft-n-cool-2-ply-toilet-rolls-10x400sheets-1RDG6F",
         "qty": 1,
         "similar": true
+      },
+      "baidar_tomato_paste_135g": {
+        "path": "baidar-tomato-paste-135g-P794JK",
+        "qty": 1,
+        "auto": true,
+        "matchedAt": "2026-12-12T14:12:39.651Z"
       }
     }
   }

@@ -1,0 +1,179 @@
+{
+  "at": "2026-12-12T14:12:39.651Z",
+  "matched": [
+    {
+      "storeId": "hungerstation",
+      "productId": "baidar_tomato_paste_135g",
+      "why": "new",
+      "name": "Baidar Tomato Paste 135g",
+      "path": "baidar-tomato-paste-135g-P794JK"
+    }
+  ],
+  "notFound": [
+    {
+      "storeId": "panda",
+      "productId": "lettuce",
+      "why": "new"
+    },
+    {
+      "storeId": "panda",
+      "productId": "lamb",
+      "why": "new"
+    },
+    {
+      "storeId": "panda",
+      "productId": "arabic_bread",
+      "why": "new"
+    },
+    {
+      "storeId": "panda",
+      "productId": "nadec_laban_800ml",
+      "why": "broken"
+    },
+    {
+      "storeId": "panda",
+      "productId": "saha_eggs_30",
+      "why": "broken"
+    },
+    {
+      "storeId": "panda",
+      "productId": "entaj_chicken_1200g",
+      "why": "broken"
+    },
+    {
+      "storeId": "panda",
+      "productId": "entaj_breast_fillet_450g",
+      "why": "broken"
+    },
+    {
+      "storeId": "panda",
+      "productId": "entaj_thighs_500g",
+      "why": "broken"
+    },
+    {
+      "storeId": "panda",
+      "productId": "heinz_mayonnaise_940g",
+      "why": "similar"
+    },
+    {
+      "storeId": "panda",
+      "productId": "pepsi_6x330ml",
+      "why": "similar"
+    },
+    {
+      "storeId": "panda",
+      "productId": "dac_floor_cleaner_3l",
+      "why": "similar"
+    },
+    {
+      "storeId": "panda",
+      "productId": "kitchen_towels_8",
+      "why": "similar"
+    },
+    {
+      "storeId": "panda",
+      "productId": "garbage_bags_50gal",
+      "why": "similar"
+    },
+    {
+      "storeId": "panda",
+      "productId": "toilet_paper_10",
+      "why": "new"
+    },
+    {
+      "storeId": "hungerstation",
+      "productId": "garlic",
+      "why": "new"
+    },
+    {
+      "storeId": "hungerstation",
+      "productId": "watermelon",
+      "why": "new"
+    },
+    {
+      "storeId": "hungerstation",
+      "productId": "salmon",
+      "why": "new"
+    },
+    {
+      "storeId": "hungerstation",
+      "productId": "samoon",
+      "why": "new"
+    },
+    {
+      "storeId": "hungerstation",
+      "productId": "entaj_breast_fillet_450g",
+      "why": "similar"
+    },
+    {
+      "storeId": "hungerstation",
+      "productId": "entaj_thighs_500g",
+      "why": "similar"
+    },
+    {
+      "storeId": "hungerstation",
+      "productId": "tanmiah_wings_450g",
+      "why": "similar"
+    },
+    {
+      "storeId": "hungerstation",
+      "productId": "americana_burger_1kg",
+      "why": "similar"
+    },
+    {
+      "storeId": "hungerstation",
+      "productId": "abukass_basmati_5kg",
+      "why": "similar"
+    },
+    {
+      "storeId": "hungerstation",
+      "productId": "alosra_sugar_2kg",
+      "why": "new"
+    },
+    {
+      "storeId": "hungerstation",
+      "productId": "aquafina_sparkling_6x250ml",
+      "why": "similar"
+    },
+    {
+      "storeId": "hungerstation",
+      "productId": "alrabie_mango_1l",
+      "why": "similar"
+    },
+    {
+      "storeId": "hungerstation",
+      "productId": "sevenup_6x245ml",
+      "why": "similar"
+    },
+    {
+      "storeId": "hungerstation",
+      "productId": "clorox_bleach_3_78l",
+      "why": "new"
+    },
+    {
+      "storeId": "hungerstation",
+      "productId": "lux_hand_wash_500ml",
+      "why": "similar"
+    },
+    {
+      "storeId": "hungerstation",
+      "productId": "kitchen_towels_8",
+      "why": "similar"
+    },
+    {
+      "storeId": "hungerstation",
+      "productId": "garbage_bags_50gal",
+      "why": "similar"
+    },
+    {
+      "storeId": "hungerstation",
+      "productId": "orinex_foil_75sqft",
+      "why": "similar"
+    },
+    {
+      "storeId": "hungerstation",
+      "productId": "toilet_paper_10",
+      "why": "similar"
+    }
+  ]
+}
