@@ -1,0 +1,47 @@
+# Amazon.sa prices through Amazon's Creators API, every hour (Amazon's
+# guidance is to cache offer prices for at most 1 hour). Adds store "amazon"
+# to collector/out/prices.json; the other stores are left as they are.
+# Needs repository secrets AMAZON_CREDENTIAL_ID, AMAZON_CREDENTIAL_SECRET and
+# AMAZON_PARTNER_TAG; without them the job does nothing.
+name: Collect Amazon prices
+
+on:
+  schedule:
+    - cron: '20 * * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  # Same group as the main collector, so the two never push at the same time.
+  group: collect-prices
+  cancel-in-progress: false
+
+jobs:
+  amazon:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Collect Amazon prices
+        env:
+          AMAZON_CREDENTIAL_ID: ${{ secrets.AMAZON_CREDENTIAL_ID }}
+          AMAZON_CREDENTIAL_SECRET: ${{ secrets.AMAZON_CREDENTIAL_SECRET }}
+          AMAZON_PARTNER_TAG: ${{ secrets.AMAZON_PARTNER_TAG }}
+        run: node collector/amazon.mjs
+      - name: Publish prices.json
+        run: |
+          git config user.name "tawfir-price-bot"
+          git config user.email "tawfir-price-bot@users.noreply.github.com"
+          git add collector/out/prices.json collector/amazon-matches.json 2>/dev/null || git add collector/out/prices.json
+          if git diff --cached --quiet; then
+            echo "No price changes."
+          else
+            git commit -m "Update Amazon prices $(date -u +'%Y-%m-%d %H:%M') UTC"
+            git pull --rebase
+            git push
+          fi

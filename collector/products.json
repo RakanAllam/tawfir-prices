@@ -1,0 +1,936 @@
+[
+  {
+    "id": "tomatoes",
+    "category": "fruit_veg",
+    "unit": "kg",
+    "query": "Tomatoes"
+  },
+  {
+    "id": "cucumbers",
+    "category": "fruit_veg",
+    "unit": "kg",
+    "query": "Cucumbers"
+  },
+  {
+    "id": "potatoes",
+    "category": "fruit_veg",
+    "unit": "kg",
+    "query": "Potatoes"
+  },
+  {
+    "id": "onions",
+    "category": "fruit_veg",
+    "unit": "kg",
+    "query": "Red onions"
+  },
+  {
+    "id": "garlic",
+    "category": "fruit_veg",
+    "unit": "kg",
+    "query": "Garlic"
+  },
+  {
+    "id": "capsicum",
+    "category": "fruit_veg",
+    "unit": "kg",
+    "query": "Green capsicum"
+  },
+  {
+    "id": "eggplant",
+    "category": "fruit_veg",
+    "unit": "kg",
+    "query": "Eggplant"
+  },
+  {
+    "id": "carrots",
+    "category": "fruit_veg",
+    "unit": "kg",
+    "query": "Carrots"
+  },
+  {
+    "id": "lettuce",
+    "category": "fruit_veg",
+    "unit": "pack",
+    "query": "Iceberg lettuce 1 head"
+  },
+  {
+    "id": "bananas",
+    "category": "fruit_veg",
+    "unit": "kg",
+    "query": "Bananas"
+  },
+  {
+    "id": "apples",
+    "category": "fruit_veg",
+    "unit": "kg",
+    "query": "Red apples"
+  },
+  {
+    "id": "oranges",
+    "category": "fruit_veg",
+    "unit": "kg",
+    "query": "Navel oranges"
+  },
+  {
+    "id": "lemons",
+    "category": "fruit_veg",
+    "unit": "kg",
+    "query": "Lemons"
+  },
+  {
+    "id": "grapes",
+    "category": "fruit_veg",
+    "unit": "kg",
+    "query": "Red grapes"
+  },
+  {
+    "id": "avocado",
+    "category": "fruit_veg",
+    "unit": "kg",
+    "query": "Hass avocado"
+  },
+  {
+    "id": "watermelon",
+    "category": "fruit_veg",
+    "unit": "kg",
+    "query": "Watermelon"
+  },
+  {
+    "id": "beef_cubes",
+    "category": "meat_poultry",
+    "unit": "kg",
+    "query": "Beef cubes"
+  },
+  {
+    "id": "lamb",
+    "category": "meat_poultry",
+    "unit": "kg",
+    "query": "Naimi lamb"
+  },
+  {
+    "id": "salmon",
+    "category": "meat_poultry",
+    "unit": "kg",
+    "query": "Salmon fillet"
+  },
+  {
+    "id": "arabic_bread",
+    "category": "bakery",
+    "unit": "pack",
+    "query": "Arabic bread 1 bag"
+  },
+  {
+    "id": "brown_bread",
+    "category": "bakery",
+    "unit": "kg",
+    "query": "Brown sliced bread"
+  },
+  {
+    "id": "samoon",
+    "category": "bakery",
+    "unit": "pack",
+    "query": "Samouli bread 6 pieces"
+  },
+  {
+    "id": "almarai_milk_1l",
+    "category": "dairy_eggs",
+    "unit": "pack",
+    "query": "Almarai Fresh Milk Full Fat 1 L",
+    "measure": {
+      "amount": 1,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "almarai_milk_2l",
+    "category": "dairy_eggs",
+    "unit": "pack",
+    "query": "Almarai Fresh Milk Full Fat 2 L",
+    "measure": {
+      "amount": 2,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "nadec_milk_800ml",
+    "category": "dairy_eggs",
+    "unit": "pack",
+    "query": "Nadec Fresh Milk Full Fat 800 ml",
+    "measure": {
+      "amount": 0.8,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "almarai_uht_1l",
+    "category": "dairy_eggs",
+    "unit": "pack",
+    "query": "Almarai Long Life Milk Full Fat 1 L",
+    "measure": {
+      "amount": 1,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "almarai_laban_1l",
+    "category": "dairy_eggs",
+    "unit": "pack",
+    "query": "Almarai Fresh Laban Full Fat 1 L",
+    "measure": {
+      "amount": 1,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "almarai_laban_2l",
+    "category": "dairy_eggs",
+    "unit": "pack",
+    "query": "Almarai Fresh Laban Full Fat 2 L",
+    "measure": {
+      "amount": 2,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "nadec_laban_800ml",
+    "category": "dairy_eggs",
+    "unit": "pack",
+    "query": "Nadec Fresh Laban Full Fat 800 ml",
+    "measure": {
+      "amount": 0.8,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "almarai_labneh_700g",
+    "category": "dairy_eggs",
+    "unit": "pack",
+    "query": "Almarai Labneh Turkish Style Full Fat 700 g",
+    "measure": {
+      "amount": 0.7,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "alsafi_labneh_400g",
+    "category": "dairy_eggs",
+    "unit": "pack",
+    "query": "Al Safi Creamy Labneh 400 g",
+    "measure": {
+      "amount": 0.4,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "saha_eggs_30",
+    "category": "dairy_eggs",
+    "unit": "pack",
+    "query": "Saha White Eggs Medium 30 eggs"
+  },
+  {
+    "id": "puck_cheddar_slices_200g",
+    "category": "dairy_eggs",
+    "unit": "pack",
+    "query": "Puck Cheddar Cheese Slices 200 g",
+    "measure": {
+      "amount": 0.2,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "kraft_cheddar_480g",
+    "category": "dairy_eggs",
+    "unit": "pack",
+    "query": "Kraft Cheddar Cheese Spread Jar 480 g",
+    "measure": {
+      "amount": 0.48,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "almarai_feta_200g",
+    "category": "dairy_eggs",
+    "unit": "pack",
+    "query": "Almarai Feta Cheese Full Fat 200 g",
+    "measure": {
+      "amount": 0.2,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "three_cows_mozzarella_900g",
+    "category": "dairy_eggs",
+    "unit": "pack",
+    "query": "Three Cows Shredded Mozzarella 900 g",
+    "measure": {
+      "amount": 0.9,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "nadec_mozzarella_200g",
+    "category": "dairy_eggs",
+    "unit": "pack",
+    "query": "Nadec Shredded Mozzarella 200 g",
+    "measure": {
+      "amount": 0.2,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "puck_cream_cheese_500g",
+    "category": "dairy_eggs",
+    "unit": "pack",
+    "query": "Puck Cream Cheese Jar 500 g",
+    "measure": {
+      "amount": 0.5,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "lurpak_unsalted_400g",
+    "category": "dairy_eggs",
+    "unit": "pack",
+    "query": "Lurpak Soft Butter Unsalted 400 g",
+    "measure": {
+      "amount": 0.4,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "almarai_butter_100g",
+    "category": "dairy_eggs",
+    "unit": "pack",
+    "query": "Almarai Butter Unsalted 100 g",
+    "measure": {
+      "amount": 0.1,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "puck_cooking_cream_1l",
+    "category": "dairy_eggs",
+    "unit": "pack",
+    "query": "Puck Cooking Cream 1 L",
+    "measure": {
+      "amount": 1,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "nadec_cooking_cream_1l",
+    "category": "dairy_eggs",
+    "unit": "pack",
+    "query": "Nadec Cooking Cream 1 L",
+    "measure": {
+      "amount": 1,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "entaj_chicken_1000g",
+    "category": "meat_poultry",
+    "unit": "pack",
+    "query": "Entaj Fresh Whole Chicken 1 kg",
+    "measure": {
+      "amount": 1,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "entaj_chicken_1200g",
+    "category": "meat_poultry",
+    "unit": "pack",
+    "query": "Entaj Fresh Whole Chicken 1.2 kg",
+    "measure": {
+      "amount": 1.2,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "radwa_frozen_chicken_1kg",
+    "category": "meat_poultry",
+    "unit": "pack",
+    "query": "Radwa Frozen Chicken 1 kg",
+    "measure": {
+      "amount": 1,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "sadia_griller_1kg",
+    "category": "meat_poultry",
+    "unit": "pack",
+    "query": "Sadia Frozen Whole Chicken Griller 1 kg",
+    "measure": {
+      "amount": 1,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "dari_chicken_breast_1kg",
+    "category": "meat_poultry",
+    "unit": "pack",
+    "query": "Dari Frozen Tender Chicken Breast 1 kg",
+    "measure": {
+      "amount": 1,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "entaj_breast_fillet_450g",
+    "category": "meat_poultry",
+    "unit": "pack",
+    "query": "Entaj Fresh Chicken Breast Fillet 450 g",
+    "measure": {
+      "amount": 0.45,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "entaj_thighs_500g",
+    "category": "meat_poultry",
+    "unit": "pack",
+    "query": "Entaj Fresh Chicken Thighs 500 g",
+    "measure": {
+      "amount": 0.5,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "tanmiah_wings_450g",
+    "category": "meat_poultry",
+    "unit": "pack",
+    "query": "Tanmiah Fresh Chicken Wings 450 g",
+    "measure": {
+      "amount": 0.45,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "americana_minced_beef_400g",
+    "category": "meat_poultry",
+    "unit": "pack",
+    "query": "Americana Minced Beef 400 g",
+    "measure": {
+      "amount": 0.4,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "americana_burger_1kg",
+    "category": "meat_poultry",
+    "unit": "pack",
+    "query": "Americana Beef Burger 1 kg",
+    "measure": {
+      "amount": 1,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "lusine_white_bread_600g",
+    "category": "bakery",
+    "unit": "pack",
+    "query": "L'usine White Sliced Bread 600 g",
+    "measure": {
+      "amount": 0.6,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "lusine_milk_bread_275g",
+    "category": "bakery",
+    "unit": "pack",
+    "query": "L'usine Milk Sliced Bread 275 g",
+    "measure": {
+      "amount": 0.275,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "lusine_brioche_buns_400g",
+    "category": "bakery",
+    "unit": "pack",
+    "query": "L'usine Brioche Burger Buns 400 g",
+    "measure": {
+      "amount": 0.4,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "lusine_tortilla_240g",
+    "category": "bakery",
+    "unit": "pack",
+    "query": "L'usine Multigrain Tortilla Wraps 240 g",
+    "measure": {
+      "amount": 0.24,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "lusine_croissant_85g",
+    "category": "bakery",
+    "unit": "pack",
+    "query": "L'usine Butter Croissant 85 g",
+    "measure": {
+      "amount": 0.085,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "abukass_basmati_10kg",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Abu Kass Indian White Basmati Rice 10 kg",
+    "measure": {
+      "amount": 10,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "abukass_basmati_5kg",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Abu Kass Indian White Basmati Rice 5 kg",
+    "measure": {
+      "amount": 5,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "alaila_basmati_5kg",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Al Aila White Basmati Rice 5 kg",
+    "measure": {
+      "amount": 5,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "sunwhite_calrose_2kg",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Sunwhite Calrose Rice 2 kg",
+    "measure": {
+      "amount": 2,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "alosra_sugar_2kg",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Al Osra Fine Sugar 2 kg",
+    "measure": {
+      "amount": 2,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "kuwaiti_flour_1kg",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Kuwaiti All-Purpose Flour 1 kg",
+    "measure": {
+      "amount": 1,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "sasa_salt_700g",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Sasa Iodized Salt 700 g",
+    "measure": {
+      "amount": 0.7,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "rahma_olive_oil_500ml",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Rahma Extra Virgin Olive Oil 500 ml",
+    "measure": {
+      "amount": 0.5,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "almarai_olive_oil_500ml",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Almarai Extra Virgin Olive Oil 500 ml",
+    "measure": {
+      "amount": 0.5,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "noor_sunflower_2x1_5l",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Noor Sunflower Oil Twin Pack 2 × 1500 ml",
+    "measure": {
+      "amount": 3,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "almarai_ghee_400g",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Almarai Butter Ghee 400 g",
+    "measure": {
+      "amount": 0.4,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "farm_ghee_800g",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Farm Butter Ghee 800 g",
+    "measure": {
+      "amount": 0.8,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "perfetto_penne_500g",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Perfetto Penne Rigati Pasta 500 g",
+    "measure": {
+      "amount": 0.5,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "zain_red_lentils_800g",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Zain Red Lentils 800 g",
+    "measure": {
+      "amount": 0.8,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "zain_chickpeas_800g",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Zain Chickpeas 800 g",
+    "measure": {
+      "amount": 0.8,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "alkhair_tuna_185g",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Al Khair Light Meat Tuna in Sunflower Oil 185 g",
+    "measure": {
+      "amount": 0.185,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "baidar_tomato_paste_135g",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Baidar Tomato Paste 135 g",
+    "measure": {
+      "amount": 0.135,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "heinz_ketchup_910g",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Heinz Tomato Ketchup 910 g",
+    "measure": {
+      "amount": 0.91,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "heinz_mayonnaise_940g",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Heinz Classic Creamy Mayonnaise 940 g",
+    "measure": {
+      "amount": 0.94,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "alshifa_honey_1kg",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Al Shifa Natural Honey 1 kg",
+    "measure": {
+      "amount": 1,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "almarai_honey_500g",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Almarai Wild Flower Honey 500 g",
+    "measure": {
+      "amount": 0.5,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "siafa_khudri_400g",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Siafa Khudri Dates 400 g",
+    "measure": {
+      "amount": 0.4,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "quaker_oats_500g",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Quaker White Oats 500 g",
+    "measure": {
+      "amount": 0.5,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "kelloggs_cornflakes_500g",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Kellogg's Corn Flakes 500 g",
+    "measure": {
+      "amount": 0.5,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "rabea_tea_100",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Rabea Extra Strong Tea Bags 100 bags"
+  },
+  {
+    "id": "alkbous_tea_454g",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Al Kbous Fine Black Tea 454 g",
+    "measure": {
+      "amount": 0.454,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "alkhair_saudi_coffee_10x30g",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Al Khair Saudi Coffee with Cardamom 10 × 30 g",
+    "measure": {
+      "amount": 0.3,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "nescafe_red_mug_190g",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Nescafé Red Mug Instant Coffee 190 g",
+    "measure": {
+      "amount": 0.19,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "melitta_gold_100g",
+    "category": "pantry",
+    "unit": "pack",
+    "query": "Melitta Gold Instant Coffee 100 g",
+    "measure": {
+      "amount": 0.1,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "nova_water_40x330ml",
+    "category": "drinks",
+    "unit": "pack",
+    "query": "Nova Drinking Water 40 × 330 ml",
+    "measure": {
+      "amount": 13.2,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "berain_water_24x200ml",
+    "category": "drinks",
+    "unit": "pack",
+    "query": "Berain Drinking Water 24 × 200 ml",
+    "measure": {
+      "amount": 4.8,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "aquafina_sparkling_6x250ml",
+    "category": "drinks",
+    "unit": "pack",
+    "query": "Aquafina Sparkling Water 6 × 250 ml",
+    "measure": {
+      "amount": 1.5,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "alrabie_orange_1l",
+    "category": "drinks",
+    "unit": "pack",
+    "query": "Al Rabie Orange Juice 1 L",
+    "measure": {
+      "amount": 1,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "alrabie_apple_1l",
+    "category": "drinks",
+    "unit": "pack",
+    "query": "Al Rabie Apple Juice 1 L",
+    "measure": {
+      "amount": 1,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "alrabie_mango_1l",
+    "category": "drinks",
+    "unit": "pack",
+    "query": "Al Rabie Mango Juice 1 L",
+    "measure": {
+      "amount": 1,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "pepsi_6x330ml",
+    "category": "drinks",
+    "unit": "pack",
+    "query": "Pepsi Cans 6 × 330 ml",
+    "measure": {
+      "amount": 1.98,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "sevenup_6x245ml",
+    "category": "drinks",
+    "unit": "pack",
+    "query": "7UP Cans 6 × 245 ml",
+    "measure": {
+      "amount": 1.47,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "fairy_lemon_900ml",
+    "category": "household",
+    "unit": "pack",
+    "query": "Fairy Plus Lemon Dishwashing Liquid 900 ml",
+    "measure": {
+      "amount": 0.9,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "persil_gel_lavender_7l",
+    "category": "household",
+    "unit": "pack",
+    "query": "Persil Power Gel Lavender 7 L",
+    "measure": {
+      "amount": 7,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "ariel_powder_6kg",
+    "category": "household",
+    "unit": "pack",
+    "query": "Ariel Power Clean Laundry Powder 6 kg",
+    "measure": {
+      "amount": 6,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "clorox_bleach_3_78l",
+    "category": "household",
+    "unit": "pack",
+    "query": "Clorox Liquid Bleach 3.78 L",
+    "measure": {
+      "amount": 3.78,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "dac_floor_cleaner_3l",
+    "category": "household",
+    "unit": "pack",
+    "query": "DAC Multipurpose Floor Cleaner 3 L",
+    "measure": {
+      "amount": 3,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "lux_hand_wash_500ml",
+    "category": "household",
+    "unit": "pack",
+    "query": "Lux Hand Wash 500 ml",
+    "measure": {
+      "amount": 0.5,
+      "unit": "litre"
+    }
+  },
+  {
+    "id": "mouchoir_tissues_10x160",
+    "category": "household",
+    "unit": "pack",
+    "query": "Mouchoir Facial Tissues 10 × 160 tissues"
+  },
+  {
+    "id": "kitchen_towels_8",
+    "category": "household",
+    "unit": "pack",
+    "query": "Kitchen Towel Rolls 8 rolls"
+  },
+  {
+    "id": "garbage_bags_50gal",
+    "category": "household",
+    "unit": "pack",
+    "query": "Garbage Bags 50 Gallon 20 bags"
+  },
+  {
+    "id": "orinex_foil_75sqft",
+    "category": "household",
+    "unit": "pack",
+    "query": "Orinex Heavy Duty Aluminium Foil 75 sq ft"
+  },
+  {
+    "id": "toilet_paper_10",
+    "category": "household",
+    "unit": "pack",
+    "query": "Toilet Paper Rolls 10 rolls"
+  }
+]
