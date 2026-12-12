@@ -31,3 +31,24 @@ prices for at most 1 hour, so the app hides older ones.
   entry. "No match" is retried weekly; at most 25 new searches per run.
 - `products.json` is exported from the app with `node scripts/export-products.mjs`.
 - `collect.mjs` keeps the Amazon prices when it rewrites `prices.json`.
+
+## Automatic matching (weekly)
+
+`collector/match.mjs` (run on Mondays by `.github/workflows/match.yml`) finds a
+store page for each product in `collector/products.json` that has none, whose
+page failed in the last run, or that is linked to a "similar item". It adds
+only confident matches to `sources.json`, marked `"auto": true`:
+
+- the product's brand (first word) is in the listing name;
+- at least 80% of the product's words are in the listing, and at least 60% of
+  the listing's words are in the product (so "Garlic" never matches "Garlic &
+  Herb Cream Cheese");
+- every number in the product's name is in the listing (75 sq ft ≠ 50 sq ft);
+- the same pack size (weight, volume or piece count);
+- never a page already marked "similar" by hand.
+
+Candidates: Panda's department pages the collector already reads (no extra
+requests), and HungerStation's public product sitemap, each candidate page
+fetched once to confirm (at most 60 pages a run, 1.5 s apart).
+`collector/out/match-report.json` lists what was matched and what is still not
+found. Run by hand with `node collector/match.mjs --dry-run` to see without saving.

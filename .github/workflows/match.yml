@@ -1,0 +1,43 @@
+# Once a week: finds store pages for products that have none, whose page broke,
+# or that are linked to a "similar item", and adds confident matches to
+# collector/sources.json (marked "auto": true). The next price run reads them.
+# See collector/match.mjs for the matching rules; out/match-report.json lists
+# what was matched and what is still not found.
+name: Match products to store pages
+
+on:
+  schedule:
+    # Mondays 05:00 Riyadh time, after the night's prices
+    - cron: '0 2 * * 1'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-prices
+  cancel-in-progress: false
+
+jobs:
+  match:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Match products
+        run: node collector/match.mjs
+      - name: Publish matches
+        run: |
+          git config user.name "tawfir-price-bot"
+          git config user.email "tawfir-price-bot@users.noreply.github.com"
+          git add collector/sources.json collector/out/match-report.json
+          if git diff --cached --quiet; then
+            echo "No new matches."
+          else
+            git commit -m "Match products to store pages $(date -u +'%Y-%m-%d') UTC"
+            git pull --rebase
+            git push
+          fi
