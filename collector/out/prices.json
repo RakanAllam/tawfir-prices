@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:31:51.660Z",
+  "generatedAt": "2026-12-15T16:26:28.979Z",
   "stores": {
     "panda": {
       "tomatoes": {
@@ -243,20 +243,6 @@
           "amount": 1,
           "unit": "litre",
           "label": "1 L"
-        }
-      },
-      "almarai_laban_2l": {
-        "price": 12.5,
-        "listedPrice": 12.5,
-        "qty": 1,
-        "inStock": true,
-        "name": "Almarai Laban Full Fat Bottle 2l",
-        "url": "https://panda.sa/en/p/almarai-laban-full-fat-bottle-2l-16459",
-        "image": "https://images.todoorstep.com/product/323320/Ar.jpg?t=1744675200",
-        "size": {
-          "amount": 2,
-          "unit": "litre",
-          "label": "2 L"
         }
       },
       "almarai_labneh_700g": {
@@ -509,20 +495,6 @@
           "amount": 0.5,
           "unit": "kg",
           "label": "500 g"
-        }
-      },
-      "tanmiah_wings_450g": {
-        "price": 8.99,
-        "listedPrice": 8.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Tanmiah Chicken Wings 450g",
-        "url": "https://panda.sa/en/p/tanmiah-chicken-wings-450g-34453",
-        "image": "https://images.todoorstep.com/product/1140100/Ar.jpg?t=1780485772",
-        "size": {
-          "amount": 0.45,
-          "unit": "kg",
-          "label": "450 g"
         }
       },
       "americana_minced_beef_400g": {
@@ -2238,20 +2210,6 @@
           "label": "180 ml"
         }
       },
-      "pd16572": {
-        "price": 3,
-        "listedPrice": 3,
-        "qty": 1,
-        "inStock": true,
-        "name": "Almarai Laban Full Fat Bottle 360Ml",
-        "url": "https://panda.sa/en/p/almarai-laban-full-fat-bottle-360ml-16572",
-        "image": "https://images.todoorstep.com/product/3442980/Ar.jpg?t=1744675200",
-        "size": {
-          "amount": 0.36,
-          "unit": "litre",
-          "label": "360 ml"
-        }
-      },
       "pd144622": {
         "price": 30.99,
         "listedPrice": 30.99,
@@ -2609,20 +2567,6 @@
           "amount": 0.125,
           "unit": "kg",
           "label": "125 g"
-        }
-      },
-      "pd49010": {
-        "price": 5.95,
-        "listedPrice": 5.95,
-        "qty": 1,
-        "inStock": true,
-        "name": "Nada Protein Low Fat Milk Date 320Ml",
-        "url": "https://panda.sa/en/p/nada-protein-low-fat-milk-date-320ml-49010",
-        "image": "https://images.todoorstep.com/product/100218192/Ar.jpg?t=1780483553",
-        "size": {
-          "amount": 0.32,
-          "unit": "litre",
-          "label": "320 ml"
         }
       },
       "pd23025": {
@@ -3614,20 +3558,6 @@
           "label": "1 kg"
         }
       },
-      "pd22774": {
-        "price": 16,
-        "listedPrice": 16,
-        "qty": 1,
-        "inStock": true,
-        "name": "Almarai Full Fat Yoghurt 2kg",
-        "url": "https://panda.sa/en/p/almarai-full-fat-yoghurt-2kg-22774",
-        "image": "https://images.todoorstep.com/product/3331360/Ar.jpg?t=1772715133",
-        "size": {
-          "amount": 2,
-          "unit": "kg",
-          "label": "2 kg"
-        }
-      },
       "pd22797": {
         "price": 62.5,
         "listedPrice": 62.5,
@@ -4162,20 +4092,6 @@
           "amount": 0.6,
           "unit": "kg",
           "label": "6 × 100 g"
-        }
-      },
-      "pd161994": {
-        "price": 9.5,
-        "listedPrice": 9.5,
-        "qty": 1,
-        "inStock": true,
-        "name": "Almarai Chocolate Custard Dessert 6×85g",
-        "url": "https://panda.sa/en/p/almarai-chocolate-custard-dessert-6-85g-161994",
-        "image": "https://images.todoorstep.com/product/198951388/Ar.jpg",
-        "size": {
-          "amount": 0.51,
-          "unit": "kg",
-          "label": "6 × 85 g"
         }
       },
       "pd161997": {
@@ -14712,20 +14628,6 @@
           "amount": 1.5,
           "unit": "litre",
           "label": "1.5 L"
-        }
-      },
-      "pd164874": {
-        "price": 49.99,
-        "listedPrice": 49.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Afia Organic Extra Virgin Tin Olive Oil 1l",
-        "url": "https://panda.sa/en/p/afia-organic-extra-virgin-tin-olive-oil-1l-164874",
-        "image": "https://images.todoorstep.com/product/219852890/Ar.jpg",
-        "size": {
-          "amount": 1,
-          "unit": "litre",
-          "label": "1 L"
         }
       },
       "pd165355": {
@@ -35376,20 +35278,6 @@
           "label": "450 g"
         }
       },
-      "pd157980": {
-        "price": 3.66,
-        "listedPrice": 3.66,
-        "qty": 1,
-        "inStock": true,
-        "name": "Treva Light Tuna in Brine Water 140g",
-        "url": "https://panda.sa/en/p/treva-light-tuna-in-brine-water-140g-157980",
-        "image": "https://images.todoorstep.com/product/186601241/Ar.jpg?t=1783236590",
-        "size": {
-          "amount": 0.14,
-          "unit": "kg",
-          "label": "140 g"
-        }
-      },
       "pd33574": {
         "price": 6.75,
         "listedPrice": 6.75,
@@ -43552,20 +43440,6 @@
           "label": "510 g"
         }
       },
-      "pd32614": {
-        "price": 33.99,
-        "listedPrice": 33.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Nutella Hazelnut Chocolate Breakfast Spread, Jar, 1kg",
-        "url": "https://panda.sa/en/p/nutella-hazelnut-chocolate-breakfast-spread-jar-1kg-32614",
-        "image": "https://images.todoorstep.com/product/3716725/Ar.jpg?t=1784126496",
-        "size": {
-          "amount": 1,
-          "unit": "kg",
-          "label": "1 kg"
-        }
-      },
       "pd25072": {
         "price": 18.99,
         "listedPrice": 18.99,
@@ -45368,20 +45242,6 @@
           "amount": 0.36,
           "unit": "kg",
           "label": "360 g"
-        }
-      },
-      "pd164419": {
-        "price": 5,
-        "listedPrice": 5,
-        "qty": 1,
-        "inStock": true,
-        "name": "Vitrac Jam Fig 450g",
-        "url": "https://panda.sa/en/p/vitrac-jam-fig-450g-164419",
-        "image": "https://images.todoorstep.com/product/223102717/Ar.jpg",
-        "size": {
-          "amount": 0.45,
-          "unit": "kg",
-          "label": "450 g"
         }
       },
       "pd164917": {
@@ -50517,6 +50377,20 @@
         "url": "https://panda.sa/en/p/ginger-18736",
         "image": "https://images.todoorstep.com/product/448440/Ar.jpg?t=1744675200"
       },
+      "pd32609": {
+        "price": 4.99,
+        "listedPrice": 4.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Lemons Bag of 12 (Approx. 1kg)",
+        "url": "https://panda.sa/en/p/lemons-bag-of-12-approx-1kg-32609",
+        "image": "https://images.todoorstep.com/product/100126512/Ar.jpg?t=1780480700",
+        "size": {
+          "amount": 1,
+          "unit": "kg",
+          "label": "1 kg"
+        }
+      },
       "pd18691": {
         "price": 1.5,
         "listedPrice": 1.5,
@@ -50695,20 +50569,6 @@
         "name": "Red Globe Grape",
         "url": "https://panda.sa/en/p/red-globe-grape-29432",
         "image": "https://images.todoorstep.com/product/454150/Ar.jpg?t=1744675200"
-      },
-      "pd33091": {
-        "price": 6.99,
-        "listedPrice": 6.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Local Hydro Lollo Bionda Lettuce (Punnet, Approx. 250g)",
-        "url": "https://panda.sa/en/p/local-hydro-lollo-bionda-lettuce-punnet-approx-250g-33091",
-        "image": "https://images.todoorstep.com/product/100193814/Ar.jpg?t=1780482687",
-        "size": {
-          "amount": 0.25,
-          "unit": "kg",
-          "label": "250 g"
-        }
       },
       "pd26817": {
         "price": 4.25,
@@ -52370,20 +52230,6 @@
           "label": "900 g"
         }
       },
-      "pd164524": {
-        "price": 39.99,
-        "listedPrice": 39.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Fresh Diced Veal Almarai 450g",
-        "url": "https://panda.sa/en/p/fresh-diced-veal-almarai-450g-164524",
-        "image": "https://images.todoorstep.com/product/223755865/Ar.jpg",
-        "size": {
-          "amount": 0.45,
-          "unit": "kg",
-          "label": "450 g"
-        }
-      },
       "pd164525": {
         "price": 38.99,
         "listedPrice": 38.99,
@@ -52508,20 +52354,6 @@
           "amount": 1,
           "unit": "kg",
           "label": "1 kg"
-        }
-      },
-      "pd44148": {
-        "price": 17.5,
-        "listedPrice": 17.5,
-        "qty": 1,
-        "inStock": true,
-        "name": "Golden Chicken Bag 1000g",
-        "url": "https://panda.sa/en/p/golden-chicken-bag-1000g-44148",
-        "image": "https://images.todoorstep.com/product/100190709/Ar.jpg?t=1780482519",
-        "size": {
-          "amount": 1,
-          "unit": "kg",
-          "label": "1000 g"
         }
       },
       "pd32905": {
@@ -52755,20 +52587,6 @@
         "url": "https://panda.sa/en/p/fresh-camel-bone-in-34444",
         "image": "https://images.todoorstep.com/product/100135591/Ar.jpg?t=1780481014"
       },
-      "pd27629": {
-        "price": 13.5,
-        "listedPrice": 13.5,
-        "qty": 1,
-        "inStock": true,
-        "name": "Al Watania Fresh Whole Chicken 600g",
-        "url": "https://panda.sa/en/p/al-watania-fresh-whole-chicken-600g-27629",
-        "image": "https://images.todoorstep.com/product/743805/Ar.jpg?t=1769694469",
-        "size": {
-          "amount": 0.6,
-          "unit": "kg",
-          "label": "600 g"
-        }
-      },
       "pd33075": {
         "price": 27.5,
         "listedPrice": 27.5,
@@ -52864,20 +52682,6 @@
           "amount": 0.8,
           "unit": "kg",
           "label": "800 g"
-        }
-      },
-      "pd33010": {
-        "price": 15.99,
-        "listedPrice": 15.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Al Watania Chicken Breast Fillet 450g",
-        "url": "https://panda.sa/en/p/al-watania-chicken-breast-fillet-450g-33010",
-        "image": "https://images.todoorstep.com/product/1485460/Ar.jpg?t=1769694439",
-        "size": {
-          "amount": 0.45,
-          "unit": "kg",
-          "label": "450 g"
         }
       },
       "pd138711": {
@@ -55195,6 +54999,20 @@
           "label": "230 g"
         }
       },
+      "pd134126": {
+        "price": 4.99,
+        "listedPrice": 4.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Yaumi Sliced Bread Seeds Junior 300g",
+        "url": "https://panda.sa/en/p/yaumi-sliced-bread-seeds-junior-300g-134126",
+        "image": "https://images.todoorstep.com/product/100266702/Ar.jpg?t=1780485195",
+        "size": {
+          "amount": 0.3,
+          "unit": "kg",
+          "label": "300 g"
+        }
+      },
       "pd47313": {
         "price": 12.99,
         "listedPrice": 12.99,
@@ -55637,20 +55455,6 @@
           "amount": 0.4,
           "unit": "kg",
           "label": "400 g"
-        }
-      },
-      "pd45565": {
-        "price": 4.99,
-        "listedPrice": 4.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Almithali Healthy Mini Slices 325gm",
-        "url": "https://panda.sa/en/p/almithali-healthy-mini-slices-325gm-45565",
-        "image": "https://images.todoorstep.com/product/100200665/Ar.jpg?t=1780483009",
-        "size": {
-          "amount": 0.325,
-          "unit": "kg",
-          "label": "325 g"
         }
       },
       "pd45602": {
@@ -65019,34 +64823,6 @@
           "label": "6 × 240 ml"
         }
       },
-      "pd162049": {
-        "price": 8.99,
-        "listedPrice": 8.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Suntop Citrus Carbonated Drink 6x240ml",
-        "url": "https://panda.sa/en/p/suntop-citrus-carbonated-drink-6x240ml-162049",
-        "image": "https://images.todoorstep.com/product/215702448/Ar.jpg",
-        "size": {
-          "amount": 1.44,
-          "unit": "litre",
-          "label": "6 × 240 ml"
-        }
-      },
-      "pd162050": {
-        "price": 8.99,
-        "listedPrice": 8.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Suntop Pink Lemonade Carbonated Drink 6x240ml",
-        "url": "https://panda.sa/en/p/suntop-pink-lemonade-carbonated-drink-6x240ml-162050",
-        "image": "https://images.todoorstep.com/product/215702456/Ar.jpg",
-        "size": {
-          "amount": 1.44,
-          "unit": "litre",
-          "label": "6 × 240 ml"
-        }
-      },
       "pd162051": {
         "price": 8.99,
         "listedPrice": 8.99,
@@ -66287,20 +66063,6 @@
         "name": "Nada Pineapple Juice 1.3L",
         "url": "https://panda.sa/en/p/nada-pineapple-juice-1-3l-133756",
         "image": "https://images.todoorstep.com/product/100271889/Ar.jpg?t=1780485241",
-        "size": {
-          "amount": 1.3,
-          "unit": "litre",
-          "label": "1.3 L"
-        }
-      },
-      "pd133232": {
-        "price": 8.95,
-        "listedPrice": 8.95,
-        "qty": 1,
-        "inStock": true,
-        "name": "Nada Pomegranate Juice 1.3L",
-        "url": "https://panda.sa/en/p/nada-pomegranate-juice-1-3l-133232",
-        "image": "https://images.todoorstep.com/product/100271901/Ar.jpg?t=1787574881",
         "size": {
           "amount": 1.3,
           "unit": "litre",
@@ -68337,20 +68099,6 @@
           "label": "185 ml"
         }
       },
-      "pd48809": {
-        "price": 32.99,
-        "listedPrice": 32.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Sun Blast Organic Apple & Guava Juice  10 x 200ml",
-        "url": "https://panda.sa/en/p/sun-blast-organic-apple-and-guava-juice-10-x-200ml-48809",
-        "image": "https://images.todoorstep.com/product/100216612/Ar.jpg?t=1787574451",
-        "size": {
-          "amount": 2,
-          "unit": "litre",
-          "label": "10 × 200 ml"
-        }
-      },
       "pd58723": {
         "price": 23.5,
         "listedPrice": 23.5,
@@ -69499,20 +69247,6 @@
           "label": "250 ml"
         }
       },
-      "pd148004": {
-        "price": 3,
-        "listedPrice": 3,
-        "qty": 1,
-        "inStock": true,
-        "name": "Suntop Apple Grape Juice Drink 330Ml",
-        "url": "https://panda.sa/en/p/suntop-apple-grape-juice-drink-330ml-148004",
-        "image": "https://images.todoorstep.com/product/174850881/Ar.jpg?t=1787576006",
-        "size": {
-          "amount": 0.33,
-          "unit": "litre",
-          "label": "330 ml"
-        }
-      },
       "pd140401": {
         "price": 11.5,
         "listedPrice": 11.5,
@@ -70479,34 +70213,6 @@
           "label": "125 ml"
         }
       },
-      "pd48797": {
-        "price": 3.5,
-        "listedPrice": 3.5,
-        "qty": 1,
-        "inStock": true,
-        "name": "Sunblast Organic Orange Juice 200ml",
-        "url": "https://panda.sa/en/p/sunblast-organic-orange-juice-200ml-48797",
-        "image": "https://images.todoorstep.com/product/100216514/Ar.jpg?t=1783338029",
-        "size": {
-          "amount": 0.2,
-          "unit": "litre",
-          "label": "200 ml"
-        }
-      },
-      "pd48798": {
-        "price": 32.99,
-        "listedPrice": 32.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Sun Blast Organic Orange Juice 10×200ml",
-        "url": "https://panda.sa/en/p/sun-blast-organic-orange-juice-10-200ml-48798",
-        "image": "https://images.todoorstep.com/product/100216515/Ar.jpg?t=1787574453",
-        "size": {
-          "amount": 2,
-          "unit": "litre",
-          "label": "10 × 200 ml"
-        }
-      },
       "pd49860": {
         "price": 1.75,
         "listedPrice": 1.75,
@@ -70953,20 +70659,6 @@
           "amount": 1.89,
           "unit": "litre",
           "label": "1.89 L"
-        }
-      },
-      "pd159940": {
-        "price": 32.99,
-        "listedPrice": 32.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Sun Blast Organic Red Grape Apple Juice 10×200ml",
-        "url": "https://panda.sa/en/p/sun-blast-organic-red-grape-apple-juice-10-200ml-159940",
-        "image": "https://images.todoorstep.com/product/182300775/Ar.jpg",
-        "size": {
-          "amount": 2,
-          "unit": "litre",
-          "label": "10 × 200 ml"
         }
       },
       "pd162234": {
@@ -76419,20 +76111,6 @@
           "label": "20 × 25 g"
         }
       },
-      "pd164904": {
-        "price": 16.99,
-        "listedPrice": 16.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Bunna Ufo Drip Bags Coffee Ethiopian 5x12g",
-        "url": "https://panda.sa/en/p/bunna-ufo-drip-bags-coffee-ethiopian-5x12g-164904",
-        "image": "https://images.todoorstep.com/product/220453095/Ar.jpg",
-        "size": {
-          "amount": 0.06,
-          "unit": "kg",
-          "label": "5 × 12 g"
-        }
-      },
       "pd164905": {
         "price": 16.99,
         "listedPrice": 16.99,
@@ -76601,20 +76279,6 @@
           "label": "52 g"
         }
       },
-      "pd165175": {
-        "price": 21.99,
-        "listedPrice": 21.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Dunkin' Original Blend 10 Capsules",
-        "url": "https://panda.sa/en/p/dunkin-original-blend-10-capsules-165175",
-        "image": "https://images.todoorstep.com/product/219202213/Ar.jpg",
-        "size": {
-          "amount": 0.052,
-          "unit": "kg",
-          "label": "52 g"
-        }
-      },
       "pd165176": {
         "price": 21.99,
         "listedPrice": 21.99,
@@ -76637,20 +76301,6 @@
         "name": "Dunkin' Brazil Blend 10 Capsules",
         "url": "https://panda.sa/en/p/dunkin-brazil-blend-10-capsules-165177",
         "image": "https://images.todoorstep.com/product/219202230/Ar.jpg",
-        "size": {
-          "amount": 0.052,
-          "unit": "kg",
-          "label": "52 g"
-        }
-      },
-      "pd165178": {
-        "price": 21.99,
-        "listedPrice": 21.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Dunkin' Caramel 10 Capsules",
-        "url": "https://panda.sa/en/p/dunkin-caramel-10-capsules-165178",
-        "image": "https://images.todoorstep.com/product/219202248/Ar.jpg",
         "size": {
           "amount": 0.052,
           "unit": "kg",
@@ -76697,20 +76347,6 @@
           "amount": 0.2,
           "unit": "kg",
           "label": "10 × 20 g"
-        }
-      },
-      "pd165211": {
-        "price": 42.99,
-        "listedPrice": 42.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Kafy Specialty Ground Coffee - Classic Blend 250g",
-        "url": "https://panda.sa/en/p/kafy-specialty-ground-coffee-classic-blend-250g-165211",
-        "image": "https://images.todoorstep.com/product/218202211/Ar.jpg",
-        "size": {
-          "amount": 0.25,
-          "unit": "kg",
-          "label": "250 g"
         }
       },
       "pd165212": {
@@ -77425,20 +77061,6 @@
           "amount": 9.6,
           "unit": "litre",
           "label": "48 × 200 ml"
-        }
-      },
-      "pd42074": {
-        "price": 11.5,
-        "listedPrice": 11.5,
-        "qty": 1,
-        "inStock": true,
-        "name": "Arwa Zero Sodium Water 12x500ml",
-        "url": "https://panda.sa/en/p/arwa-zero-sodium-water-12x500ml-42074",
-        "image": "https://images.todoorstep.com/product/100158369/Ar.jpg?t=1780481702",
-        "size": {
-          "amount": 6,
-          "unit": "litre",
-          "label": "12 × 500 ml"
         }
       },
       "pd143437": {
@@ -82831,20 +82453,6 @@
           "amount": 1.5,
           "unit": "litre",
           "label": "1.5 L"
-        }
-      },
-      "pd153004": {
-        "price": 27.99,
-        "listedPrice": 27.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Oxi Powder Detergent 5kg Oriental Low Suds",
-        "url": "https://panda.sa/en/p/oxi-powder-detergent-5kg-oriental-low-suds-153004",
-        "image": "https://images.todoorstep.com/product/186250921/Ar.jpg?t=1744812488",
-        "size": {
-          "amount": 5,
-          "unit": "kg",
-          "label": "5 kg"
         }
       },
       "pd16994": {
@@ -99555,34 +99163,6 @@
           "label": "240 g"
         }
       },
-      "pd164840": {
-        "price": 8.99,
-        "listedPrice": 8.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Lays Ketchup Party Pack 240g",
-        "url": "https://panda.sa/en/p/lays-ketchup-party-pack-240g-164840",
-        "image": "https://images.todoorstep.com/product/220352729/Ar.jpg",
-        "size": {
-          "amount": 0.24,
-          "unit": "kg",
-          "label": "240 g"
-        }
-      },
-      "pd164841": {
-        "price": 8.25,
-        "listedPrice": 8.25,
-        "qty": 1,
-        "inStock": true,
-        "name": "Tasali Spicy Pickled Lemon 180g",
-        "url": "https://panda.sa/en/p/tasali-spicy-pickled-lemon-180g-164841",
-        "image": "https://images.todoorstep.com/product/221353395/Ar.jpg",
-        "size": {
-          "amount": 0.18,
-          "unit": "kg",
-          "label": "180 g"
-        }
-      },
       "pd164843": {
         "price": 8.25,
         "listedPrice": 8.25,
@@ -99679,34 +99259,6 @@
           "amount": 0.05,
           "unit": "kg",
           "label": "50 g"
-        }
-      },
-      "pd165005": {
-        "price": 7.99,
-        "listedPrice": 7.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Mr.Tito Mini Puffs Bbq 14x12g",
-        "url": "https://panda.sa/en/p/mr-tito-mini-puffs-bbq-14x12g-165005",
-        "image": "https://images.todoorstep.com/product/220952901/Ar.jpg",
-        "size": {
-          "amount": 0.168,
-          "unit": "kg",
-          "label": "14 × 12 g"
-        }
-      },
-      "pd165009": {
-        "price": 7.99,
-        "listedPrice": 7.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Mr.Tito Corn Puffs Pizza Flavor 10x18g",
-        "url": "https://panda.sa/en/p/mr-tito-corn-puffs-pizza-flavor-10x18g-165009",
-        "image": "https://images.todoorstep.com/product/220952951/Ar.jpg",
-        "size": {
-          "amount": 0.18,
-          "unit": "kg",
-          "label": "10 × 18 g"
         }
       },
       "pd165010": {
@@ -101249,20 +100801,6 @@
           "label": "6 × 30 g"
         }
       },
-      "pd25556": {
-        "price": 12.99,
-        "listedPrice": 12.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Ulker Deluxe Milky Wafer 12x40g",
-        "url": "https://panda.sa/en/p/ulker-deluxe-milky-wafer-12x40g-25556",
-        "image": "https://images.todoorstep.com/product/3865541/Ar.jpg?t=1787573536",
-        "size": {
-          "amount": 0.48,
-          "unit": "kg",
-          "label": "12 × 40 g"
-        }
-      },
       "pd39030": {
         "price": 0.99,
         "listedPrice": 0.99,
@@ -102143,6 +101681,20 @@
           "amount": 0.018,
           "unit": "kg",
           "label": "18 g"
+        }
+      },
+      "pd43442": {
+        "price": 4.25,
+        "listedPrice": 4.25,
+        "qty": 1,
+        "inStock": true,
+        "name": "Americana Hershey’s Original Choco Chip Cookies 100g",
+        "url": "https://panda.sa/en/p/americana-hershey-s-original-choco-chip-cookies-100g-43442",
+        "image": "https://images.todoorstep.com/product/100182107/Ar.jpg?t=1787574093",
+        "size": {
+          "amount": 0.1,
+          "unit": "kg",
+          "label": "100 g"
         }
       },
       "pd15873": {
@@ -104875,18 +104427,18 @@
           "label": "100 g"
         }
       },
-      "pd164800": {
-        "price": 1.5,
-        "listedPrice": 1.5,
+      "pd164921": {
+        "price": 4.25,
+        "listedPrice": 4.25,
         "qty": 1,
         "inStock": true,
-        "name": "Ritz Cheese 39.5g",
-        "url": "https://panda.sa/en/p/ritz-cheese-39-5g-164800",
-        "image": "https://images.todoorstep.com/product/204601799/Ar.jpg",
+        "name": "Eti Darelo Milk Wafer 50g",
+        "url": "https://panda.sa/en/p/eti-darelo-milk-wafer-50g-164921",
+        "image": "https://images.todoorstep.com/product/213602443/Ar.jpg",
         "size": {
-          "amount": 0.04,
+          "amount": 0.05,
           "unit": "kg",
-          "label": "39.5 g"
+          "label": "50 g"
         }
       },
       "pd165043": {
@@ -104929,20 +104481,6 @@
           "amount": 0.05,
           "unit": "kg",
           "label": "50 g"
-        }
-      },
-      "pd165087": {
-        "price": 29.99,
-        "listedPrice": 29.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Hello Panda Chocolate 234g",
-        "url": "https://panda.sa/en/p/hello-panda-chocolate-234g-165087",
-        "image": "https://images.todoorstep.com/product/214552388/Ar.jpg",
-        "size": {
-          "amount": 0.234,
-          "unit": "kg",
-          "label": "234 g"
         }
       },
       "pd165088": {
@@ -104999,20 +104537,6 @@
           "amount": 0.04,
           "unit": "kg",
           "label": "39.5 g"
-        }
-      },
-      "pd165237": {
-        "price": 12.99,
-        "listedPrice": 12.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Ritz Sour Cream 12x39.5g",
-        "url": "https://panda.sa/en/p/ritz-sour-cream-12x39-5g-165237",
-        "image": "https://images.todoorstep.com/product/217702118/Ar.jpg",
-        "size": {
-          "amount": 0.474,
-          "unit": "kg",
-          "label": "12 × 39.5 g"
         }
       },
       "pd165271": {
@@ -105085,20 +104609,6 @@
           "label": "380 g"
         }
       },
-      "pd165287": {
-        "price": 15,
-        "listedPrice": 15,
-        "qty": 1,
-        "inStock": true,
-        "name": "Roma Apetito Bbq 12x18.5g",
-        "url": "https://panda.sa/en/p/roma-apetito-bbq-12x18-5g-165287",
-        "image": "https://images.todoorstep.com/product/216602115/Ar.jpg",
-        "size": {
-          "amount": 0.222,
-          "unit": "kg",
-          "label": "12 × 18.5 g"
-        }
-      },
       "pd165288": {
         "price": 15,
         "listedPrice": 15,
@@ -105125,20 +104635,6 @@
           "amount": 0.222,
           "unit": "kg",
           "label": "12 × 18.5 g"
-        }
-      },
-      "pd165302": {
-        "price": 4.5,
-        "listedPrice": 4.5,
-        "qty": 1,
-        "inStock": true,
-        "name": "Meiji Yan Yan Strawberry Flavour 50g",
-        "url": "https://panda.sa/en/p/meiji-yan-yan-strawberry-flavour-50g-165302",
-        "image": "https://images.todoorstep.com/product/214552409/Ar.jpg",
-        "size": {
-          "amount": 0.05,
-          "unit": "kg",
-          "label": "50 g"
         }
       },
       "pd165303": {
@@ -106893,20 +106389,6 @@
           "amount": 0.45,
           "unit": "kg",
           "label": "450 g"
-        }
-      },
-      "pd134597": {
-        "price": 26.5,
-        "listedPrice": 26.5,
-        "qty": 1,
-        "inStock": true,
-        "name": "Baja Salted Almond Nuts 280g",
-        "url": "https://panda.sa/en/p/baja-salted-almond-nuts-280g-134597",
-        "image": "https://images.todoorstep.com/product/107250122/Ar.jpg?t=1780485635",
-        "size": {
-          "amount": 0.28,
-          "unit": "kg",
-          "label": "280 g"
         }
       },
       "pd139092": {
@@ -127674,15 +127156,6 @@
         "url": "https://panda.sa/en/p/fine-baby-jumbo-box-diapers-size-5-80pcs-147908",
         "image": "https://images.todoorstep.com/product/174801342/Ar.jpg?t=1769671883"
       },
-      "pd27536": {
-        "price": 59.99,
-        "listedPrice": 59.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Babyjoy Pants Mega  Pack Size ( 4Large) 56 Pcs",
-        "url": "https://panda.sa/en/p/babyjoy-pants-mega-pack-size-4large-56-pcs-27536",
-        "image": "https://images.todoorstep.com/product/100112912/Ar.jpg?t=1782386537"
-      },
       "pd145717": {
         "price": 75.99,
         "listedPrice": 75.99,
@@ -144496,20 +143969,6 @@
           "label": "200 ml"
         }
       },
-      "pd162970": {
-        "price": 27.99,
-        "listedPrice": 27.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Lux Delicate Fragrance Body Wash, Velvet Jasmine, 1000ml",
-        "url": "https://panda.sa/en/p/lux-delicate-fragrance-body-wash-velvet-jasmine-1000ml-162970",
-        "image": "https://images.todoorstep.com/product/209351792/Ar.jpg?t=1796645224",
-        "size": {
-          "amount": 1,
-          "unit": "litre",
-          "label": "1000 ml"
-        }
-      },
       "pd164341": {
         "price": 41.99,
         "listedPrice": 41.99,
@@ -152817,20 +152276,6 @@
           "label": "1.5 kg"
         }
       },
-      "pd16732": {
-        "price": 20.99,
-        "listedPrice": 20.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Whiskas Ocean Fish Dry Cat Food, Bag of 480g",
-        "url": "https://panda.sa/en/p/whiskas-ocean-fish-dry-cat-food-bag-of-480g-16732",
-        "image": "https://images.todoorstep.com/product/3166505/Ar.jpg?t=1783237301",
-        "size": {
-          "amount": 0.48,
-          "unit": "kg",
-          "label": "480 g"
-        }
-      },
       "pd151674": {
         "price": 17.99,
         "listedPrice": 17.99,
@@ -158204,16 +157649,6 @@
         "label": "180 ml"
       }
     },
-    "pd16572": {
-      "category": "dairy_eggs",
-      "en": "Almarai Laban Full Fat Bottle 360Ml",
-      "ar": "المراعي لبن كامل الدسم 360 مل",
-      "size": {
-        "amount": 0.36,
-        "unit": "litre",
-        "label": "360 ml"
-      }
-    },
     "pd144622": {
       "category": "dairy_eggs",
       "en": "Saha Selenium Enriched Medium Eggs 30pcs",
@@ -158471,16 +157906,6 @@
         "amount": 0.125,
         "unit": "kg",
         "label": "125 g"
-      }
-    },
-    "pd49010": {
-      "category": "dairy_eggs",
-      "en": "Nada Protein Low Fat Milk Date 320Ml",
-      "ar": "ندى حليب بروتين قليل الدسم عبوة 320مل",
-      "size": {
-        "amount": 0.32,
-        "unit": "litre",
-        "label": "320 ml"
       }
     },
     "pd23025": {
@@ -159192,16 +158617,6 @@
         "label": "1 kg"
       }
     },
-    "pd22774": {
-      "category": "dairy_eggs",
-      "en": "Almarai Full Fat Yoghurt 2kg",
-      "ar": "المراعي زبادي كامل الدسم 2 كجم",
-      "size": {
-        "amount": 2,
-        "unit": "kg",
-        "label": "2 kg"
-      }
-    },
     "pd22797": {
       "category": "dairy_eggs",
       "en": "Almarai Unsalted Butter 100x10g",
@@ -159588,16 +159003,6 @@
         "amount": 0.6,
         "unit": "kg",
         "label": "6 × 100 g"
-      }
-    },
-    "pd161994": {
-      "category": "dairy_eggs",
-      "en": "Almarai Chocolate Custard Dessert 6×85g",
-      "ar": "المراعي حلى كاسترد شوكولاتة 6×85 جم",
-      "size": {
-        "amount": 0.51,
-        "unit": "kg",
-        "label": "6 × 85 g"
       }
     },
     "pd161997": {
@@ -166982,16 +166387,6 @@
         "amount": 1.5,
         "unit": "litre",
         "label": "1.5 L"
-      }
-    },
-    "pd164874": {
-      "category": "pantry",
-      "en": "Afia Organic Extra Virgin Tin Olive Oil 1l",
-      "ar": "عافية زيت زيتون بكر1 لتر",
-      "size": {
-        "amount": 1,
-        "unit": "litre",
-        "label": "1 L"
       }
     },
     "pd165355": {
@@ -181766,16 +181161,6 @@
         "label": "450 g"
       }
     },
-    "pd157980": {
-      "category": "pantry",
-      "en": "Treva Light Tuna in Brine Water 140g",
-      "ar": "تريفا تونة بالماء والملح 140 جم",
-      "size": {
-        "amount": 0.14,
-        "unit": "kg",
-        "label": "140 g"
-      }
-    },
     "pd33574": {
       "category": "pantry",
       "en": "Botan Light  Tuna in Water 90g",
@@ -187606,16 +186991,6 @@
         "label": "510 g"
       }
     },
-    "pd32614": {
-      "category": "pantry",
-      "en": "Nutella Hazelnut Chocolate Breakfast Spread, Jar, 1kg",
-      "ar": "نوتيلا معجون الشوكولاتة بالبندق، عبوة 1 كغ",
-      "size": {
-        "amount": 1,
-        "unit": "kg",
-        "label": "1 kg"
-      }
-    },
     "pd25072": {
       "category": "pantry",
       "en": "Panda Hazelnut Cocoa Spread 350gm",
@@ -188894,16 +188269,6 @@
         "amount": 0.36,
         "unit": "kg",
         "label": "360 g"
-      }
-    },
-    "pd164419": {
-      "category": "pantry",
-      "en": "Vitrac Jam Fig 450g",
-      "ar": "فيتراك مربى التين 450ج",
-      "size": {
-        "amount": 0.45,
-        "unit": "kg",
-        "label": "450 g"
       }
     },
     "pd164917": {
@@ -192551,6 +191916,16 @@
       "en": "Ginger",
       "ar": "زنجبيل"
     },
+    "pd32609": {
+      "category": "fruit_veg",
+      "en": "Lemons Bag of 12 (Approx. 1kg)",
+      "ar": "ليمون كيس 12 حبة (حوالي 1 كيلوجرام)",
+      "size": {
+        "amount": 1,
+        "unit": "kg",
+        "label": "1 kg"
+      }
+    },
     "pd18691": {
       "category": "fruit_veg",
       "en": "Fresh Local Rocca",
@@ -192665,16 +192040,6 @@
       "category": "fruit_veg",
       "en": "Red Globe Grape",
       "ar": "عنب ريد جلوب"
-    },
-    "pd33091": {
-      "category": "fruit_veg",
-      "en": "Local Hydro Lollo Bionda Lettuce (Punnet, Approx. 250g)",
-      "ar": "خس لولو بيوندا زراعة مائية محلي (للعلبة)",
-      "size": {
-        "amount": 0.25,
-        "unit": "kg",
-        "label": "250 g"
-      }
     },
     "pd26817": {
       "category": "fruit_veg",
@@ -193800,16 +193165,6 @@
         "label": "900 g"
       }
     },
-    "pd164524": {
-      "category": "meat_poultry",
-      "en": "Fresh Diced Veal Almarai 450g",
-      "ar": "لحم عجل مقطع مكعبات 450غ",
-      "size": {
-        "amount": 0.45,
-        "unit": "kg",
-        "label": "450 g"
-      }
-    },
     "pd164525": {
       "category": "meat_poultry",
       "en": "Fresh Pure Minced Veal Almarai 450g",
@@ -193898,16 +193253,6 @@
         "amount": 1,
         "unit": "kg",
         "label": "1 kg"
-      }
-    },
-    "pd44148": {
-      "category": "meat_poultry",
-      "en": "Golden Chicken Bag 1000g",
-      "ar": "جولدن دجاج كامل كيس 1000ج",
-      "size": {
-        "amount": 1,
-        "unit": "kg",
-        "label": "1000 g"
       }
     },
     "pd32905": {
@@ -194065,16 +193410,6 @@
       "en": "Fresh Camel Bone-In",
       "ar": "لحم جمل طازج بعظم"
     },
-    "pd27629": {
-      "category": "meat_poultry",
-      "en": "Al Watania Fresh Whole Chicken 600g",
-      "ar": "الوطنية دجاج طازج كيس 600ج",
-      "size": {
-        "amount": 0.6,
-        "unit": "kg",
-        "label": "600 g"
-      }
-    },
     "pd33075": {
       "category": "meat_poultry",
       "en": "Fresh Naimi Lamb Shoulder",
@@ -194138,16 +193473,6 @@
         "amount": 0.8,
         "unit": "kg",
         "label": "800 g"
-      }
-    },
-    "pd33010": {
-      "category": "meat_poultry",
-      "en": "Al Watania Chicken Breast Fillet 450g",
-      "ar": "الوطنية صدور دجاج فيلية 450ج",
-      "size": {
-        "amount": 0.45,
-        "unit": "kg",
-        "label": "450 g"
       }
     },
     "pd138711": {
@@ -195705,6 +195030,16 @@
         "label": "230 g"
       }
     },
+    "pd134126": {
+      "category": "bakery",
+      "en": "Yaumi Sliced Bread Seeds Junior 300g",
+      "ar": "يومي توست بالحبوب المتنوعة 300جم",
+      "size": {
+        "amount": 0.3,
+        "unit": "kg",
+        "label": "300 g"
+      }
+    },
     "pd47313": {
       "category": "bakery",
       "en": "Bloomer Olive Bread",
@@ -196051,16 +195386,6 @@
         "amount": 0.4,
         "unit": "kg",
         "label": "400 g"
-      }
-    },
-    "pd45565": {
-      "category": "bakery",
-      "en": "Almithali Healthy Mini Slices 325gm",
-      "ar": "المثالي شرائح توست صغير صحي 325 جم",
-      "size": {
-        "amount": 0.325,
-        "unit": "kg",
-        "label": "325 g"
       }
     },
     "pd45602": {
@@ -202829,26 +202154,6 @@
         "label": "6 × 240 ml"
       }
     },
-    "pd162049": {
-      "category": "drinks",
-      "en": "Suntop Citrus Carbonated Drink 6x240ml",
-      "ar": "سن توب مشروب حمضيات غازي 6 × 240 مل",
-      "size": {
-        "amount": 1.44,
-        "unit": "litre",
-        "label": "6 × 240 ml"
-      }
-    },
-    "pd162050": {
-      "category": "drinks",
-      "en": "Suntop Pink Lemonade Carbonated Drink 6x240ml",
-      "ar": "سن توب مشروب ليمون وردي غازي 6 × 240 مل",
-      "size": {
-        "amount": 1.44,
-        "unit": "litre",
-        "label": "6 × 240 ml"
-      }
-    },
     "pd162051": {
       "category": "drinks",
       "en": "Suntop Orange Carbonated Drink 6x240ml",
@@ -203733,16 +203038,6 @@
       "category": "drinks",
       "en": "Nada Pineapple Juice 1.3L",
       "ar": "ندى عصير أناناس عبوة 1.3لتر",
-      "size": {
-        "amount": 1.3,
-        "unit": "litre",
-        "label": "1.3 L"
-      }
-    },
-    "pd133232": {
-      "category": "drinks",
-      "en": "Nada Pomegranate Juice 1.3L",
-      "ar": "ندى عصير رمان عبوة 1.3لتر",
       "size": {
         "amount": 1.3,
         "unit": "litre",
@@ -205199,16 +204494,6 @@
         "label": "185 ml"
       }
     },
-    "pd48809": {
-      "category": "drinks",
-      "en": "Sun Blast Organic Apple & Guava Juice  10 x 200ml",
-      "ar": "صن بلاست عصير تفاح وجوافة عضوي  10 × 200 مل",
-      "size": {
-        "amount": 2,
-        "unit": "litre",
-        "label": "10 × 200 ml"
-      }
-    },
     "pd58723": {
       "category": "drinks",
       "en": "Rauch Sparkling Peach 1L",
@@ -206029,16 +205314,6 @@
         "label": "250 ml"
       }
     },
-    "pd148004": {
-      "category": "drinks",
-      "en": "Suntop Apple Grape Juice Drink 330Ml",
-      "ar": "سن توب عصير تفاح و عنب  330 مل",
-      "size": {
-        "amount": 0.33,
-        "unit": "litre",
-        "label": "330 ml"
-      }
-    },
     "pd140401": {
       "category": "drinks",
       "en": "Rani Float Pineapple 100% Juice Multi Pack 6x180Ml",
@@ -206729,26 +206004,6 @@
         "label": "125 ml"
       }
     },
-    "pd48797": {
-      "category": "drinks",
-      "en": "Sunblast Organic Orange Juice 200ml",
-      "ar": "سن بلاست عصير برتقال عضوي 200 مل",
-      "size": {
-        "amount": 0.2,
-        "unit": "litre",
-        "label": "200 ml"
-      }
-    },
-    "pd48798": {
-      "category": "drinks",
-      "en": "Sun Blast Organic Orange Juice 10×200ml",
-      "ar": "سن بلاست عصير برتقال عضوي 10×200 مل",
-      "size": {
-        "amount": 2,
-        "unit": "litre",
-        "label": "10 × 200 ml"
-      }
-    },
     "pd49860": {
       "category": "drinks",
       "en": "Al Rabie Pineapple Juice 185ml",
@@ -207067,16 +206322,6 @@
         "amount": 1.89,
         "unit": "litre",
         "label": "1.89 L"
-      }
-    },
-    "pd159940": {
-      "category": "drinks",
-      "en": "Sun Blast Organic Red Grape Apple Juice 10×200ml",
-      "ar": "سن بلاست عصير عنب عضوي 10×200 مل",
-      "size": {
-        "amount": 2,
-        "unit": "litre",
-        "label": "10 × 200 ml"
       }
     },
     "pd162234": {
@@ -211157,16 +210402,6 @@
         "label": "20 × 25 g"
       }
     },
-    "pd164904": {
-      "category": "drinks",
-      "en": "Bunna Ufo Drip Bags Coffee Ethiopian 5x12g",
-      "ar": "بونا اظرف تقطير اثيوبي 5*12جم",
-      "size": {
-        "amount": 0.06,
-        "unit": "kg",
-        "label": "5 × 12 g"
-      }
-    },
     "pd164905": {
       "category": "drinks",
       "en": "Bunna Ufo Drip Bags Coffee Colombian 5x12g",
@@ -211287,16 +210522,6 @@
         "label": "52 g"
       }
     },
-    "pd165175": {
-      "category": "drinks",
-      "en": "Dunkin' Original Blend 10 Capsules",
-      "ar": "دنكن اوريجنال 10 كبسولات",
-      "size": {
-        "amount": 0.052,
-        "unit": "kg",
-        "label": "52 g"
-      }
-    },
     "pd165176": {
       "category": "drinks",
       "en": "Dunkin' Vanilla 10 Capsules",
@@ -211311,16 +210536,6 @@
       "category": "drinks",
       "en": "Dunkin' Brazil Blend 10 Capsules",
       "ar": "دنكن برازيل 10كبسولات",
-      "size": {
-        "amount": 0.052,
-        "unit": "kg",
-        "label": "52 g"
-      }
-    },
-    "pd165178": {
-      "category": "drinks",
-      "en": "Dunkin' Caramel 10 Capsules",
-      "ar": "دنكن كارميل 10كبسولات",
       "size": {
         "amount": 0.052,
         "unit": "kg",
@@ -211355,16 +210570,6 @@
         "amount": 0.2,
         "unit": "kg",
         "label": "10 × 20 g"
-      }
-    },
-    "pd165211": {
-      "category": "drinks",
-      "en": "Kafy Specialty Ground Coffee - Classic Blend 250g",
-      "ar": "كافي بن قهوة كلاسيكية 250جم",
-      "size": {
-        "amount": 0.25,
-        "unit": "kg",
-        "label": "250 g"
       }
     },
     "pd165212": {
@@ -211875,16 +211080,6 @@
         "amount": 9.6,
         "unit": "litre",
         "label": "48 × 200 ml"
-      }
-    },
-    "pd42074": {
-      "category": "drinks",
-      "en": "Arwa Zero Sodium Water 12x500ml",
-      "ar": "أروى مياه بدون صوديوم 12×500 مل",
-      "size": {
-        "amount": 6,
-        "unit": "litre",
-        "label": "12 × 500 ml"
       }
     },
     "pd143437": {
@@ -215865,16 +215060,6 @@
         "amount": 1.5,
         "unit": "litre",
         "label": "1.5 L"
-      }
-    },
-    "pd153004": {
-      "category": "household",
-      "en": "Oxi Powder Detergent 5kg Oriental Low Suds",
-      "ar": "أوكسي مسحوق غسيل أورينتال رغوة منخفضة 5 كجم",
-      "size": {
-        "amount": 5,
-        "unit": "kg",
-        "label": "5 kg"
       }
     },
     "pd16994": {
@@ -226634,7 +225819,7 @@
     "pd21051": {
       "category": "snacks",
       "en": "Al Batal Popcorn Caramel 23g",
-      "ar": "Al Batal Popcorn Caramel 23g",
+      "ar": "البطل فشار كاراميل 23 جم",
       "size": {
         "amount": 0.023,
         "unit": "kg",
@@ -228931,26 +228116,6 @@
         "label": "240 g"
       }
     },
-    "pd164840": {
-      "category": "snacks",
-      "en": "Lays Ketchup Party Pack 240g",
-      "ar": "ليز كاتشب عبوة الحفلات 240ج",
-      "size": {
-        "amount": 0.24,
-        "unit": "kg",
-        "label": "240 g"
-      }
-    },
-    "pd164841": {
-      "category": "snacks",
-      "en": "Tasali Spicy Pickled Lemon 180g",
-      "ar": "تسالي مخلل ليمون حار 180ج",
-      "size": {
-        "amount": 0.18,
-        "unit": "kg",
-        "label": "180 g"
-      }
-    },
     "pd164843": {
       "category": "snacks",
       "en": "Tasali Yogurt Herbs 180g",
@@ -229019,26 +228184,6 @@
         "amount": 0.05,
         "unit": "kg",
         "label": "50 g"
-      }
-    },
-    "pd165005": {
-      "category": "snacks",
-      "en": "Mr.Tito Mini Puffs Bbq 14x12g",
-      "ar": "مستر تيتو ميني باربكيو ١٤×١٢جم",
-      "size": {
-        "amount": 0.168,
-        "unit": "kg",
-        "label": "14 × 12 g"
-      }
-    },
-    "pd165009": {
-      "category": "snacks",
-      "en": "Mr.Tito Corn Puffs Pizza Flavor 10x18g",
-      "ar": "مستر تيتو ذرة بيتزا ١٠×١٨جم",
-      "size": {
-        "amount": 0.18,
-        "unit": "kg",
-        "label": "10 × 18 g"
       }
     },
     "pd165010": {
@@ -230141,16 +229286,6 @@
         "label": "6 × 30 g"
       }
     },
-    "pd25556": {
-      "category": "snacks",
-      "en": "Ulker Deluxe Milky Wafer 12x40g",
-      "ar": "أولكر ويفر بالحليب ديلوكس 12 × 40 جم",
-      "size": {
-        "amount": 0.48,
-        "unit": "kg",
-        "label": "12 × 40 g"
-      }
-    },
     "pd39030": {
       "category": "snacks",
       "en": "Choco Sandwich Biscuits 22.5g",
@@ -230779,6 +229914,16 @@
         "amount": 0.018,
         "unit": "kg",
         "label": "18 g"
+      }
+    },
+    "pd43442": {
+      "category": "snacks",
+      "en": "Americana Hershey’s Original Choco Chip Cookies 100g",
+      "ar": "أمريكانا كوكيز هيرشيز شوكو تشيب أصلي 100 جم",
+      "size": {
+        "amount": 0.1,
+        "unit": "kg",
+        "label": "100 g"
       }
     },
     "pd15873": {
@@ -232731,14 +231876,14 @@
         "label": "100 g"
       }
     },
-    "pd164800": {
+    "pd164921": {
       "category": "snacks",
-      "en": "Ritz Cheese 39.5g",
-      "ar": "ريتز بسكويت بالجبنة 39.5ج",
+      "en": "Eti Darelo Milk Wafer 50g",
+      "ar": "إيتي داريلو ويفر حليب ٥٠جم",
       "size": {
-        "amount": 0.04,
+        "amount": 0.05,
         "unit": "kg",
-        "label": "39.5 g"
+        "label": "50 g"
       }
     },
     "pd165043": {
@@ -232769,16 +231914,6 @@
         "amount": 0.05,
         "unit": "kg",
         "label": "50 g"
-      }
-    },
-    "pd165087": {
-      "category": "snacks",
-      "en": "Hello Panda Chocolate 234g",
-      "ar": "هالو باند بسكويت شوكولاته234ج",
-      "size": {
-        "amount": 0.234,
-        "unit": "kg",
-        "label": "234 g"
       }
     },
     "pd165088": {
@@ -232821,20 +231956,10 @@
         "label": "39.5 g"
       }
     },
-    "pd165237": {
-      "category": "snacks",
-      "en": "Ritz Sour Cream 12x39.5g",
-      "ar": "ريتز بسكويت بالبهارات12*39.9جم",
-      "size": {
-        "amount": 0.474,
-        "unit": "kg",
-        "label": "12 × 39.5 g"
-      }
-    },
     "pd165271": {
       "category": "snacks",
       "en": "Mcvities Joy C-Cake Raspberry Mini 28g",
-      "ar": "مكفيتز جوي توت تشيزكيك 28ج",
+      "ar": "Mcvities Joy C-Cake Raspberry Mini 28g",
       "size": {
         "amount": 0.028,
         "unit": "kg",
@@ -232881,16 +232006,6 @@
         "label": "380 g"
       }
     },
-    "pd165287": {
-      "category": "snacks",
-      "en": "Roma Apetito Bbq 12x18.5g",
-      "ar": "روما أبيتيتو باربيكيو12*18.5ج",
-      "size": {
-        "amount": 0.222,
-        "unit": "kg",
-        "label": "12 × 18.5 g"
-      }
-    },
     "pd165288": {
       "category": "snacks",
       "en": "Roma Apetito Sour Cream 12x18.5g",
@@ -232909,16 +232024,6 @@
         "amount": 0.222,
         "unit": "kg",
         "label": "12 × 18.5 g"
-      }
-    },
-    "pd165302": {
-      "category": "snacks",
-      "en": "Meiji Yan Yan Strawberry Flavour 50g",
-      "ar": "يان يان فراوله 50 جم",
-      "size": {
-        "amount": 0.05,
-        "unit": "kg",
-        "label": "50 g"
       }
     },
     "pd165303": {
@@ -234215,16 +233320,6 @@
         "label": "450 g"
       }
     },
-    "pd134597": {
-      "category": "snacks",
-      "en": "Baja Salted Almond Nuts 280g",
-      "ar": "باجة لوز مملح 280 جرام",
-      "size": {
-        "amount": 0.28,
-        "unit": "kg",
-        "label": "280 g"
-      }
-    },
     "pd139092": {
       "category": "snacks",
       "en": "Al Jameel Roasted Cashew 450g",
@@ -235223,7 +234318,7 @@
     "pd135428": {
       "category": "snacks",
       "en": "Borgat Marshmallow Twiddles 150g",
-      "ar": "Borgat Marshmallow Twiddles 150g",
+      "ar": "بورجات مارشميلو تويـدلز ١٥٠ جم",
       "size": {
         "amount": 0.15,
         "unit": "kg",
@@ -235233,7 +234328,7 @@
     "pd119510": {
       "category": "snacks",
       "en": "Borgat Lollipops Heart Beats 126g",
-      "ar": "Borgat Lollipops Heart Beats 126g",
+      "ar": "بورجات مصاصات هارت بيتس ١٢٦غ",
       "size": {
         "amount": 0.126,
         "unit": "kg",
@@ -235243,7 +234338,7 @@
     "pd32874": {
       "category": "snacks",
       "en": "Werther’s Original Butter Candy 50g",
-      "ar": "Werther’s Original Butter Candy 50g",
+      "ar": "ويذيرزس حلوى الزبدة 50 جم",
       "size": {
         "amount": 0.05,
         "unit": "kg",
@@ -235953,7 +235048,7 @@
     "pd19890": {
       "category": "snacks",
       "en": "Borgat Gummy Ringlet Tub 160G",
-      "ar": "بورجات حلوى جيلي حلقات 160 جم",
+      "ar": "Borgat Gummy Ringlet Tub 160G",
       "size": {
         "amount": 0.16,
         "unit": "kg",
@@ -249074,15 +248169,6 @@
         "80 قطعة"
       ]
     },
-    "pd27536": {
-      "category": "baby",
-      "en": "Babyjoy Pants Mega  Pack Size ( 4Large) 56 Pcs",
-      "ar": "بيبي جوي حفائظ سروال عبوة ميجا مقاس (4 كبير) 56 حبة",
-      "sizeLabel": [
-        "56 Pieces",
-        "56 قطعة"
-      ]
-    },
     "pd145717": {
       "category": "baby",
       "en": "Fine Baby Jumbo Box Diapers Size 4 – 96pcs",
@@ -261676,16 +260762,6 @@
         "label": "200 ml"
       }
     },
-    "pd162970": {
-      "category": "personal_care",
-      "en": "Lux Delicate Fragrance Body Wash, Velvet Jasmine, 1000ml",
-      "ar": "غسول الجسم من لوكس، الياسمين المخملي، ١٠٠٠ مل",
-      "size": {
-        "amount": 1,
-        "unit": "litre",
-        "label": "1000 ml"
-      }
-    },
     "pd164341": {
       "category": "personal_care",
       "en": "Dove Deeply Nourishing Body Wash, Original, 400ml",
@@ -268157,16 +267233,6 @@
         "label": "1.5 kg"
       }
     },
-    "pd16732": {
-      "category": "pets",
-      "en": "Whiskas Ocean Fish Dry Cat Food, Bag of 480g",
-      "ar": "ويسكاس أكل قطط جاف بسمك المحيط، عبوة من 480 جرام",
-      "size": {
-        "amount": 0.48,
-        "unit": "kg",
-        "label": "480 g"
-      }
-    },
     "pd151674": {
       "category": "pets",
       "en": "Purina Felix Chicken/Salmon In Jelly 4x85g",
@@ -270702,6 +269768,12 @@
     },
     {
       "storeId": "panda",
+      "productId": "almarai_laban_2l",
+      "url": "https://panda.sa/en/p/almarai-laban-full-fat-bottle-2l-16459",
+      "error": "no price on page"
+    },
+    {
+      "storeId": "panda",
       "productId": "nadec_laban_800ml",
       "url": "https://panda.sa/en/p/nadec-fresh-laban-full-fat-800ml-16598",
       "error": "no price on page"
@@ -270716,6 +269788,12 @@
       "storeId": "panda",
       "productId": "entaj_breast_fillet_450g",
       "url": "https://panda.sa/en/p/entaj-fresh-chicken-breast-fillet-450g-32944",
+      "error": "no price on page"
+    },
+    {
+      "storeId": "panda",
+      "productId": "tanmiah_wings_450g",
+      "url": "https://panda.sa/en/p/tanmiah-chicken-wings-450g-34453",
       "error": "no price on page"
     }
   ]
