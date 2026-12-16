@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:41:32.635Z",
+  "generatedAt": "2026-12-16T15:30:08.089Z",
   "stores": {
     "panda": {
       "tomatoes": {
@@ -621,20 +621,6 @@
           "amount": 0.24,
           "unit": "kg",
           "label": "240 g"
-        }
-      },
-      "lusine_croissant_85g": {
-        "price": 3,
-        "listedPrice": 3,
-        "qty": 1,
-        "inStock": true,
-        "name": "Lusine Butter Croissant Jumbo 85g",
-        "url": "https://panda.sa/en/p/lusine-butter-croissant-jumbo-85g-25933",
-        "image": "https://images.todoorstep.com/product/100141021/Ar.jpg?t=1780481141",
-        "size": {
-          "amount": 0.085,
-          "unit": "kg",
-          "label": "85 g"
         }
       },
       "abukass_basmati_10kg": {
@@ -1902,20 +1888,6 @@
           "label": "330 ml"
         }
       },
-      "pd32656": {
-        "price": 16.5,
-        "listedPrice": 16.5,
-        "qty": 1,
-        "inStock": true,
-        "name": "Alsafi Milk Full Fat 2.9L",
-        "url": "https://panda.sa/en/p/alsafi-milk-full-fat-2-9l-32656",
-        "image": "https://images.todoorstep.com/product/100144949/Ar.jpg?t=1789994211",
-        "size": {
-          "amount": 2.9,
-          "unit": "litre",
-          "label": "2.9 L"
-        }
-      },
       "pd34365": {
         "price": 5.95,
         "listedPrice": 5.95,
@@ -2287,20 +2259,6 @@
           "amount": 0.33,
           "unit": "litre",
           "label": "330 ml"
-        }
-      },
-      "pd16520": {
-        "price": 2,
-        "listedPrice": 2,
-        "qty": 1,
-        "inStock": true,
-        "name": "Almarai Fresh Milk Full Fat 180Ml",
-        "url": "https://panda.sa/en/p/almarai-fresh-milk-full-fat-180ml-16520",
-        "image": "https://images.todoorstep.com/product/3170500/Ar.jpg?t=1744675200",
-        "size": {
-          "amount": 0.18,
-          "unit": "litre",
-          "label": "180 ml"
         }
       },
       "pd144622": {
@@ -3166,20 +3124,6 @@
           "label": "360 ml"
         }
       },
-      "pd16542": {
-        "price": 2,
-        "listedPrice": 2,
-        "qty": 1,
-        "inStock": true,
-        "name": "Al Safi Fresh Laban Full Fat 180Ml",
-        "url": "https://panda.sa/en/p/al-safi-fresh-laban-full-fat-180ml-16542",
-        "image": "https://images.todoorstep.com/product/903550/Ar.jpg?t=1788952138",
-        "size": {
-          "amount": 0.18,
-          "unit": "litre",
-          "label": "180 ml"
-        }
-      },
       "pd33463": {
         "price": 2.5,
         "listedPrice": 2.5,
@@ -3416,20 +3360,6 @@
           "amount": 0.36,
           "unit": "litre",
           "label": "360 ml"
-        }
-      },
-      "pd19050": {
-        "price": 1.5,
-        "listedPrice": 1.5,
-        "qty": 1,
-        "inStock": true,
-        "name": "Almarai Creme Caramel 100G",
-        "url": "https://panda.sa/en/p/almarai-creme-caramel-100g-19050",
-        "image": "https://images.todoorstep.com/product/3447880/Ar.jpg?t=1744675200",
-        "size": {
-          "amount": 0.1,
-          "unit": "kg",
-          "label": "100 g"
         }
       },
       "pd23249": {
@@ -14392,6 +14322,20 @@
           "label": "250 ml"
         }
       },
+      "pd51088": {
+        "price": 36.99,
+        "listedPrice": 36.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Afia Extra Virgin Olive Oil 1l",
+        "url": "https://panda.sa/en/p/afia-extra-virgin-olive-oil-1l-51088",
+        "image": "https://images.todoorstep.com/product/100229804/Ar.jpg?t=1797407261",
+        "size": {
+          "amount": 1,
+          "unit": "litre",
+          "label": "1 L"
+        }
+      },
       "pd53329": {
         "price": 18.99,
         "listedPrice": 18.99,
@@ -20580,20 +20524,6 @@
           "amount": 2,
           "unit": "kg",
           "label": "2 kg"
-        }
-      },
-      "pd49224": {
-        "price": 24.5,
-        "listedPrice": 24.5,
-        "qty": 1,
-        "inStock": true,
-        "name": "Tabasco Sriracha Sauce 256ml",
-        "url": "https://panda.sa/en/p/tabasco-sriracha-sauce-256ml-49224",
-        "image": "https://images.todoorstep.com/product/100219395/Ar.jpg?t=1780483746",
-        "size": {
-          "amount": 0.256,
-          "unit": "litre",
-          "label": "256 ml"
         }
       },
       "pd51142": {
@@ -27692,20 +27622,6 @@
           "amount": 0.8,
           "unit": "kg",
           "label": "800 g"
-        }
-      },
-      "pd142275": {
-        "price": 3.5,
-        "listedPrice": 3.5,
-        "qty": 1,
-        "inStock": true,
-        "name": "Finah Whole Wheat Flour 1kg",
-        "url": "https://panda.sa/en/p/finah-whole-wheat-flour-1kg-142275",
-        "image": "https://images.todoorstep.com/product/137400110/Ar.jpg?t=1744675200",
-        "size": {
-          "amount": 1,
-          "unit": "kg",
-          "label": "1 kg"
         }
       },
       "pd141482": {
@@ -46844,20 +46760,6 @@
           "label": "4 × 1 L"
         }
       },
-      "pd20968": {
-        "price": 15.99,
-        "listedPrice": 15.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Almarai Milk Chocolate Pack 18×150ml",
-        "url": "https://panda.sa/en/p/almarai-milk-chocolate-pack-18-150ml-20968",
-        "image": "https://images.todoorstep.com/product/100106727/Ar.jpg?t=1780480303",
-        "size": {
-          "amount": 2.7,
-          "unit": "litre",
-          "label": "18 × 150 ml"
-        }
-      },
       "pd17375": {
         "price": 6.99,
         "listedPrice": 6.99,
@@ -47040,20 +46942,6 @@
           "label": "4 × 1 L"
         }
       },
-      "pd27415": {
-        "price": 15.99,
-        "listedPrice": 15.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Almarai Milk Vanilla Pack 18 x 150 Ml",
-        "url": "https://panda.sa/en/p/almarai-milk-vanilla-pack-18-x-150-ml-27415",
-        "image": "https://images.todoorstep.com/product/100131198/Ar.jpg?t=1780480878",
-        "size": {
-          "amount": 2.7,
-          "unit": "litre",
-          "label": "18 × 150 ml"
-        }
-      },
       "pd33308": {
         "price": 17.5,
         "listedPrice": 17.5,
@@ -47150,20 +47038,6 @@
           "amount": 1.8,
           "unit": "kg",
           "label": "1.8 kg"
-        }
-      },
-      "pd25936": {
-        "price": 15.99,
-        "listedPrice": 15.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Almarai Milk Banana Pack 18 x 150 Ml",
-        "url": "https://panda.sa/en/p/almarai-milk-banana-pack-18-x-150-ml-25936",
-        "image": "https://images.todoorstep.com/product/100131203/Ar.jpg?t=1780480850",
-        "size": {
-          "amount": 2.7,
-          "unit": "litre",
-          "label": "18 × 150 ml"
         }
       },
       "pd34351": {
@@ -47278,20 +47152,6 @@
           "label": "18 × 115 ml"
         }
       },
-      "pd128921": {
-        "price": 24.99,
-        "listedPrice": 24.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Saudia Uht Chocolate Milk 24x125Ml",
-        "url": "https://panda.sa/en/p/saudia-uht-chocolate-milk-24x125ml-128921",
-        "image": "https://images.todoorstep.com/product/100243404/Ar.jpg?t=1780484338",
-        "size": {
-          "amount": 3,
-          "unit": "litre",
-          "label": "24 × 125 ml"
-        }
-      },
       "pd21987": {
         "price": 32.5,
         "listedPrice": 32.5,
@@ -47318,20 +47178,6 @@
           "amount": 12,
           "unit": "litre",
           "label": "12 × 1 L"
-        }
-      },
-      "pd20969": {
-        "price": 1.75,
-        "listedPrice": 1.75,
-        "qty": 1,
-        "inStock": true,
-        "name": "Almarai Milk Chocolate Bottle 150 Ml",
-        "url": "https://panda.sa/en/p/almarai-milk-chocolate-bottle-150-ml-20969",
-        "image": "https://images.todoorstep.com/product/100106726/Ar.jpg?t=1780480303",
-        "size": {
-          "amount": 0.15,
-          "unit": "litre",
-          "label": "150 ml"
         }
       },
       "pd49318": {
@@ -47430,20 +47276,6 @@
           "amount": 0.9,
           "unit": "kg",
           "label": "900 g"
-        }
-      },
-      "pd33882": {
-        "price": 21.99,
-        "listedPrice": 21.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Nadec UHT Milk Banana Multi Pack 18x125Ml",
-        "url": "https://panda.sa/en/p/nadec-uht-milk-banana-multi-pack-18x125ml-33882",
-        "image": "https://images.todoorstep.com/product/100195931/Ar.jpg?t=1780482798",
-        "size": {
-          "amount": 2.25,
-          "unit": "litre",
-          "label": "18 × 125 ml"
         }
       },
       "pd18047": {
@@ -50770,20 +50602,6 @@
         "url": "https://panda.sa/en/p/red-globe-grape-29432",
         "image": "https://images.todoorstep.com/product/454150/Ar.jpg?t=1744675200"
       },
-      "pd33091": {
-        "price": 6.99,
-        "listedPrice": 6.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Local Hydro Lollo Bionda Lettuce (Punnet, Approx. 250g)",
-        "url": "https://panda.sa/en/p/local-hydro-lollo-bionda-lettuce-punnet-approx-250g-33091",
-        "image": "https://images.todoorstep.com/product/100193814/Ar.jpg?t=1780482687",
-        "size": {
-          "amount": 0.25,
-          "unit": "kg",
-          "label": "250 g"
-        }
-      },
       "pd26817": {
         "price": 4.25,
         "listedPrice": 4.25,
@@ -50823,20 +50641,6 @@
           "amount": 0.3,
           "unit": "kg",
           "label": "300 g"
-        }
-      },
-      "pd39468": {
-        "price": 25.99,
-        "listedPrice": 25.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Driscoll's Blackberries Approx. 125g",
-        "url": "https://panda.sa/en/p/driscoll-s-blackberries-approx-125g-39468",
-        "image": "https://images.todoorstep.com/product/100109337/Ar.jpg?t=1794248802",
-        "size": {
-          "amount": 0.125,
-          "unit": "kg",
-          "label": "125 g"
         }
       },
       "pd18683": {
@@ -51275,20 +51079,6 @@
         "name": "Raw Sea Salt",
         "url": "https://panda.sa/en/p/raw-sea-salt-33018",
         "image": "https://images.todoorstep.com/product/447760/Ar.jpg?t=1793776243"
-      },
-      "pd143707": {
-        "price": 8.99,
-        "listedPrice": 8.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Pure Harvest Tomato Candy Crew Cherry Cluster 300g",
-        "url": "https://panda.sa/en/p/pure-harvest-tomato-candy-crew-cherry-cluster-300g-143707",
-        "image": "https://images.todoorstep.com/product/122900074/Ar.jpg?t=1780486143",
-        "size": {
-          "amount": 0.3,
-          "unit": "kg",
-          "label": "300 g"
-        }
       },
       "pd26886": {
         "price": 3.99,
@@ -52500,6 +52290,20 @@
           "label": "450 g"
         }
       },
+      "pd164516": {
+        "price": 36.99,
+        "listedPrice": 36.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Fresh Beef Burger Almarai 400g",
+        "url": "https://panda.sa/en/p/fresh-beef-burger-almarai-400g-164516",
+        "image": "https://images.todoorstep.com/product/223755785/Ar.jpg",
+        "size": {
+          "amount": 0.4,
+          "unit": "kg",
+          "label": "400 g"
+        }
+      },
       "pd164517": {
         "price": 35.99,
         "listedPrice": 35.99,
@@ -53098,20 +52902,6 @@
           "label": "600 g"
         }
       },
-      "pd27437": {
-        "price": 5,
-        "listedPrice": 5,
-        "qty": 1,
-        "inStock": true,
-        "name": "Tanmiah Chicken Liver 450g",
-        "url": "https://panda.sa/en/p/tanmiah-chicken-liver-450g-27437",
-        "image": "https://images.todoorstep.com/product/428670/Ar.jpg?t=1775046649",
-        "size": {
-          "amount": 0.45,
-          "unit": "kg",
-          "label": "450 g"
-        }
-      },
       "pd40176": {
         "price": 19.25,
         "listedPrice": 19.25,
@@ -53256,6 +53046,20 @@
           "label": "650 g"
         }
       },
+      "pd140623": {
+        "price": 21.99,
+        "listedPrice": 21.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Alyoum Whole Chicken Marinated Curry 750g",
+        "url": "https://panda.sa/en/p/alyoum-whole-chicken-marinated-curry-750g-140623",
+        "image": "https://images.todoorstep.com/product/144700428/Ar.jpg?t=1744675200",
+        "size": {
+          "amount": 0.75,
+          "unit": "kg",
+          "label": "750 g"
+        }
+      },
       "pd33029": {
         "price": 11.99,
         "listedPrice": 11.99,
@@ -53268,6 +53072,20 @@
           "amount": 0.45,
           "unit": "kg",
           "label": "450 g"
+        }
+      },
+      "pd140961": {
+        "price": 21.99,
+        "listedPrice": 21.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Alyoum Whole Chicken Marinated Kabsa 750g",
+        "url": "https://panda.sa/en/p/alyoum-whole-chicken-marinated-kabsa-750g-140961",
+        "image": "https://images.todoorstep.com/product/142600108/Ar.jpg?t=1744675200",
+        "size": {
+          "amount": 0.75,
+          "unit": "kg",
+          "label": "750 g"
         }
       },
       "pd138184": {
@@ -53507,20 +53325,6 @@
         "url": "https://panda.sa/en/p/fresh-camel-liver-kidney-heart-40140",
         "image": "https://images.todoorstep.com/product/100135579/Ar.jpg?t=1780480994"
       },
-      "pd18781": {
-        "price": 7.99,
-        "listedPrice": 7.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Fakieh Fresh Chicken Gizzard 450g",
-        "url": "https://panda.sa/en/p/fakieh-fresh-chicken-gizzard-450g-18781",
-        "image": "https://images.todoorstep.com/product/1820080/Ar.jpg?t=1769694813",
-        "size": {
-          "amount": 0.45,
-          "unit": "kg",
-          "label": "450 g"
-        }
-      },
       "pd40153": {
         "price": 14.75,
         "listedPrice": 14.75,
@@ -53588,20 +53392,6 @@
           "amount": 0.45,
           "unit": "kg",
           "label": "450 g"
-        }
-      },
-      "pd33947": {
-        "price": 6.99,
-        "listedPrice": 6.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Radwa Frozen Chicken Wings 500g",
-        "url": "https://panda.sa/en/p/radwa-frozen-chicken-wings-500g-33947",
-        "image": "https://images.todoorstep.com/product/3790070/Ar.jpg?t=1744675200",
-        "size": {
-          "amount": 0.5,
-          "unit": "kg",
-          "label": "500 g"
         }
       },
       "pd34441": {
@@ -53971,20 +53761,6 @@
         "name": "Chilled Brazilain Beef Roast",
         "url": "https://panda.sa/en/p/chilled-brazilain-beef-roast-34613",
         "image": "https://images.todoorstep.com/product/100135634/Ar.jpg?t=1789299636"
-      },
-      "pd36284": {
-        "price": 15.99,
-        "listedPrice": 15.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Fakieh Chicken Bag 1000g",
-        "url": "https://panda.sa/en/p/fakieh-chicken-bag-1000g-36284",
-        "image": "https://images.todoorstep.com/product/1819600/Ar.jpg?t=1796033068",
-        "size": {
-          "amount": 1,
-          "unit": "kg",
-          "label": "1000 g"
-        }
       },
       "pd159835": {
         "price": 9.75,
@@ -55742,20 +55518,6 @@
           "label": "600 g"
         }
       },
-      "pd24358": {
-        "price": 3.75,
-        "listedPrice": 3.75,
-        "qty": 1,
-        "inStock": true,
-        "name": "Emad Tanoury White Bread 420g",
-        "url": "https://panda.sa/en/p/emad-tanoury-white-bread-420g-24358",
-        "image": "https://images.todoorstep.com/product/3287220/Ar.jpg?t=1744675200",
-        "size": {
-          "amount": 0.42,
-          "unit": "kg",
-          "label": "420 g"
-        }
-      },
       "pd132861": {
         "price": 4.75,
         "listedPrice": 4.75,
@@ -55921,20 +55683,6 @@
           "amount": 0.3,
           "unit": "kg",
           "label": "300 g"
-        }
-      },
-      "pd45609": {
-        "price": 6.25,
-        "listedPrice": 6.25,
-        "qty": 1,
-        "inStock": true,
-        "name": "Almithali Healthy Large Burger Bun 280 gm",
-        "url": "https://panda.sa/en/p/almithali-healthy-large-burger-bun-280-gm-45609",
-        "image": "https://images.todoorstep.com/product/100200775/Ar.jpg?t=1780482944",
-        "size": {
-          "amount": 0.28,
-          "unit": "kg",
-          "label": "280 g"
         }
       },
       "pd159550": {
@@ -62764,20 +62512,6 @@
           "label": "6 × 330 ml"
         }
       },
-      "pd145447": {
-        "price": 2.99,
-        "listedPrice": 2.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Rita Passion Fruit Drink Can 240ml",
-        "url": "https://panda.sa/en/p/rita-passion-fruit-drink-can-240ml-145447",
-        "image": "https://images.todoorstep.com/product/178050398/Ar.jpg?t=1744675200",
-        "size": {
-          "amount": 0.24,
-          "unit": "litre",
-          "label": "240 ml"
-        }
-      },
       "pd40343": {
         "price": 2.75,
         "listedPrice": 2.75,
@@ -63840,20 +63574,6 @@
           "amount": 1.5,
           "unit": "litre",
           "label": "6 × 250 ml"
-        }
-      },
-      "pd18642": {
-        "price": 3,
-        "listedPrice": 3,
-        "qty": 1,
-        "inStock": true,
-        "name": "Mirinda Can Orange 330 ml",
-        "url": "https://panda.sa/en/p/mirinda-can-orange-330-ml-18642",
-        "image": "https://images.todoorstep.com/product/100128168/Ar.jpg?t=1780480742",
-        "size": {
-          "amount": 0.33,
-          "unit": "litre",
-          "label": "330 ml"
         }
       },
       "pd152479": {
@@ -65186,20 +64906,6 @@
           "label": "6 × 245 ml"
         }
       },
-      "pd161588": {
-        "price": 60,
-        "listedPrice": 60,
-        "qty": 1,
-        "inStock": true,
-        "name": "Mirinda Orange 24x245ml",
-        "url": "https://panda.sa/en/p/mirinda-orange-24x245ml-161588",
-        "image": "https://images.todoorstep.com/product/215652330/Ar.jpg",
-        "size": {
-          "amount": 5.88,
-          "unit": "litre",
-          "label": "24 × 245 ml"
-        }
-      },
       "pd161590": {
         "price": 72.5,
         "listedPrice": 72.5,
@@ -65730,6 +65436,34 @@
           "amount": 0.25,
           "unit": "litre",
           "label": "250 ml"
+        }
+      },
+      "pd135066": {
+        "price": 9.25,
+        "listedPrice": 9.25,
+        "qty": 1,
+        "inStock": true,
+        "name": "Power Horse Energy Drink 250ml",
+        "url": "https://panda.sa/en/p/power-horse-energy-drink-250ml-135066",
+        "image": "https://images.todoorstep.com/product/126400034/Ar.jpg?t=1783236804",
+        "size": {
+          "amount": 0.25,
+          "unit": "litre",
+          "label": "250 ml"
+        }
+      },
+      "pd158465": {
+        "price": 32.5,
+        "listedPrice": 32.5,
+        "qty": 1,
+        "inStock": true,
+        "name": "Power Horse Red Rush 4×250ml",
+        "url": "https://panda.sa/en/p/power-horse-red-rush-4-250ml-158465",
+        "image": "https://images.todoorstep.com/product/177700619/Ar.jpg?t=1783236675",
+        "size": {
+          "amount": 1,
+          "unit": "litre",
+          "label": "4 × 250 ml"
         }
       },
       "pd133160": {
@@ -70338,20 +70072,6 @@
           "label": "18 × 125 ml"
         }
       },
-      "pd144482": {
-        "price": 13.99,
-        "listedPrice": 13.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Suntop Apple & Grape 18×125ml",
-        "url": "https://panda.sa/en/p/suntop-apple-and-grape-18-125ml-144482",
-        "image": "https://images.todoorstep.com/product/108250036/Ar.jpg?t=1787574892",
-        "size": {
-          "amount": 2.25,
-          "unit": "litre",
-          "label": "18 × 125 ml"
-        }
-      },
       "pd48496": {
         "price": 15,
         "listedPrice": 15,
@@ -73129,20 +72849,6 @@
         "name": "Panda Instant Coffee Gold 100gm",
         "url": "https://panda.sa/en/p/panda-instant-coffee-gold-100gm-25030",
         "image": "https://images.todoorstep.com/product/999803005/Ar.jpg?t=1787572025",
-        "size": {
-          "amount": 0.1,
-          "unit": "kg",
-          "label": "100 g"
-        }
-      },
-      "pd20556": {
-        "price": 30.99,
-        "listedPrice": 30.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Davidoff Fine Aroma Coffee 100g",
-        "url": "https://panda.sa/en/p/davidoff-fine-aroma-coffee-100g-20556",
-        "image": "https://images.todoorstep.com/product/1868075/Ar.jpg?t=1787572491",
         "size": {
           "amount": 0.1,
           "unit": "kg",
@@ -86743,7 +86449,7 @@
         "inStock": true,
         "name": "Nawras Refill (8+2) 10x160pcs (Case)",
         "url": "https://panda.sa/en/p/nawras-refill-8-2-10x160pcs-case-162753",
-        "image": "https://images.todoorstep.com/product/209801802/Ar.jpg"
+        "image": "https://images.todoorstep.com/product/209801802/Ar.jpg?t=1797422263"
       },
       "pd163304": {
         "price": 1.5,
@@ -87361,29 +87067,6 @@
         "name": "Plastinet Plastic Plate Rectangular 4Inch 50Pcs",
         "url": "https://panda.sa/en/p/plastinet-plastic-plate-rectangular-4inch-50pcs-116972",
         "image": "https://images.todoorstep.com/product/100169826/Ar.jpg?t=1786882077"
-      },
-      "pd140602": {
-        "price": 17.99,
-        "listedPrice": 17.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Hala Trash Bag 5G 96 Bags",
-        "url": "https://panda.sa/en/p/hala-trash-bag-5g-96-bags-140602",
-        "image": "https://images.todoorstep.com/product/144950574/Ar.jpg?t=1786882082",
-        "size": {
-          "amount": 0.005,
-          "unit": "kg",
-          "label": "5 g"
-        }
-      },
-      "pd142281": {
-        "price": 16.99,
-        "listedPrice": 16.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Shiraa Table Cover Folded High Thickness 100X110Cm 30Pcs",
-        "url": "https://panda.sa/en/p/shiraa-table-cover-folded-high-thickness-100x110cm-30pcs-142281",
-        "image": "https://images.todoorstep.com/product/137350079/Ar.jpg?t=1786882081"
       },
       "pd33921": {
         "price": 13.99,
@@ -89105,8 +88788,8 @@
         "listedPrice": 69,
         "qty": 1,
         "inStock": true,
-        "name": "Prestige Frypan Set 22cm + 28cm with Cooking Tool",
-        "url": "https://panda.sa/en/p/prestige-frypan-set-22cm-28cm-with-cooking-tool-146537",
+        "name": "Prestige Frypan 22+28cm +tool",
+        "url": "https://panda.sa/en/p/prestige-frypan-22-28cm-tool-146537",
         "image": "https://images.todoorstep.com/product/136950072/Ar.jpg?t=1744675200"
       },
       "pd133668": {
@@ -89159,8 +88842,8 @@
         "listedPrice": 129,
         "qty": 1,
         "inStock": true,
-        "name": "Grandi Marble Frypan Set 4pcs (18–20–24–28)",
-        "url": "https://panda.sa/en/p/grandi-marble-frypan-set-4pcs-18-20-24-28-158198",
+        "name": "Grandi Marble Fryng Pan 4pcs Set Pcs",
+        "url": "https://panda.sa/en/p/grandi-marble-fryng-pan-4pcs-set-pcs-158198",
         "image": "https://images.todoorstep.com/product/189100696/Ar.jpg"
       },
       "pd123605": {
@@ -89186,8 +88869,8 @@
         "listedPrice": 249.99,
         "qty": 1,
         "inStock": true,
-        "name": "Prestige 9-Piece Value Pack Cookware Set",
-        "url": "https://panda.sa/en/p/prestige-9-piece-value-pack-cookware-set-145637",
+        "name": "Prestige 9pc Value Pack New",
+        "url": "https://panda.sa/en/p/prestige-9pc-value-pack-new-145637",
         "image": "https://images.todoorstep.com/product/165250104/Ar.jpg?t=1744675200"
       },
       "pd24413": {
@@ -89213,8 +88896,8 @@
         "listedPrice": 239,
         "qty": 1,
         "inStock": true,
-        "name": "Saif Plus Granite Pressure Cooker 9L",
-        "url": "https://panda.sa/en/p/saif-plus-granite-pressure-cooker-9l-158211",
+        "name": "Saif Plus Gran Pressure Cooker 9l",
+        "url": "https://panda.sa/en/p/saif-plus-gran-pressure-cooker-9l-158211",
         "image": "https://images.todoorstep.com/product/184500615/Ar.jpg",
         "size": {
           "amount": 9,
@@ -89290,8 +88973,8 @@
         "listedPrice": 59.95,
         "qty": 1,
         "inStock": true,
-        "name": "Grandi Marble Frypan Set 2pcs (22–26)",
-        "url": "https://panda.sa/en/p/grandi-marble-frypan-set-2pcs-22-26-158197",
+        "name": "Grandi Frying Pan 2pcs Set Pcs",
+        "url": "https://panda.sa/en/p/grandi-frying-pan-2pcs-set-pcs-158197",
         "image": "https://images.todoorstep.com/product/189100590/Ar.jpg"
       },
       "pd132975": {
@@ -89317,7 +89000,7 @@
         "listedPrice": 124,
         "qty": 1,
         "inStock": true,
-        "name": "Prestige 7-Piece Cast Aluminum Cookware Set Pcs",
+        "name": "Prestige 7-piece Cast Aluminum Cookware Set Pcs",
         "url": "https://panda.sa/en/p/prestige-7-piece-cast-aluminum-cookware-set-pcs-65398",
         "image": "https://images.todoorstep.com/product/2471840/Ar.jpg?t=1744675200"
       },
@@ -89353,8 +89036,8 @@
         "listedPrice": 49.95,
         "qty": 1,
         "inStock": true,
-        "name": "Grandi Pizza Oven Tray Set 2pcs (26–30)",
-        "url": "https://panda.sa/en/p/grandi-pizza-oven-tray-set-2pcs-26-30-158220",
+        "name": "Grandi Pizza Oven Tray 2pcs Set Pcs",
+        "url": "https://panda.sa/en/p/grandi-pizza-oven-tray-2pcs-set-pcs-158220",
         "image": "https://images.todoorstep.com/product/189100611/Ar.jpg"
       },
       "pd158256": {
@@ -89407,8 +89090,8 @@
         "listedPrice": 8,
         "qty": 1,
         "inStock": true,
-        "name": "Luminarc Mug 32cl With Pink Lid",
-        "url": "https://panda.sa/en/p/luminarc-mug-32cl-with-pink-lid-158259",
+        "name": "Luminarc Temp Sodo New Morning Mug 32cl+pink Lid Pcs",
+        "url": "https://panda.sa/en/p/luminarc-temp-sodo-new-morning-mug-32cl-pink-lid-pcs-158259",
         "image": "https://images.todoorstep.com/product/189401181/Ar.jpg"
       },
       "pd158861": {
@@ -89434,8 +89117,8 @@
         "listedPrice": 59,
         "qty": 1,
         "inStock": true,
-        "name": "Easy Grip Gold Squarecake 21x21cm",
-        "url": "https://panda.sa/en/p/easy-grip-gold-squarecake-21x21cm-118831",
+        "name": "Easy Grip Gold Squarecake 21x21cm Pcs",
+        "url": "https://panda.sa/en/p/easy-grip-gold-squarecake-21x21cm-pcs-118831",
         "image": "https://images.todoorstep.com/product/100180789/Ar.jpg?t=1780482180"
       },
       "pd158252": {
@@ -89565,8 +89248,8 @@
         "listedPrice": 39.99,
         "qty": 1,
         "inStock": true,
-        "name": "Esal Stainless Steel Coffee Pot with SS Handle Rose Gold Color",
-        "url": "https://panda.sa/en/p/esal-stainless-steel-coffee-pot-with-ss-handle-rose-gold-color-159633",
+        "name": "Esal Houseware Stainless Steel Coffee Pot With Ss Handle Rose Gold Color Pcs",
+        "url": "https://panda.sa/en/p/esal-houseware-stainless-steel-coffee-pot-with-ss-handle-rose-gold-color-pcs-159633",
         "image": "https://images.todoorstep.com/product/190400952/Ar.jpg"
       },
       "pd159638": {
@@ -89574,8 +89257,8 @@
         "listedPrice": 314.99,
         "qty": 1,
         "inStock": true,
-        "name": "Esal 7pcs Stainless Steel Cookware Set Belly Shape, Rolled and Stepped Edge, Hollow Handle and Knob, C Type Tempered Glass Lid",
-        "url": "https://panda.sa/en/p/esal-7pcs-stainless-steel-cookware-set-belly-shape-rolled-and-stepped-edge-hollow-handle-and-knob-c-type-tempered-glass-lid-159638",
+        "name": "Esal Houseware 7pcs S/s Cookware Set Belly Shape, Rolled And Stepped Edge, Stainless Steel Hollow Handle And Knob (welding Connecting Way), C Type Tempered Glass Lid Pcs",
+        "url": "https://panda.sa/en/p/esal-houseware-7pcs-s-s-cookware-set-belly-shape-rolled-and-stepped-edge-stainless-steel-hollow-handle-and-knob-welding-connecting-way-c-type-tempered-glass-lid-pcs-159638",
         "image": "https://images.todoorstep.com/product/190401584/Ar.jpg"
       },
       "pd159701": {
@@ -89583,8 +89266,8 @@
         "listedPrice": 40,
         "qty": 1,
         "inStock": true,
-        "name": "Esal 16pcs Cutlery Set 410SS Mirror Finish: 4 × Knives 21.7cm × 3.0mm 48g, 4 × Forks 17.8cm × 1.8mm 29g, 4 × Spoons 17.5cm × 1.8mm 31g, 4 × Teaspoons 15.1cm × 1.5mm 20g",
-        "url": "https://panda.sa/en/p/esal-16pcs-cutlery-set-410ss-mirror-finish-4-knives-21-7cm-3-0mm-48g-4-forks-17-8cm-1-8mm-29g-4-spoons-17-5cm-1-8mm-31g-4-teaspoons-15-1cm-1-5mm-20g-159701",
+        "name": "Esal Houseware 16pcs Cutlery Set Material: 410ss Finish: Mirror Polish 4 X Knives: 21.7cm 3.0mm 48g 4 X Forks: 17.8cm 1.8mm 29g 4 X Spoons: 17.5cm 1.8mm 31g 4 X Teaspoons: 15.1cm 1.5mm 20g Pcs",
+        "url": "https://panda.sa/en/p/esal-houseware-16pcs-cutlery-set-material-410ss-finish-mirror-polish-4-x-knives-21-7cm-3-0mm-48g-4-x-forks-17-8cm-1-8mm-29g-4-x-spoons-17-5cm-1-8mm-31g-4-x-teaspoons-15-1cm-1-5mm-20g-pcs-159701",
         "image": "https://images.todoorstep.com/product/190401074/Ar.jpg",
         "size": {
           "amount": 0.02,
@@ -89597,8 +89280,8 @@
         "listedPrice": 40,
         "qty": 1,
         "inStock": true,
-        "name": "Esal 16pcs Cutlery Set - A 410SS Mirror Finish: 4 × Knives 22.4cm × 4.5mm 67g, 4 × Forks 19.4cm × 1.8mm 31g, 4 × Spoons 19.1cm × 1.8mm 37g, 4 × Teaspoons 14.2cm × 1.5mm 20g",
-        "url": "https://panda.sa/en/p/esal-16pcs-cutlery-set-a-410ss-mirror-finish-4-knives-22-4cm-4-5mm-67g-4-forks-19-4cm-1-8mm-31g-4-spoons-19-1cm-1-8mm-37g-4-teaspoons-14-2cm-1-5mm-20g-159702",
+        "name": "Esal Houseware 16pcs Cutlery Set Material: 410ss Finish: Mirror Polish 4 X Knives: 22.4cm 4.5mm 67g 4 X Forks: 19.4cm 1.8mm 31g 4 X Spoons: 19.1cm 1.8mm 37g 4 X Teaspoons: 14.2cm 1.5mm 20g Pcs",
+        "url": "https://panda.sa/en/p/esal-houseware-16pcs-cutlery-set-material-410ss-finish-mirror-polish-4-x-knives-22-4cm-4-5mm-67g-4-x-forks-19-4cm-1-8mm-31g-4-x-spoons-19-1cm-1-8mm-37g-4-x-teaspoons-14-2cm-1-5mm-20g-pcs-159702",
         "image": "https://images.todoorstep.com/product/190403037/Ar.jpg",
         "size": {
           "amount": 0.02,
@@ -89620,8 +89303,8 @@
         "listedPrice": 119.99,
         "qty": 1,
         "inStock": true,
-        "name": "Esal Houseware Set of 3 Bakeware Non-Stick Grey Coating",
-        "url": "https://panda.sa/en/p/esal-houseware-set-of-3-bakeware-non-stick-grey-coating-159902",
+        "name": "Esal Houseware Set Of 3 Pcs Bakeware Set With Grey Non-stick Coating Pcs",
+        "url": "https://panda.sa/en/p/esal-houseware-set-of-3-pcs-bakeware-set-with-grey-non-stick-coating-pcs-159902",
         "image": "https://images.todoorstep.com/product/190401891/Ar.jpg"
       },
       "pd159903": {
@@ -89629,8 +89312,8 @@
         "listedPrice": 99.99,
         "qty": 1,
         "inStock": true,
-        "name": "Esal Houseware Set of 3 Baking Pans Non-Stick Grey Coating",
-        "url": "https://panda.sa/en/p/esal-houseware-set-of-3-baking-pans-non-stick-grey-coating-159903",
+        "name": "Esal Houseware Set Of 3 Pcs Baking Pan With Grey Non-stick Coating Pcs",
+        "url": "https://panda.sa/en/p/esal-houseware-set-of-3-pcs-baking-pan-with-grey-non-stick-coating-pcs-159903",
         "image": "https://images.todoorstep.com/product/190403070/Ar.jpg"
       },
       "pd160798": {
@@ -89638,7 +89321,7 @@
         "listedPrice": 99.99,
         "qty": 1,
         "inStock": true,
-        "name": "Esal Houseware 2PCS Pizza Roast Pan Set",
+        "name": "Esal Houseware 2pcs Pizza Roast Pan Set",
         "url": "https://panda.sa/en/p/esal-houseware-2pcs-pizza-roast-pan-set-160798",
         "image": "https://images.todoorstep.com/product/190401138/Ar.jpg"
       },
@@ -89647,8 +89330,8 @@
         "listedPrice": 49.99,
         "qty": 1,
         "inStock": true,
-        "name": "Esal Houseware 12pcs Cup and Saucer Set Embossed White with PVC Lid",
-        "url": "https://panda.sa/en/p/esal-houseware-12pcs-cup-and-saucer-set-embossed-white-with-pvc-lid-160955",
+        "name": "Esal Houseware 12pcs Set Of Cup And Saucer - Embossed White Color Box+pvc Lid Pcs",
+        "url": "https://panda.sa/en/p/esal-houseware-12pcs-set-of-cup-and-saucer-embossed-white-color-box-pvc-lid-pcs-160955",
         "image": "https://images.todoorstep.com/product/190400776/Ar.jpg"
       },
       "pd161020": {
@@ -89665,8 +89348,8 @@
         "listedPrice": 229.99,
         "qty": 1,
         "inStock": true,
-        "name": "Esal Houseware 16pcs Dinner Set White Includes 4 Dinner Plates 26.5cm 4 Dessert Plates 19cm 4 Soup Plates 20cm 4 Bowls 14cm",
-        "url": "https://panda.sa/en/p/esal-houseware-16pcs-dinner-set-white-includes-4-dinner-plates-26-5cm-4-dessert-plates-19cm-4-soup-plates-20cm-4-bowls-14cm-162121",
+        "name": "Esal Houseware 16pcs Dinner Set - White 26.5cm Dinner Plate4 Pcs 19cm Dessert Plate4 20cm Soup Plate4 14cm Bowl4 Color Box Pcs",
+        "url": "https://panda.sa/en/p/esal-houseware-16pcs-dinner-set-white-26-5cm-dinner-plate4-pcs-19cm-dessert-plate4-20cm-soup-plate4-14cm-bowl4-color-box-pcs-162121",
         "image": "https://images.todoorstep.com/product/190402245/Ar.jpg"
       },
       "pd162310": {
@@ -89674,8 +89357,8 @@
         "listedPrice": 59.95,
         "qty": 1,
         "inStock": true,
-        "name": "Grandi Cook Marble Wok Frying Pan 28cm",
-        "url": "https://panda.sa/en/p/grandi-cook-marble-wok-frying-pan-28cm-162310",
+        "name": "Grandi Cook Marble Wok Frying Pan 28cm Pcs",
+        "url": "https://panda.sa/en/p/grandi-cook-marble-wok-frying-pan-28cm-pcs-162310",
         "image": "https://images.todoorstep.com/product/189100653/Ar.jpg"
       },
       "pd163665": {
@@ -89715,7 +89398,7 @@
         "listedPrice": 24.99,
         "qty": 1,
         "inStock": true,
-        "name": "Esal Houseware High-Borosilicate Glass Pot With Bamboo Lid-A Pcs",
+        "name": "Esal Houseware High-borosilicate Glass Pot With Bamboo Lid-a Pcs",
         "url": "https://panda.sa/en/p/esal-houseware-high-borosilicate-glass-pot-with-bamboo-lid-a-pcs-163674",
         "image": "https://images.todoorstep.com/product/190401461/Ar.jpg"
       },
@@ -89733,7 +89416,7 @@
         "listedPrice": 69.99,
         "qty": 1,
         "inStock": true,
-        "name": "Esal Houseware N/S(40c)12\" Dia Pizza Pan Pcs",
+        "name": "Esal Houseware N/s(40c)12\" Dia Pizza Pan Pcs",
         "url": "https://panda.sa/en/p/esal-houseware-n-s-40c-12-dia-pizza-pan-pcs-163679",
         "image": "https://images.todoorstep.com/product/190402093/Ar.jpg"
       },
@@ -89742,7 +89425,7 @@
         "listedPrice": 39.99,
         "qty": 1,
         "inStock": true,
-        "name": "Esal Houseware 9.5\"Round Cake Pan(60c) Pcs",
+        "name": "Esal Houseware 9.5\"round Cake Pan(60c) Pcs",
         "url": "https://panda.sa/en/p/esal-houseware-9-5-round-cake-pan-60c-pcs-163682",
         "image": "https://images.todoorstep.com/product/190402421/Ar.jpg"
       },
@@ -89796,8 +89479,8 @@
         "listedPrice": 16.99,
         "qty": 1,
         "inStock": true,
-        "name": "Esal Houseware 11.5cm Bowl - 9 Designs, 2 Color Full Stamping, Color Rim, (3 Of The Design:Outside Embossed White) Pdq+1/4 Pallet 4*5*6*5=600 Pcs",
-        "url": "https://panda.sa/en/p/esal-houseware-11-5cm-bowl-9-designs-2-color-full-stamping-color-rim-3-of-the-design-outside-embossed-white-pdq-1-4-pallet-4-5-6-5-600-pcs-164382",
+        "name": "Esal Houseware 11.5cm Bowl - 9 Designs, 2 Color Full Stamping, Color Rim, (3 Of The Design:outside Embossed White) Pdq+1/4 Pallet 456*5=600 Pcs",
+        "url": "https://panda.sa/en/p/esal-houseware-11-5cm-bowl-9-designs-2-color-full-stamping-color-rim-3-of-the-design-outside-embossed-white-pdq-1-4-pallet-456-5-600-pcs-164382",
         "image": "https://images.todoorstep.com/product/190402296/Ar.jpg"
       },
       "pd165619": {
@@ -89814,7 +89497,7 @@
         "listedPrice": 14.99,
         "qty": 1,
         "inStock": true,
-        "name": "Esal Houseware Ceramic Knife And Peeler Set Handle: Abs Blade: Zirconia, White Color 3\" Parer 1.2mm With Pp Sheath Y Shape Peeler （Pp Handle+Ceramic Blade） Moq：3000 Pcs",
+        "name": "Esal Houseware Ceramic Knife And Peeler Set Handle: Abs Blade: Zirconia, White Color 3\" Parer 1.2mm With Pp Sheath Y Shape Peeler （pp Handle+ceramic Blade） Moq：3000 Pcs",
         "url": "https://panda.sa/en/p/esal-houseware-ceramic-knife-and-peeler-set-handle-abs-blade-zirconia-white-color-3-parer-1-2mm-with-pp-sheath-y-shape-peeler-pp-handle-ceramic-blade-moq-3000-pcs-165620",
         "image": "https://images.todoorstep.com/product/190401541/Ar.jpg"
       },
@@ -89832,7 +89515,7 @@
         "listedPrice": 79.99,
         "qty": 1,
         "inStock": true,
-        "name": "Esal Houseware 9.5\"Square Cake Pan(60c) Pcs",
+        "name": "Esal Houseware 9.5\"square Cake Pan(60c) Pcs",
         "url": "https://panda.sa/en/p/esal-houseware-9-5-square-cake-pan-60c-pcs-165628",
         "image": "https://images.todoorstep.com/product/190403109/Ar.jpg"
       },
@@ -89841,7 +89524,7 @@
         "listedPrice": 119.99,
         "qty": 1,
         "inStock": true,
-        "name": "Esal Houseware 9\"Spring Form(60c) Pcs",
+        "name": "Esal Houseware 9\"spring Form(60c) Pcs",
         "url": "https://panda.sa/en/p/esal-houseware-9-spring-form-60c-pcs-165629",
         "image": "https://images.todoorstep.com/product/190403264/Ar.jpg"
       },
@@ -89877,8 +89560,8 @@
         "listedPrice": 229.99,
         "qty": 1,
         "inStock": true,
-        "name": "Alsaif Aluminium Pressure Cooker 11L",
-        "url": "https://panda.sa/en/p/alsaif-aluminium-pressure-cooker-11l-54635",
+        "name": "Al Saif Aluminum Pressure Cooker 11l Pcs",
+        "url": "https://panda.sa/en/p/al-saif-aluminum-pressure-cooker-11l-pcs-54635",
         "image": "https://images.todoorstep.com/product/3693985/Ar.jpg?t=1764678204",
         "size": {
           "amount": 11,
@@ -89891,7 +89574,7 @@
         "listedPrice": 189,
         "qty": 1,
         "inStock": true,
-        "name": "Saif Plus Aluminum Pressure Cooker 7L",
+        "name": "Saif Plus Aluminum Pressure Cooker 7l",
         "url": "https://panda.sa/en/p/saif-plus-aluminum-pressure-cooker-7l-158078",
         "image": "https://images.todoorstep.com/product/184500421/Ar.jpg",
         "size": {
@@ -89905,8 +89588,8 @@
         "listedPrice": 54.99,
         "qty": 1,
         "inStock": true,
-        "name": "Saif Plus Frypan Set 2pcs (20cm + 24cm)",
-        "url": "https://panda.sa/en/p/saif-plus-frypan-set-2pcs-20cm-24cm-158075",
+        "name": "Saif Plus Frypan Set 2 Pcs ( 20cm + 24cm )",
+        "url": "https://panda.sa/en/p/saif-plus-frypan-set-2-pcs-20cm-24cm-158075",
         "image": "https://images.todoorstep.com/product/184500551/Ar.jpg"
       },
       "pd158079": {
@@ -89914,7 +89597,7 @@
         "listedPrice": 219,
         "qty": 1,
         "inStock": true,
-        "name": "Saif Plus Aluminum Pressure Cooker 9L",
+        "name": "Saif Plus Aluminum Pressure Cooker 9l",
         "url": "https://panda.sa/en/p/saif-plus-aluminum-pressure-cooker-9l-158079",
         "image": "https://images.todoorstep.com/product/184500800/Ar.jpg",
         "size": {
@@ -89928,8 +89611,8 @@
         "listedPrice": 75,
         "qty": 1,
         "inStock": true,
-        "name": "Alsaif Aluminium Pressure Cooker 7L",
-        "url": "https://panda.sa/en/p/alsaif-aluminium-pressure-cooker-7l-63525",
+        "name": "Al Saif Aluminum Pressure Cooker 7l Pcs",
+        "url": "https://panda.sa/en/p/al-saif-aluminum-pressure-cooker-7l-pcs-63525",
         "image": "https://images.todoorstep.com/product/3693955/Ar.jpg?t=1764678202",
         "size": {
           "amount": 7,
@@ -89942,7 +89625,7 @@
         "listedPrice": 99,
         "qty": 1,
         "inStock": true,
-        "name": "Saif Plus Aluminum Pressure Cooker 11L",
+        "name": "Saif Plus Aluminum Pressure Cooker 11l",
         "url": "https://panda.sa/en/p/saif-plus-aluminum-pressure-cooker-11l-158076",
         "image": "https://images.todoorstep.com/product/184500762/Ar.jpg",
         "size": {
@@ -89956,8 +89639,8 @@
         "listedPrice": 90,
         "qty": 1,
         "inStock": true,
-        "name": "Shaha Stainless Steel Vacuum Flask 1.1L Black",
-        "url": "https://panda.sa/en/p/shaha-stainless-steel-vacuum-flask-1-1l-black-109337",
+        "name": "Shaha Stainless Steel Vacuum Flask 1.1 L Black Pcs",
+        "url": "https://panda.sa/en/p/shaha-stainless-steel-vacuum-flask-1-1-l-black-pcs-109337",
         "image": "https://images.todoorstep.com/product/100142769/Ar.jpg?t=1780481191",
         "size": {
           "amount": 1.1,
@@ -89970,8 +89653,8 @@
         "listedPrice": 149.99,
         "qty": 1,
         "inStock": true,
-        "name": "Alsaif Aluminium Pressure Cooker 5L",
-        "url": "https://panda.sa/en/p/alsaif-aluminium-pressure-cooker-5l-74748",
+        "name": "Al Saif Aluminum Pressure Cooker 5l Pcs",
+        "url": "https://panda.sa/en/p/al-saif-aluminum-pressure-cooker-5l-pcs-74748",
         "image": "https://images.todoorstep.com/product/3902425/Ar.jpg?t=1764678186",
         "size": {
           "amount": 5,
@@ -89984,8 +89667,8 @@
         "listedPrice": 25,
         "qty": 1,
         "inStock": true,
-        "name": "El Helal Square Matrix Fridge Set 4pcs",
-        "url": "https://panda.sa/en/p/el-helal-square-matrix-fridge-set-4pcs-116310",
+        "name": "Elhelal Square Matrix Fridge Set 4",
+        "url": "https://panda.sa/en/p/elhelal-square-matrix-fridge-set-4-116310",
         "image": "https://images.todoorstep.com/product/100171113/Ar.jpg?t=1780482026"
       },
       "pd116309": {
@@ -89993,8 +89676,8 @@
         "listedPrice": 22,
         "qty": 1,
         "inStock": true,
-        "name": "El Helal Rectangle Matrix Fridge Set 4pcs",
-        "url": "https://panda.sa/en/p/el-helal-rectangle-matrix-fridge-set-4pcs-116309",
+        "name": "Elhelal Rectangle Matrix Fridge Set 4p",
+        "url": "https://panda.sa/en/p/elhelal-rectangle-matrix-fridge-set-4p-116309",
         "image": "https://images.todoorstep.com/product/100171111/Ar.jpg?t=1780482026"
       },
       "pd146508": {
@@ -90002,8 +89685,8 @@
         "listedPrice": 85,
         "qty": 1,
         "inStock": true,
-        "name": "Grandi Marble Frying Pan Set 2 Pieces (18–24cm)",
-        "url": "https://panda.sa/en/p/grandi-marble-frying-pan-set-2-pieces-18-24cm-146508",
+        "name": "Grandi Cook Marble Frying Pan Set 2 Pcs (18-24) Pcs",
+        "url": "https://panda.sa/en/p/grandi-cook-marble-frying-pan-set-2-pcs-18-24-pcs-146508",
         "image": "https://images.todoorstep.com/product/168550209/Ar.jpg?t=1764678324"
       },
       "pd109334": {
@@ -90011,8 +89694,8 @@
         "listedPrice": 93,
         "qty": 1,
         "inStock": true,
-        "name": "Shaha Stainless Steel Vacuum Flask 1.1L Cream Brown",
-        "url": "https://panda.sa/en/p/shaha-stainless-steel-vacuum-flask-1-1l-cream-brown-109334",
+        "name": "Shaha Stainless Steel Vacuum Flask 1.1 L Cream Brown Pcs",
+        "url": "https://panda.sa/en/p/shaha-stainless-steel-vacuum-flask-1-1-l-cream-brown-pcs-109334",
         "image": "https://images.todoorstep.com/product/100142759/Ar.jpg?t=1780481216",
         "size": {
           "amount": 1.1,
@@ -90025,8 +89708,8 @@
         "listedPrice": 39.99,
         "qty": 1,
         "inStock": true,
-        "name": "Grandi Jumbo Vacuum Jug 1L – Keeps Hot for 12 Hours & Cold for 24 Hours",
-        "url": "https://panda.sa/en/p/grandi-jumbo-vacuum-jug-1l-keeps-hot-for-12-hours-and-cold-for-24-hours-151381",
+        "name": "Grandi Jumbo Vacuum Jug Saves Hot Water For 12h & Saves Cold Water For 24 H 1l",
+        "url": "https://panda.sa/en/p/grandi-jumbo-vacuum-jug-saves-hot-water-for-12h-and-saves-cold-water-for-24-h-1l-151381",
         "image": "https://images.todoorstep.com/product/169800185/Ar.jpg?t=1764678328",
         "size": {
           "amount": 1,
@@ -90039,8 +89722,8 @@
         "listedPrice": 134,
         "qty": 1,
         "inStock": true,
-        "name": "Alsaif Aluminium Pressure Cooker 9L",
-        "url": "https://panda.sa/en/p/alsaif-aluminium-pressure-cooker-9l-83132",
+        "name": "Al Saif Aluminum Pressure Cooker 9l Pcs",
+        "url": "https://panda.sa/en/p/al-saif-aluminum-pressure-cooker-9l-pcs-83132",
         "image": "https://images.todoorstep.com/product/3421695/Ar.jpg?t=1764678192",
         "size": {
           "amount": 9,
@@ -90053,8 +89736,8 @@
         "listedPrice": 85,
         "qty": 1,
         "inStock": true,
-        "name": "Shaha Stainless Steel Vacuum Flask 1.1L Brown",
-        "url": "https://panda.sa/en/p/shaha-stainless-steel-vacuum-flask-1-1l-brown-109335",
+        "name": "Shaha Stainless Steel Vacuum Flask 1.1 L Brown Pearl Pcs",
+        "url": "https://panda.sa/en/p/shaha-stainless-steel-vacuum-flask-1-1-l-brown-pearl-pcs-109335",
         "image": "https://images.todoorstep.com/product/100142762/Ar.jpg?t=1780481212",
         "size": {
           "amount": 1.1,
@@ -90067,8 +89750,8 @@
         "listedPrice": 93.99,
         "qty": 1,
         "inStock": true,
-        "name": "Shaha Stainless Steel Vacuum Flask 1.0L Black/Grey",
-        "url": "https://panda.sa/en/p/shaha-stainless-steel-vacuum-flask-1-0l-black-grey-158088",
+        "name": "Shaha Stainless Steel Vacuum Flask 1.0 L Black/grey Pcs",
+        "url": "https://panda.sa/en/p/shaha-stainless-steel-vacuum-flask-1-0-l-black-grey-pcs-158088",
         "image": "https://images.todoorstep.com/product/182250528/Ar.jpg",
         "size": {
           "amount": 1,
@@ -90081,8 +89764,8 @@
         "listedPrice": 104,
         "qty": 1,
         "inStock": true,
-        "name": "Shaha Stainless Steel Vacuum Flask 1.8L Blue/Black",
-        "url": "https://panda.sa/en/p/shaha-stainless-steel-vacuum-flask-1-8l-blue-black-158090",
+        "name": "Shaha Stainless Steel Vacuum Flask 1.8l Stainless Steel Blue/black Pcs",
+        "url": "https://panda.sa/en/p/shaha-stainless-steel-vacuum-flask-1-8l-stainless-steel-blue-black-pcs-158090",
         "image": "https://images.todoorstep.com/product/182250536/Ar.jpg",
         "size": {
           "amount": 1.8,
@@ -90095,8 +89778,8 @@
         "listedPrice": 15.7,
         "qty": 1,
         "inStock": true,
-        "name": "Sharwak Food Storage Container 3pcs 0.6L",
-        "url": "https://panda.sa/en/p/sharwak-food-storage-container-3pcs-0-6l-158081",
+        "name": "Sharwak Food Storage Container 3pcs 0.6 Ltr Pcs",
+        "url": "https://panda.sa/en/p/sharwak-food-storage-container-3pcs-0-6-ltr-pcs-158081",
         "image": "https://images.todoorstep.com/product/174950410/Ar.jpg",
         "size": {
           "amount": 0.6,
@@ -90109,7 +89792,7 @@
         "listedPrice": 8.99,
         "qty": 1,
         "inStock": true,
-        "name": "Sweet Home Whisk with Wooden Handle BH369",
+        "name": "Sweet Home Whisk With Wooden Handle Bh369",
         "url": "https://panda.sa/en/p/sweet-home-whisk-with-wooden-handle-bh369-157450",
         "image": "https://images.todoorstep.com/product/199701612/Ar.jpg"
       },
@@ -90118,22 +89801,17 @@
         "listedPrice": 16.99,
         "qty": 1,
         "inStock": true,
-        "name": "Picnic Pack 0.9L Set of 6",
-        "url": "https://panda.sa/en/p/picnic-pack-0-9l-set-of-6-125608",
-        "image": "https://images.todoorstep.com/product/100219145/Ar.jpg?t=1780483609",
-        "size": {
-          "amount": 0.9,
-          "unit": "litre",
-          "label": "0.9 L"
-        }
+        "name": "Sharwak Picnic Pack 0.9li 6s Pcs",
+        "url": "https://panda.sa/en/p/sharwak-picnic-pack-0-9li-6s-pcs-125608",
+        "image": "https://images.todoorstep.com/product/100219145/Ar.jpg?t=1780483609"
       },
       "pd149972": {
         "price": 21,
         "listedPrice": 21,
         "qty": 1,
         "inStock": true,
-        "name": "Sharwak Lid Organizer W4",
-        "url": "https://panda.sa/en/p/sharwak-lid-organizer-w4-149972",
+        "name": "Sharwak Pot Arrangement Rackw4",
+        "url": "https://panda.sa/en/p/sharwak-pot-arrangement-rackw4-149972",
         "image": "https://images.todoorstep.com/product/132200178/Ar.jpg?t=1764678337"
       },
       "pd157467": {
@@ -90159,8 +89837,8 @@
         "listedPrice": 15,
         "qty": 1,
         "inStock": true,
-        "name": "Sharwak Click & Lock Carriers – 2 Sets",
-        "url": "https://panda.sa/en/p/sharwak-click-and-lock-carriers-2-sets-150388",
+        "name": "Sharwak Cl &lo Carriers 2 Sets Pcs",
+        "url": "https://panda.sa/en/p/sharwak-cl-and-lo-carriers-2-sets-pcs-150388",
         "image": "https://images.todoorstep.com/product/131750258/Ar.jpg?t=1764678337"
       },
       "pd148961": {
@@ -90168,8 +89846,8 @@
         "listedPrice": 15,
         "qty": 1,
         "inStock": true,
-        "name": "Sharwak Tower Container Assorted 4pcs",
-        "url": "https://panda.sa/en/p/sharwak-tower-container-assorted-4pcs-148961",
+        "name": "Sharwak Twer Contner Asst 4pcs",
+        "url": "https://panda.sa/en/p/sharwak-twer-contner-asst-4pcs-148961",
         "image": "https://images.todoorstep.com/product/132950374/Ar.jpg?t=1764678345"
       },
       "pd110241": {
@@ -90177,8 +89855,8 @@
         "listedPrice": 99,
         "qty": 1,
         "inStock": true,
-        "name": "Shaha Stainless Steel Vacuum Flask 1.0L",
-        "url": "https://panda.sa/en/p/shaha-stainless-steel-vacuum-flask-1-0l-110241",
+        "name": "Shaha Stainless Steel Vacuum Flask 1.0 L Pcs",
+        "url": "https://panda.sa/en/p/shaha-stainless-steel-vacuum-flask-1-0-l-pcs-110241",
         "image": "https://images.todoorstep.com/product/100142720/Ar.jpg?t=1780481215",
         "size": {
           "amount": 1,
@@ -90236,8 +89914,8 @@
         "listedPrice": 10.99,
         "qty": 1,
         "inStock": true,
-        "name": "Sweet Home Turner BH3121",
-        "url": "https://panda.sa/en/p/sweet-home-turner-bh3121-157472",
+        "name": "Sweet Home Tuner Bh3121",
+        "url": "https://panda.sa/en/p/sweet-home-tuner-bh3121-157472",
         "image": "https://images.todoorstep.com/product/199701719/Ar.jpg"
       },
       "pd157454": {
@@ -90245,7 +89923,7 @@
         "listedPrice": 10.99,
         "qty": 1,
         "inStock": true,
-        "name": "Sweet Home Dumpling Maker SH285",
+        "name": "Sweet Home Dumpling Maker Sh285",
         "url": "https://panda.sa/en/p/sweet-home-dumpling-maker-sh285-157454",
         "image": "https://images.todoorstep.com/product/199701882/Ar.jpg"
       },
@@ -90254,8 +89932,8 @@
         "listedPrice": 79,
         "qty": 1,
         "inStock": true,
-        "name": "Grandi Cook Oven Tray Set (25–35cm)",
-        "url": "https://panda.sa/en/p/grandi-cook-oven-tray-set-25-35cm-116843",
+        "name": "Grandi Cook Oven Tray 25 - 35 Pcs",
+        "url": "https://panda.sa/en/p/grandi-cook-oven-tray-25-35-pcs-116843",
         "image": "https://images.todoorstep.com/product/100171170/Ar.jpg?t=1780482025"
       },
       "pd117221": {
@@ -90263,8 +89941,8 @@
         "listedPrice": 9,
         "qty": 1,
         "inStock": true,
-        "name": "El Helal Fridge Jug Mix 2L",
-        "url": "https://panda.sa/en/p/el-helal-fridge-jug-mix-2l-117221",
+        "name": "Helal Fridge Jug Mix 2l",
+        "url": "https://panda.sa/en/p/helal-fridge-jug-mix-2l-117221",
         "image": "https://images.todoorstep.com/product/100171203/Ar.jpg?t=1780482030",
         "size": {
           "amount": 2,
@@ -90277,8 +89955,8 @@
         "listedPrice": 7.99,
         "qty": 1,
         "inStock": true,
-        "name": "Herevin Storage Canister with Vacuum Lid 700cc Assorted",
-        "url": "https://panda.sa/en/p/herevin-storage-canister-with-vacuum-lid-700cc-assorted-157420",
+        "name": "Herevin Storage Canister Vacuum Lid 700 Cc Assorted Pcs",
+        "url": "https://panda.sa/en/p/herevin-storage-canister-vacuum-lid-700-cc-assorted-pcs-157420",
         "image": "https://images.todoorstep.com/product/184850957/Ar.jpg"
       },
       "pd158089": {
@@ -90286,8 +89964,8 @@
         "listedPrice": 100.99,
         "qty": 1,
         "inStock": true,
-        "name": "Shaha Stainless Steel Vacuum Flask 1.3L Blue/Black",
-        "url": "https://panda.sa/en/p/shaha-stainless-steel-vacuum-flask-1-3l-blue-black-158089",
+        "name": "Shaha Stainless Steel Vacuum Flask 1.3l Stainless Steel Blue/black Pcs",
+        "url": "https://panda.sa/en/p/shaha-stainless-steel-vacuum-flask-1-3l-stainless-steel-blue-black-pcs-158089",
         "image": "https://images.todoorstep.com/product/182250421/Ar.jpg",
         "size": {
           "amount": 1.3,
@@ -90327,7 +90005,7 @@
         "listedPrice": 8.99,
         "qty": 1,
         "inStock": true,
-        "name": "Sweet Home Egg Slicer SH263",
+        "name": "Sweet Home Egg Slicer Sh263",
         "url": "https://panda.sa/en/p/sweet-home-egg-slicer-sh263-157452",
         "image": "https://images.todoorstep.com/product/199701604/Ar.jpg"
       },
@@ -90336,7 +90014,7 @@
         "listedPrice": 10.99,
         "qty": 1,
         "inStock": true,
-        "name": "Sweet Home Rice Spoon BH3120",
+        "name": "Sweet Home Rice Spoon Bh3120",
         "url": "https://panda.sa/en/p/sweet-home-rice-spoon-bh3120-157471",
         "image": "https://images.todoorstep.com/product/199701911/Ar.jpg"
       },
@@ -90345,7 +90023,7 @@
         "listedPrice": 10.99,
         "qty": 1,
         "inStock": true,
-        "name": "Sweet Home Soup Ladle SH1201",
+        "name": "Sweet Home Soup Ladle Sh1201",
         "url": "https://panda.sa/en/p/sweet-home-soup-ladle-sh1201-157463",
         "image": "https://images.todoorstep.com/product/199701823/Ar.jpg"
       },
@@ -90354,8 +90032,8 @@
         "listedPrice": 14.99,
         "qty": 1,
         "inStock": true,
-        "name": "Sweet Home Oil Strainer 12cm SH1154",
-        "url": "https://panda.sa/en/p/sweet-home-oil-strainer-12cm-sh1154-157458",
+        "name": "Sweet Home Oil Strainer 12cm Sh1154 Pcs",
+        "url": "https://panda.sa/en/p/sweet-home-oil-strainer-12cm-sh1154-pcs-157458",
         "image": "https://images.todoorstep.com/product/199701920/Ar.jpg"
       },
       "pd157464": {
@@ -90372,7 +90050,7 @@
         "listedPrice": 10.99,
         "qty": 1,
         "inStock": true,
-        "name": "Sweet Home Turner SH1200",
+        "name": "Sweet Home Turner Sh1200",
         "url": "https://panda.sa/en/p/sweet-home-turner-sh1200-157462",
         "image": "https://images.todoorstep.com/product/199701807/Ar.jpg"
       },
@@ -90381,7 +90059,7 @@
         "listedPrice": 11.99,
         "qty": 1,
         "inStock": true,
-        "name": "Sweet Home Dumpling Maker Medium SH289",
+        "name": "Sweet Home Dumpling Maker Medium Sh289",
         "url": "https://panda.sa/en/p/sweet-home-dumpling-maker-medium-sh289-157455",
         "image": "https://images.todoorstep.com/product/199701903/Ar.jpg"
       },
@@ -90390,8 +90068,8 @@
         "listedPrice": 6.99,
         "qty": 1,
         "inStock": true,
-        "name": "Sweet Home Spaghetti Ladle Nylon with Wooden Handle BH367",
-        "url": "https://panda.sa/en/p/sweet-home-spaghetti-ladle-nylon-with-wooden-handle-bh367-157473",
+        "name": "Sweet Home Spaghetti Lalde Nylon With Woden Handle Bh367",
+        "url": "https://panda.sa/en/p/sweet-home-spaghetti-lalde-nylon-with-woden-handle-bh367-157473",
         "image": "https://images.todoorstep.com/product/199701735/Ar.jpg"
       },
       "pd145772": {
@@ -90399,8 +90077,8 @@
         "listedPrice": 7,
         "qty": 1,
         "inStock": true,
-        "name": "Luminarc White Essence Mug  32CL",
-        "url": "https://panda.sa/en/p/luminarc-white-essence-mug-32cl-145772",
+        "name": "Luminarc Tempered White Essence Mug 32cl Pcs",
+        "url": "https://panda.sa/en/p/luminarc-tempered-white-essence-mug-32cl-pcs-145772",
         "image": "https://images.todoorstep.com/product/154600324/Ar.jpg?t=1766581083"
       },
       "pd153224": {
@@ -92078,6 +91756,20 @@
           "label": "800 g"
         }
       },
+      "pd34043": {
+        "price": 29.99,
+        "listedPrice": 29.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Al Aseel Segai Dates Selection Vacuum Pack",
+        "url": "https://panda.sa/en/p/al-aseel-segai-dates-selection-vacuum-pack-34043",
+        "image": "https://images.todoorstep.com/product/3189280/Ar.jpg?t=1744675200",
+        "size": {
+          "amount": 1,
+          "unit": "kg",
+          "label": "1 kg"
+        }
+      },
       "pd23502": {
         "price": 41.99,
         "listedPrice": 41.99,
@@ -92498,6 +92190,20 @@
           "label": "1 kg"
         }
       },
+      "pd34456": {
+        "price": 21.99,
+        "listedPrice": 21.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Al Aseel Dates Sukary Maknoz",
+        "url": "https://panda.sa/en/p/al-aseel-dates-sukary-maknoz-34456",
+        "image": "https://images.todoorstep.com/product/3317160/Ar.jpg?t=1796033972",
+        "size": {
+          "amount": 1,
+          "unit": "kg",
+          "label": "1 kg"
+        }
+      },
       "pd34481": {
         "price": 24.99,
         "listedPrice": 24.99,
@@ -92510,6 +92216,20 @@
           "amount": 0.8,
           "unit": "kg",
           "label": "800 g"
+        }
+      },
+      "pd34485": {
+        "price": 32.99,
+        "listedPrice": 32.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Alaseel Premium Sagae Dates 1kg Box",
+        "url": "https://panda.sa/en/p/alaseel-premium-sagae-dates-1kg-box-34485",
+        "image": "https://images.todoorstep.com/product/100182941/Ar.jpg?t=1780482313",
+        "size": {
+          "amount": 1,
+          "unit": "kg",
+          "label": "1 kg"
         }
       },
       "pd34487": {
@@ -92832,6 +92552,20 @@
           "amount": 0.5,
           "unit": "kg",
           "label": "500 g"
+        }
+      },
+      "pd130594": {
+        "price": 29.99,
+        "listedPrice": 29.99,
+        "qty": 1,
+        "inStock": true,
+        "name": "Dates Alaseel Medjool 800g",
+        "url": "https://panda.sa/en/p/dates-alaseel-medjool-800g-130594",
+        "image": "https://images.todoorstep.com/product/100249691/Ar.jpg?t=1796032308",
+        "size": {
+          "amount": 0.8,
+          "unit": "kg",
+          "label": "800 g"
         }
       },
       "pd132338": {
@@ -93839,20 +93573,6 @@
           "amount": 0.15,
           "unit": "kg",
           "label": "150 g"
-        }
-      },
-      "pd21577": {
-        "price": 3,
-        "listedPrice": 3,
-        "qty": 1,
-        "inStock": true,
-        "name": "Galaxy Smooth and Creamy White Chocolate 38g",
-        "url": "https://panda.sa/en/p/galaxy-smooth-and-creamy-white-chocolate-38g-21577",
-        "image": "https://images.todoorstep.com/product/100109619/Ar.jpg?t=1787573651",
-        "size": {
-          "amount": 0.038,
-          "unit": "kg",
-          "label": "38 g"
         }
       },
       "pd25387": {
@@ -95605,20 +95325,6 @@
           "label": "20 × 21 g"
         }
       },
-      "pd39488": {
-        "price": 132,
-        "listedPrice": 132,
-        "qty": 1,
-        "inStock": true,
-        "name": "Galaxy White Chocolate 24×38g",
-        "url": "https://panda.sa/en/p/galaxy-white-chocolate-24-38g-39488",
-        "image": "https://images.todoorstep.com/product/100109620/Ar.jpg?t=1780480359",
-        "size": {
-          "amount": 0.912,
-          "unit": "kg",
-          "label": "24 × 38 g"
-        }
-      },
       "pd43109": {
         "price": 125.5,
         "listedPrice": 125.5,
@@ -96303,20 +96009,6 @@
           "amount": 0.025,
           "unit": "kg",
           "label": "25 g"
-        }
-      },
-      "pd164821": {
-        "price": 17.5,
-        "listedPrice": 17.5,
-        "qty": 1,
-        "inStock": true,
-        "name": "Chocolake Cookies and Cream Half Twist Ball 200g",
-        "url": "https://panda.sa/en/p/chocolake-cookies-and-cream-half-twist-ball-200g-164821",
-        "image": "https://images.todoorstep.com/product/214801989/Ar.jpg",
-        "size": {
-          "amount": 0.2,
-          "unit": "kg",
-          "label": "200 g"
         }
       },
       "pd164829": {
@@ -99917,20 +99609,6 @@
           "label": "180 g"
         }
       },
-      "pd164843": {
-        "price": 8.25,
-        "listedPrice": 8.25,
-        "qty": 1,
-        "inStock": true,
-        "name": "Tasali Yogurt Herbs 180g",
-        "url": "https://panda.sa/en/p/tasali-yogurt-herbs-180g-164843",
-        "image": "https://images.todoorstep.com/product/221353416/Ar.jpg",
-        "size": {
-          "amount": 0.18,
-          "unit": "kg",
-          "label": "180 g"
-        }
-      },
       "pd164844": {
         "price": 10.99,
         "listedPrice": 10.99,
@@ -99943,34 +99621,6 @@
           "amount": 0.25,
           "unit": "kg",
           "label": "250 g"
-        }
-      },
-      "pd164967": {
-        "price": 27.5,
-        "listedPrice": 27.5,
-        "qty": 1,
-        "inStock": true,
-        "name": "Takis Blue Heat Bag 92.3g",
-        "url": "https://panda.sa/en/p/takis-blue-heat-bag-92-3g-164967",
-        "image": "https://images.todoorstep.com/product/220903658/Ar.jpg",
-        "size": {
-          "amount": 0.092,
-          "unit": "kg",
-          "label": "92.3 g"
-        }
-      },
-      "pd164968": {
-        "price": 21.99,
-        "listedPrice": 21.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Takis Fuego Bag 92.3g",
-        "url": "https://panda.sa/en/p/takis-fuego-bag-92-3g-164968",
-        "image": "https://images.todoorstep.com/product/220903674/Ar.jpg",
-        "size": {
-          "amount": 0.092,
-          "unit": "kg",
-          "label": "92.3 g"
         }
       },
       "pd164987": {
@@ -100015,32 +99665,18 @@
           "label": "50 g"
         }
       },
-      "pd165004": {
+      "pd165009": {
         "price": 7.99,
         "listedPrice": 7.99,
         "qty": 1,
         "inStock": true,
-        "name": "Mr.Tito Mini Puffs Chili & Lemon 14x12g",
-        "url": "https://panda.sa/en/p/mr-tito-mini-puffs-chili-and-lemon-14x12g-165004",
-        "image": "https://images.todoorstep.com/product/220952898/Ar.jpg",
+        "name": "Mr.Tito Corn Puffs Pizza Flavor 10x18g",
+        "url": "https://panda.sa/en/p/mr-tito-corn-puffs-pizza-flavor-10x18g-165009",
+        "image": "https://images.todoorstep.com/product/220952951/Ar.jpg",
         "size": {
-          "amount": 0.168,
+          "amount": 0.18,
           "unit": "kg",
-          "label": "14 × 12 g"
-        }
-      },
-      "pd165005": {
-        "price": 7.99,
-        "listedPrice": 7.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Mr.Tito Mini Puffs Bbq 14x12g",
-        "url": "https://panda.sa/en/p/mr-tito-mini-puffs-bbq-14x12g-165005",
-        "image": "https://images.todoorstep.com/product/220952901/Ar.jpg",
-        "size": {
-          "amount": 0.168,
-          "unit": "kg",
-          "label": "14 × 12 g"
+          "label": "10 × 18 g"
         }
       },
       "pd165010": {
@@ -100085,20 +99721,6 @@
           "label": "163 g"
         }
       },
-      "pd165092": {
-        "price": 5.25,
-        "listedPrice": 5.25,
-        "qty": 1,
-        "inStock": true,
-        "name": "Deemah Cruxx Labneh & Herbs 75g",
-        "url": "https://panda.sa/en/p/deemah-cruxx-labneh-and-herbs-75g-165092",
-        "image": "https://images.todoorstep.com/product/220204179/Ar.jpg",
-        "size": {
-          "amount": 0.075,
-          "unit": "kg",
-          "label": "75 g"
-        }
-      },
       "pd165093": {
         "price": 5.25,
         "listedPrice": 5.25,
@@ -100113,14 +99735,14 @@
           "label": "75 g"
         }
       },
-      "pd165094": {
-        "price": 5.25,
-        "listedPrice": 5.25,
+      "pd165186": {
+        "price": 4.33,
+        "listedPrice": 4.33,
         "qty": 1,
         "inStock": true,
-        "name": "Deemah Cruxx Daqoos 75g",
-        "url": "https://panda.sa/en/p/deemah-cruxx-daqoos-75g-165094",
-        "image": "https://images.todoorstep.com/product/220204195/Ar.jpg",
+        "name": "Bugles Nacho Cheese Flavor 75g",
+        "url": "https://panda.sa/en/p/bugles-nacho-cheese-flavor-75g-165186",
+        "image": "https://images.todoorstep.com/product/217702142/Ar.jpg",
         "size": {
           "amount": 0.075,
           "unit": "kg",
@@ -105221,20 +104843,6 @@
           "amount": 0.04,
           "unit": "kg",
           "label": "39.5 g"
-        }
-      },
-      "pd164921": {
-        "price": 4.25,
-        "listedPrice": 4.25,
-        "qty": 1,
-        "inStock": true,
-        "name": "Eti Darelo Milk Wafer 50g",
-        "url": "https://panda.sa/en/p/eti-darelo-milk-wafer-50g-164921",
-        "image": "https://images.todoorstep.com/product/213602443/Ar.jpg",
-        "size": {
-          "amount": 0.05,
-          "unit": "kg",
-          "label": "50 g"
         }
       },
       "pd165043": {
@@ -111658,20 +111266,6 @@
           "amount": 0.057,
           "unit": "kg",
           "label": "57 g"
-        }
-      },
-      "pd20842": {
-        "price": 78.99,
-        "listedPrice": 78.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Nestlé Nesquik Bars Outdoor 24x25g",
-        "url": "https://panda.sa/en/p/nestl-nesquik-bars-outdoor-24x25g-20842",
-        "image": "https://images.todoorstep.com/product/100094346/Ar.jpg?t=1783237140",
-        "size": {
-          "amount": 0.6,
-          "unit": "kg",
-          "label": "24 × 25 g"
         }
       },
       "pd44008": {
@@ -156014,20 +155608,6 @@
           "label": "4 kg"
         }
       },
-      "pd24381": {
-        "price": 22.99,
-        "listedPrice": 22.99,
-        "qty": 1,
-        "inStock": true,
-        "name": "Orinex Instant Disposable BBQ Grill 600g",
-        "url": "https://panda.sa/en/p/orinex-instant-disposable-bbq-grill-600g-24381",
-        "image": "https://images.todoorstep.com/product/100101847/Ar.jpg?t=1780480190",
-        "size": {
-          "amount": 0.6,
-          "unit": "kg",
-          "label": "600 g"
-        }
-      },
       "pd122964": {
         "price": 29.99,
         "listedPrice": 29.99,
@@ -156450,8 +156030,8 @@
     },
     "hungerstation": {
       "tomatoes": {
-        "price": 11.44,
-        "listedPrice": 11.44,
+        "price": 9.54,
+        "listedPrice": 9.54,
         "qty": 1,
         "inStock": true,
         "name": "Fresh Al Qassim Tomatoes 1Kg",
@@ -156464,8 +156044,8 @@
         }
       },
       "cucumbers": {
-        "price": 6.35,
-        "listedPrice": 6.35,
+        "price": 6.71,
+        "listedPrice": 6.71,
         "qty": 1,
         "inStock": true,
         "name": "Cucumber 1Kg",
@@ -156478,8 +156058,8 @@
         }
       },
       "potatoes": {
-        "price": 6.76,
-        "listedPrice": 6.76,
+        "price": 7.46,
+        "listedPrice": 7.46,
         "qty": 1,
         "inStock": true,
         "name": "Potato Local 1Kg",
@@ -156492,8 +156072,8 @@
         }
       },
       "onions": {
-        "price": 5.72,
-        "listedPrice": 5.72,
+        "price": 6.71,
+        "listedPrice": 6.71,
         "qty": 1,
         "inStock": true,
         "name": "Red Onion Egypt 1Kg",
@@ -156506,8 +156086,8 @@
         }
       },
       "capsicum": {
-        "price": 10.96,
-        "listedPrice": 5.48,
+        "price": 11.92,
+        "listedPrice": 5.96,
         "qty": 0.5,
         "inStock": true,
         "name": "Capsicum Green Local 500g",
@@ -156520,8 +156100,8 @@
         }
       },
       "eggplant": {
-        "price": 4.86,
-        "listedPrice": 2.43,
+        "price": 5.62,
+        "listedPrice": 2.81,
         "qty": 0.5,
         "inStock": true,
         "name": "Eggplant 500g",
@@ -156534,8 +156114,8 @@
         }
       },
       "carrots": {
-        "price": 12.9,
-        "listedPrice": 6.45,
+        "price": 10.74,
+        "listedPrice": 5.37,
         "qty": 0.5,
         "inStock": true,
         "name": "Saudi Carrots Crunchy 500g",
@@ -156548,8 +156128,8 @@
         }
       },
       "lettuce": {
-        "price": 7.95,
-        "listedPrice": 7.95,
+        "price": 5.96,
+        "listedPrice": 5.96,
         "qty": 1,
         "inStock": true,
         "name": "Lettuce Iceberg 1Piece",
@@ -156557,8 +156137,8 @@
         "image": "https://hungerstation.dhmedia.io/image/product-information-management/6ac6577f662420fa61b05892.png?width=400"
       },
       "bananas": {
-        "price": 7.02,
-        "listedPrice": 3.51,
+        "price": 6.74,
+        "listedPrice": 3.37,
         "qty": 0.5,
         "inStock": true,
         "name": "Sharbatly Banana Cavendish Generic Ecuador Foam 500g",
@@ -156571,8 +156151,8 @@
         }
       },
       "apples": {
-        "price": 15.8,
-        "listedPrice": 3.95,
+        "price": 11.84,
+        "listedPrice": 2.96,
         "qty": 0.25,
         "inStock": true,
         "name": "Red Apple 250g",
@@ -156585,8 +156165,8 @@
         }
       },
       "oranges": {
-        "price": 6.98,
-        "listedPrice": 6.98,
+        "price": 6.71,
+        "listedPrice": 6.71,
         "qty": 1,
         "inStock": true,
         "name": "Orange Navel 1Kg",
@@ -156599,8 +156179,8 @@
         }
       },
       "lemons": {
-        "price": 7.9,
-        "listedPrice": 3.95,
+        "price": 5.92,
+        "listedPrice": 2.96,
         "qty": 0.5,
         "inStock": true,
         "name": "Sharbatly Girsac Lemon Yellow 500g",
@@ -156613,8 +156193,8 @@
         }
       },
       "grapes": {
-        "price": 17.84,
-        "listedPrice": 8.92,
+        "price": 15.74,
+        "listedPrice": 7.87,
         "qty": 0.5,
         "inStock": true,
         "name": "Grapes Red Sharbatly 500g",
@@ -156627,8 +156207,8 @@
         }
       },
       "avocado": {
-        "price": 40.4,
-        "listedPrice": 20.2,
+        "price": 33.66,
+        "listedPrice": 16.83,
         "qty": 0.5,
         "inStock": true,
         "name": "Hass Avocado Creamy 500g",
@@ -156641,8 +156221,8 @@
         }
       },
       "beef_cubes": {
-        "price": 76.67,
-        "listedPrice": 34.5,
+        "price": 57.49,
+        "listedPrice": 25.87,
         "qty": 0.45,
         "inStock": true,
         "name": "Trecot Brazilian Beef Cubes 450g",
@@ -156655,8 +156235,8 @@
         }
       },
       "lamb": {
-        "price": 112.24,
-        "listedPrice": 56.12,
+        "price": 93.54,
+        "listedPrice": 46.77,
         "qty": 0.5,
         "inStock": true,
         "name": "Kabsh Najd Naeemi Lamb 500g",
@@ -156795,8 +156375,8 @@
         }
       },
       "almarai_labneh_700g": {
-        "price": 24,
-        "listedPrice": 24,
+        "price": 15.12,
+        "listedPrice": 15.12,
         "qty": 1,
         "inStock": true,
         "name": "Almarai Premium Turkish Style Full Fat Labneh 700g",
@@ -156809,8 +156389,8 @@
         }
       },
       "alsafi_labneh_400g": {
-        "price": 12.5,
-        "listedPrice": 12.5,
+        "price": 8.75,
+        "listedPrice": 8.75,
         "qty": 1,
         "inStock": true,
         "name": "Alsafi Creamy Labneh 400g",
@@ -156888,8 +156468,8 @@
         }
       },
       "nadec_mozzarella_200g": {
-        "price": 11.5,
-        "listedPrice": 11.5,
+        "price": 10,
+        "listedPrice": 10,
         "qty": 1,
         "inStock": true,
         "name": "Nadec Mozzarella Shredded Cheese 200g",
@@ -156958,8 +156538,8 @@
         }
       },
       "nadec_cooking_cream_1l": {
-        "price": 24.34,
-        "listedPrice": 24.34,
+        "price": 28.95,
+        "listedPrice": 28.95,
         "qty": 1,
         "inStock": true,
         "name": "Nadec Cooking Cream 1L",
@@ -156972,8 +156552,8 @@
         }
       },
       "entaj_chicken_1000g": {
-        "price": 20.66,
-        "listedPrice": 20.66,
+        "price": 16.31,
+        "listedPrice": 16.31,
         "qty": 1,
         "inStock": true,
         "name": "Entaj Fresh Whole Chicken 1000g",
@@ -156986,8 +156566,8 @@
         }
       },
       "entaj_chicken_1200g": {
-        "price": 21.91,
-        "listedPrice": 21.91,
+        "price": 16.94,
+        "listedPrice": 16.94,
         "qty": 1,
         "inStock": true,
         "name": "Entaj Fresh Whole Chicken 1200g",
@@ -157028,8 +156608,8 @@
         }
       },
       "dari_chicken_breast_1kg": {
-        "price": 26.38,
-        "listedPrice": 26.38,
+        "price": 29.95,
+        "listedPrice": 29.95,
         "qty": 1,
         "inStock": true,
         "name": "Dari Frozen Tender Chicken Breast 1Kg",
@@ -157042,8 +156622,8 @@
         }
       },
       "entaj_breast_fillet_450g": {
-        "price": 20.02,
-        "listedPrice": 20.02,
+        "price": 17.06,
+        "listedPrice": 17.06,
         "qty": 1,
         "inStock": true,
         "name": "Alyoum Fresh Chicken Breast Fillet 450g",
@@ -157057,8 +156637,8 @@
         "similar": true
       },
       "entaj_thighs_500g": {
-        "price": 10.29,
-        "listedPrice": 9.26,
+        "price": 8.12,
+        "listedPrice": 7.31,
         "qty": 0.9,
         "inStock": true,
         "name": "Alyoum Premium Fresh Chicken Thigh 450g",
@@ -157072,8 +156652,8 @@
         "similar": true
       },
       "tanmiah_wings_450g": {
-        "price": 5.94,
-        "listedPrice": 5.94,
+        "price": 5.06,
+        "listedPrice": 5.06,
         "qty": 1,
         "inStock": true,
         "name": "Alyoum Premium Fresh Chicken Wings 450g",
@@ -157266,8 +156846,8 @@
         }
       },
       "rahma_olive_oil_500ml": {
-        "price": 28,
-        "listedPrice": 28,
+        "price": 22.96,
+        "listedPrice": 22.96,
         "qty": 1,
         "inStock": true,
         "name": "Rahma Extra Virgin Olive Oil 500ml",
@@ -157308,8 +156888,8 @@
         }
       },
       "almarai_ghee_400g": {
-        "price": 34,
-        "listedPrice": 34,
+        "price": 26.86,
+        "listedPrice": 26.86,
         "qty": 1,
         "inStock": true,
         "name": "Almarai Pure Butter Ghee 400g",
@@ -157350,8 +156930,8 @@
         }
       },
       "zain_red_lentils_800g": {
-        "price": 9,
-        "listedPrice": 9,
+        "price": 11.25,
+        "listedPrice": 11.25,
         "qty": 1,
         "inStock": true,
         "name": "Zain Premium Red Lentils 800g",
@@ -157364,8 +156944,8 @@
         }
       },
       "zain_chickpeas_800g": {
-        "price": 9,
-        "listedPrice": 9,
+        "price": 11.25,
+        "listedPrice": 11.25,
         "qty": 1,
         "inStock": true,
         "name": "Zain Premium Chick Peas 800g",
@@ -157392,8 +156972,8 @@
         }
       },
       "heinz_ketchup_910g": {
-        "price": 30,
-        "listedPrice": 30,
+        "price": 19.5,
+        "listedPrice": 19.5,
         "qty": 1,
         "inStock": true,
         "name": "Heinz Tomato Ketchup 910g",
@@ -157406,8 +156986,8 @@
         }
       },
       "heinz_mayonnaise_940g": {
-        "price": 29.95,
-        "listedPrice": 29.95,
+        "price": 21.86,
+        "listedPrice": 21.86,
         "qty": 1,
         "inStock": true,
         "name": "Heinz Classic Creamy Mayonnaise 940g",
@@ -157434,8 +157014,8 @@
         }
       },
       "almarai_honey_500g": {
-        "price": 32.32,
-        "listedPrice": 32.32,
+        "price": 38.95,
+        "listedPrice": 38.95,
         "qty": 1,
         "inStock": true,
         "name": "Almarai Wild Flowers Natural Honey 500g",
@@ -157448,8 +157028,8 @@
         }
       },
       "siafa_khudri_400g": {
-        "price": 9.73,
-        "listedPrice": 9.73,
+        "price": 13.77,
+        "listedPrice": 13.77,
         "qty": 1,
         "inStock": true,
         "name": "Siafa Khudri Dates 400g",
@@ -157490,8 +157070,8 @@
         }
       },
       "rabea_tea_100": {
-        "price": 13.46,
-        "listedPrice": 13.46,
+        "price": 19.8,
+        "listedPrice": 19.8,
         "qty": 1,
         "inStock": true,
         "name": "Rabea Extra Strong Tea Bags 100Bags",
@@ -157541,8 +157121,8 @@
         }
       },
       "melitta_gold_100g": {
-        "price": 25.56,
-        "listedPrice": 25.56,
+        "price": 31.95,
+        "listedPrice": 31.95,
         "qty": 1,
         "inStock": true,
         "name": "Melitta Instant Coffee Gold 100g",
@@ -157583,8 +157163,8 @@
         }
       },
       "aquafina_sparkling_6x250ml": {
-        "price": 8.76,
-        "listedPrice": 8.76,
+        "price": 10.95,
+        "listedPrice": 10.95,
         "qty": 1,
         "inStock": true,
         "name": "Kinza Soda Sparkling Water 6X250Ml",
@@ -157670,8 +157250,8 @@
         "similar": true
       },
       "fairy_lemon_900ml": {
-        "price": 13.33,
-        "listedPrice": 13.33,
+        "price": 15.5,
+        "listedPrice": 15.5,
         "qty": 1,
         "inStock": true,
         "name": "Fairy Plus Lemon Dishwashing Liquid 900Ml",
@@ -157684,8 +157264,8 @@
         }
       },
       "persil_gel_lavender_7l": {
-        "price": 89.95,
-        "listedPrice": 89.95,
+        "price": 99.95,
+        "listedPrice": 99.95,
         "qty": 1,
         "inStock": true,
         "name": "Persil Power Gel Lavender Detergent 7L",
@@ -157698,8 +157278,8 @@
         }
       },
       "ariel_powder_6kg": {
-        "price": 75.97,
-        "listedPrice": 75.97,
+        "price": 84.42,
+        "listedPrice": 84.42,
         "qty": 1,
         "inStock": true,
         "name": "Ariel Power Clean Original Laundry Detergent 6Kg",
@@ -157712,8 +157292,8 @@
         }
       },
       "dac_floor_cleaner_3l": {
-        "price": 24.25,
-        "listedPrice": 24.25,
+        "price": 27.25,
+        "listedPrice": 27.25,
         "qty": 1,
         "inStock": true,
         "name": "DAC Rose Disinfectant Floor Cleaner 3L",
@@ -157726,8 +157306,8 @@
         }
       },
       "lux_hand_wash_500ml": {
-        "price": 16.77,
-        "listedPrice": 16.77,
+        "price": 27.95,
+        "listedPrice": 27.95,
         "qty": 1,
         "inStock": true,
         "name": "Lux Perfumed Hand Wash 500Ml",
@@ -157780,8 +157360,8 @@
         "similar": true
       },
       "toilet_paper_10": {
-        "price": 32.66,
-        "listedPrice": 32.66,
+        "price": 50.25,
+        "listedPrice": 50.25,
         "qty": 1,
         "inStock": true,
         "name": "Soft N Cool 2 Ply Toilet Rolls 10X400Sheets",
@@ -158263,16 +157843,6 @@
         "label": "330 ml"
       }
     },
-    "pd32656": {
-      "category": "dairy_eggs",
-      "en": "Alsafi Milk Full Fat 2.9L",
-      "ar": "الصافي حليب كامل الدسم عبوة 2.9لتر",
-      "size": {
-        "amount": 2.9,
-        "unit": "litre",
-        "label": "2.9 L"
-      }
-    },
     "pd34365": {
       "category": "dairy_eggs",
       "en": "Nada Protein Milk Vanilla 320Ml",
@@ -158540,16 +158110,6 @@
         "amount": 0.33,
         "unit": "litre",
         "label": "330 ml"
-      }
-    },
-    "pd16520": {
-      "category": "dairy_eggs",
-      "en": "Almarai Fresh Milk Full Fat 180Ml",
-      "ar": "المراعي حليب المراعي 180 مل",
-      "size": {
-        "amount": 0.18,
-        "unit": "litre",
-        "label": "180 ml"
       }
     },
     "pd144622": {
@@ -159171,16 +158731,6 @@
         "label": "360 ml"
       }
     },
-    "pd16542": {
-      "category": "dairy_eggs",
-      "en": "Al Safi Fresh Laban Full Fat 180Ml",
-      "ar": "الصافي لبن طازج كامل الدسم 180مل",
-      "size": {
-        "amount": 0.18,
-        "unit": "litre",
-        "label": "180 ml"
-      }
-    },
     "pd33463": {
       "category": "dairy_eggs",
       "en": "Almarai Milk Premium Mango 225Ml",
@@ -159349,16 +158899,6 @@
         "amount": 0.36,
         "unit": "litre",
         "label": "360 ml"
-      }
-    },
-    "pd19050": {
-      "category": "dairy_eggs",
-      "en": "Almarai Creme Caramel 100G",
-      "ar": "المراعي كريم كراميل 100 جم",
-      "size": {
-        "amount": 0.1,
-        "unit": "kg",
-        "label": "100 g"
       }
     },
     "pd23249": {
@@ -167057,6 +166597,16 @@
         "label": "250 ml"
       }
     },
+    "pd51088": {
+      "category": "pantry",
+      "en": "Afia Extra Virgin Olive Oil 1l",
+      "ar": "عافية زيت زيتون بكر ممتاز 1 لتر",
+      "size": {
+        "amount": 1,
+        "unit": "litre",
+        "label": "1 L"
+      }
+    },
     "pd53329": {
       "category": "pantry",
       "en": "Coopoliva Olive Pomace Oil 250ml",
@@ -171497,16 +171047,6 @@
         "amount": 2,
         "unit": "kg",
         "label": "2 kg"
-      }
-    },
-    "pd49224": {
-      "category": "pantry",
-      "en": "Tabasco Sriracha Sauce 256ml",
-      "ar": "تاباسكو صلصة سريراتشا 256 مل",
-      "size": {
-        "amount": 0.256,
-        "unit": "litre",
-        "label": "256 ml"
       }
     },
     "pd51142": {
@@ -176577,16 +176117,6 @@
         "amount": 0.8,
         "unit": "kg",
         "label": "800 g"
-      }
-    },
-    "pd142275": {
-      "category": "pantry",
-      "en": "Finah Whole Wheat Flour 1kg",
-      "ar": "دقيق فينة بر 1 كج",
-      "size": {
-        "amount": 1,
-        "unit": "kg",
-        "label": "1 kg"
       }
     },
     "pd141482": {
@@ -190249,16 +189779,6 @@
         "label": "4 × 1 L"
       }
     },
-    "pd20968": {
-      "category": "pantry",
-      "en": "Almarai Milk Chocolate Pack 18×150ml",
-      "ar": "المراعي حليب شوكلاتة عبوة متعددة 18×150 مل",
-      "size": {
-        "amount": 2.7,
-        "unit": "litre",
-        "label": "18 × 150 ml"
-      }
-    },
     "pd17375": {
       "category": "pantry",
       "en": "Bonny Evaporated Milk Glass 170g",
@@ -190389,16 +189909,6 @@
         "label": "4 × 1 L"
       }
     },
-    "pd27415": {
-      "category": "pantry",
-      "en": "Almarai Milk Vanilla Pack 18 x 150 Ml",
-      "ar": "المراعي حليب فانيلا عبوة متعددة 18×150 مل",
-      "size": {
-        "amount": 2.7,
-        "unit": "litre",
-        "label": "18 × 150 ml"
-      }
-    },
     "pd33308": {
       "category": "pantry",
       "en": "Puck Thick Cream 3+1 Pack 125ml",
@@ -190467,16 +189977,6 @@
         "amount": 1.8,
         "unit": "kg",
         "label": "1.8 kg"
-      }
-    },
-    "pd25936": {
-      "category": "pantry",
-      "en": "Almarai Milk Banana Pack 18 x 150 Ml",
-      "ar": "المراعي حليب موز عبوة متعددة 18×150 مل",
-      "size": {
-        "amount": 2.7,
-        "unit": "litre",
-        "label": "18 × 150 ml"
       }
     },
     "pd34351": {
@@ -190559,16 +190059,6 @@
         "label": "18 × 115 ml"
       }
     },
-    "pd128921": {
-      "category": "pantry",
-      "en": "Saudia Uht Chocolate Milk 24x125Ml",
-      "ar": "السعودية حليب بالشوكولاتة طويل الأجل عبوة متعددة 24×125 مل",
-      "size": {
-        "amount": 3,
-        "unit": "litre",
-        "label": "24 × 125 ml"
-      }
-    },
     "pd21987": {
       "category": "pantry",
       "en": "Anchor Milk Powder Tin 400g",
@@ -190587,16 +190077,6 @@
         "amount": 12,
         "unit": "litre",
         "label": "12 × 1 L"
-      }
-    },
-    "pd20969": {
-      "category": "pantry",
-      "en": "Almarai Milk Chocolate Bottle 150 Ml",
-      "ar": "المراعي حليب شوكولاتة 150 مل",
-      "size": {
-        "amount": 0.15,
-        "unit": "litre",
-        "label": "150 ml"
       }
     },
     "pd49318": {
@@ -190667,16 +190147,6 @@
         "amount": 0.9,
         "unit": "kg",
         "label": "900 g"
-      }
-    },
-    "pd33882": {
-      "category": "pantry",
-      "en": "Nadec UHT Milk Banana Multi Pack 18x125Ml",
-      "ar": "نادك حليب موز طويل الأجل عبوة متعددة 18×125مل",
-      "size": {
-        "amount": 2.25,
-        "unit": "litre",
-        "label": "18 × 125 ml"
       }
     },
     "pd18047": {
@@ -191572,7 +191042,7 @@
     "pd46171": {
       "category": "pantry",
       "en": "Nada Uht Milk Lactose Free 12x1l",
-      "ar": "ندى حليب طويل الأجل عبوة متعددة 12×1لتر",
+      "ar": "Nada Uht Milk Lactose Free 12x1l",
       "size": {
         "amount": 12,
         "unit": "litre",
@@ -191582,7 +191052,7 @@
     "pd38391": {
       "category": "pantry",
       "en": "Nada Milk Chocolate 115Ml",
-      "ar": "ندى حليب  شوكولاته عبوة 115مل",
+      "ar": "Nada Milk Chocolate 115Ml",
       "size": {
         "amount": 0.115,
         "unit": "litre",
@@ -193019,16 +192489,6 @@
       "en": "Red Globe Grape",
       "ar": "عنب ريد جلوب"
     },
-    "pd33091": {
-      "category": "fruit_veg",
-      "en": "Local Hydro Lollo Bionda Lettuce (Punnet, Approx. 250g)",
-      "ar": "خس لولو بيوندا زراعة مائية محلي (للعلبة)",
-      "size": {
-        "amount": 0.25,
-        "unit": "kg",
-        "label": "250 g"
-      }
-    },
     "pd26817": {
       "category": "fruit_veg",
       "en": "Jumbo White Onion",
@@ -193052,16 +192512,6 @@
         "amount": 0.3,
         "unit": "kg",
         "label": "300 g"
-      }
-    },
-    "pd39468": {
-      "category": "fruit_veg",
-      "en": "Driscoll's Blackberries Approx. 125g",
-      "ar": "دريسكولز توت أسود تقريبًا 125جم",
-      "size": {
-        "amount": 0.125,
-        "unit": "kg",
-        "label": "125 g"
       }
     },
     "pd18683": {
@@ -193352,16 +192802,6 @@
         "1 Piece",
         "1 قطعة"
       ]
-    },
-    "pd143707": {
-      "category": "fruit_veg",
-      "en": "Pure Harvest Tomato Candy Crew Cherry Cluster 300g",
-      "ar": "بيور هارفست طماطم كاندي كرو عنقودية 300 جم",
-      "size": {
-        "amount": 0.3,
-        "unit": "kg",
-        "label": "300 g"
-      }
     },
     "pd26886": {
       "category": "fruit_veg",
@@ -194189,6 +193629,16 @@
         "label": "450 g"
       }
     },
+    "pd164516": {
+      "category": "meat_poultry",
+      "en": "Fresh Beef Burger Almarai 400g",
+      "ar": "برجر لحم بقري 400غ",
+      "size": {
+        "amount": 0.4,
+        "unit": "kg",
+        "label": "400 g"
+      }
+    },
     "pd164517": {
       "category": "meat_poultry",
       "en": "Fresh Beef Striploin Steak Almarai 200g",
@@ -194599,16 +194049,6 @@
         "label": "600 g"
       }
     },
-    "pd27437": {
-      "category": "meat_poultry",
-      "en": "Tanmiah Chicken Liver 450g",
-      "ar": "تنمية كبدة دجاج طازجة 450ج",
-      "size": {
-        "amount": 0.45,
-        "unit": "kg",
-        "label": "450 g"
-      }
-    },
     "pd40176": {
       "category": "meat_poultry",
       "en": "Fresh Veal Sausage",
@@ -194709,6 +194149,16 @@
         "label": "650 g"
       }
     },
+    "pd140623": {
+      "category": "meat_poultry",
+      "en": "Alyoum Whole Chicken Marinated Curry 750g",
+      "ar": "اليوم دجاج كامل متبل كاري 750ج",
+      "size": {
+        "amount": 0.75,
+        "unit": "kg",
+        "label": "750 g"
+      }
+    },
     "pd33029": {
       "category": "meat_poultry",
       "en": "Tanmiah Chicken Drumstick 450g",
@@ -194717,6 +194167,16 @@
         "amount": 0.45,
         "unit": "kg",
         "label": "450 g"
+      }
+    },
+    "pd140961": {
+      "category": "meat_poultry",
+      "en": "Alyoum Whole Chicken Marinated Kabsa 750g",
+      "ar": "اليوم دجاج كامل متبل كبسة 750ج",
+      "size": {
+        "amount": 0.75,
+        "unit": "kg",
+        "label": "750 g"
       }
     },
     "pd138184": {
@@ -194884,16 +194344,6 @@
       "en": "Fresh Camel Liver , Kidney , Heart",
       "ar": "أحشاء جمل طازج كبدة , كلية , قلب"
     },
-    "pd18781": {
-      "category": "meat_poultry",
-      "en": "Fakieh Fresh Chicken Gizzard 450g",
-      "ar": "فقيه قوانص دجاج طازجة 450ج",
-      "size": {
-        "amount": 0.45,
-        "unit": "kg",
-        "label": "450 g"
-      }
-    },
     "pd40153": {
       "category": "meat_poultry",
       "en": "Fresh Barbari Somali Goat Legs",
@@ -194922,7 +194372,7 @@
     "pd26983": {
       "category": "meat_poultry",
       "en": "Al Watania Fresh Chicken Franks Plain 350g",
-      "ar": "الوطنية نقانق دجاج سادة 350ج",
+      "ar": "Al Watania Fresh Chicken Franks Plain 350g",
       "size": {
         "amount": 0.35,
         "unit": "kg",
@@ -194937,16 +194387,6 @@
         "amount": 0.45,
         "unit": "kg",
         "label": "450 g"
-      }
-    },
-    "pd33947": {
-      "category": "meat_poultry",
-      "en": "Radwa Frozen Chicken Wings 500g",
-      "ar": "رضوي اجنحة دجاج 500ج",
-      "size": {
-        "amount": 0.5,
-        "unit": "kg",
-        "label": "500 g"
       }
     },
     "pd34441": {
@@ -195172,16 +194612,6 @@
       "category": "meat_poultry",
       "en": "Chilled Brazilain Beef Roast",
       "ar": "روست بقر برازيلي مبرد"
-    },
-    "pd36284": {
-      "category": "meat_poultry",
-      "en": "Fakieh Chicken Bag 1000g",
-      "ar": "كيس دجاج فقية طازج1000ج",
-      "size": {
-        "amount": 1,
-        "unit": "kg",
-        "label": "1000 g"
-      }
     },
     "pd159835": {
       "category": "meat_poultry",
@@ -196415,16 +195845,6 @@
         "label": "600 g"
       }
     },
-    "pd24358": {
-      "category": "bakery",
-      "en": "Emad Tanoury White Bread 420g",
-      "ar": "عماد خبز تنوري أبيض 420 جم",
-      "size": {
-        "amount": 0.42,
-        "unit": "kg",
-        "label": "420 g"
-      }
-    },
     "pd132861": {
       "category": "bakery",
       "en": "Fonte Burger Bun 400g",
@@ -196550,16 +195970,6 @@
         "amount": 0.3,
         "unit": "kg",
         "label": "300 g"
-      }
-    },
-    "pd45609": {
-      "category": "bakery",
-      "en": "Almithali Healthy Large Burger Bun 280 gm",
-      "ar": "المثالي خبز برجر صحي  280 جم",
-      "size": {
-        "amount": 0.28,
-        "unit": "kg",
-        "label": "280 g"
       }
     },
     "pd159550": {
@@ -200846,7 +200256,7 @@
     "pd161686": {
       "category": "bakery",
       "en": "Red Cookies Donuts 60g",
-      "ar": "Red Cookies Donuts 60g",
+      "ar": "دونات أحمر بالكوكيز 60 جم",
       "size": {
         "amount": 0.06,
         "unit": "kg",
@@ -201511,16 +200921,6 @@
         "amount": 1.98,
         "unit": "litre",
         "label": "6 × 330 ml"
-      }
-    },
-    "pd145447": {
-      "category": "drinks",
-      "en": "Rita Passion Fruit Drink Can 240ml",
-      "ar": "ريتا شراب فاكهة الباشن 240 مل",
-      "size": {
-        "amount": 0.24,
-        "unit": "litre",
-        "label": "240 ml"
       }
     },
     "pd40343": {
@@ -202281,16 +201681,6 @@
         "amount": 1.5,
         "unit": "litre",
         "label": "6 × 250 ml"
-      }
-    },
-    "pd18642": {
-      "category": "drinks",
-      "en": "Mirinda Can Orange 330 ml",
-      "ar": "ميرندا برتقال مشروب غازي علبة 330 مل",
-      "size": {
-        "amount": 0.33,
-        "unit": "litre",
-        "label": "330 ml"
       }
     },
     "pd152479": {
@@ -203243,16 +202633,6 @@
         "label": "6 × 245 ml"
       }
     },
-    "pd161588": {
-      "category": "drinks",
-      "en": "Mirinda Orange 24x245ml",
-      "ar": "ميرندا برتقال مشروب غازي زجاج 24×245 مل",
-      "size": {
-        "amount": 5.88,
-        "unit": "litre",
-        "label": "24 × 245 ml"
-      }
-    },
     "pd161590": {
       "category": "drinks",
       "en": "Mountain Dew 24x245ml",
@@ -203336,7 +202716,7 @@
     "pd162079": {
       "category": "drinks",
       "en": "Sting Energy Drink Can 185ml",
-      "ar": "Sting Energy Drink Can 185ml",
+      "ar": "ستينج مشروب طاقة علبة 185 مل",
       "size": {
         "amount": 0.185,
         "unit": "litre",
@@ -203346,7 +202726,7 @@
     "pd162080": {
       "category": "drinks",
       "en": "Sting Energy Drink Can 240ml",
-      "ar": "Sting Energy Drink Can 240ml",
+      "ar": "ستينج مشروب طاقة علبة 240 مل",
       "size": {
         "amount": 0.24,
         "unit": "litre",
@@ -203631,6 +203011,26 @@
         "amount": 0.25,
         "unit": "litre",
         "label": "250 ml"
+      }
+    },
+    "pd135066": {
+      "category": "drinks",
+      "en": "Power Horse Energy Drink 250ml",
+      "ar": "باور هورس مشروب طاقة 250 مل",
+      "size": {
+        "amount": 0.25,
+        "unit": "litre",
+        "label": "250 ml"
+      }
+    },
+    "pd158465": {
+      "category": "drinks",
+      "en": "Power Horse Red Rush 4×250ml",
+      "ar": "باور هورس رد رش 4×250 مل",
+      "size": {
+        "amount": 1,
+        "unit": "litre",
+        "label": "4 × 250 ml"
       }
     },
     "pd133160": {
@@ -206923,16 +206323,6 @@
         "label": "18 × 125 ml"
       }
     },
-    "pd144482": {
-      "category": "drinks",
-      "en": "Suntop Apple & Grape 18×125ml",
-      "ar": "سن توب عصير تفاح وعنب 18×125 مل",
-      "size": {
-        "amount": 2.25,
-        "unit": "litre",
-        "label": "18 × 125 ml"
-      }
-    },
     "pd48496": {
       "category": "drinks",
       "en": "Original Junior Mixed Fruit Juice 18×125ml",
@@ -209082,16 +208472,6 @@
       "category": "drinks",
       "en": "Panda Instant Coffee Gold 100gm",
       "ar": "بندة قهوة سريعة التحضير جولد 100 جرام",
-      "size": {
-        "amount": 0.1,
-        "unit": "kg",
-        "label": "100 g"
-      }
-    },
-    "pd20556": {
-      "category": "drinks",
-      "en": "Davidoff Fine Aroma Coffee 100g",
-      "ar": "دافيدوف قهوة فاين أرومـا 100 جم",
       "size": {
         "amount": 0.1,
         "unit": "kg",
@@ -212164,7 +211544,7 @@
     "pd46309": {
       "category": "drinks",
       "en": "Safa Water 28×600ml",
-      "ar": "Safa Water 28×600ml",
+      "ar": "صفا مياه شرب 28×600 مل",
       "size": {
         "amount": 16.8,
         "unit": "litre",
@@ -219688,25 +219068,6 @@
         "50 قطعة"
       ]
     },
-    "pd140602": {
-      "category": "household",
-      "en": "Hala Trash Bag 5G 96 Bags",
-      "ar": "هلا كيس نفاية رول 5 جالون 96 حبة",
-      "size": {
-        "amount": 0.005,
-        "unit": "kg",
-        "label": "5 g"
-      }
-    },
-    "pd142281": {
-      "category": "household",
-      "en": "Shiraa Table Cover Folded High Thickness 100X110Cm 30Pcs",
-      "ar": "شراع سفرة مطوية 100*110 سم 30 حبة",
-      "sizeLabel": [
-        "30 Pieces",
-        "30 قطعة"
-      ]
-    },
     "pd33921": {
       "category": "household",
       "en": "Plastinet Plastic Plate Rectangular 3Inch 50Pcs",
@@ -221420,11 +220781,11 @@
     },
     "pd146537": {
       "category": "household",
-      "en": "Prestige Frypan Set 22cm + 28cm with Cooking Tool",
-      "ar": "بريستيج – طقم مقلاة 22سم + 28سم مع أداة طبخ",
+      "en": "Prestige Frypan 22+28cm +tool",
+      "ar": "مقلاتين بريستيج 22+28 سم",
       "sizeLabel": [
-        "3 Pieces",
-        "3 قطع"
+        "1 Piece",
+        "1 قطعة"
       ]
     },
     "pd133668": {
@@ -221474,11 +220835,11 @@
     },
     "pd158198": {
       "category": "household",
-      "en": "Grandi Marble Frypan Set 4pcs (18–20–24–28)",
-      "ar": "جراندي طقم مقالي 4 قطع (18–20–24–28)",
+      "en": "Grandi Marble Fryng Pan 4pcs Set Pcs",
+      "ar": "طقم مقالي جراندي ماربل 4 قطع",
       "sizeLabel": [
-        "4 Pieces",
-        "4 قطع"
+        "1 Piece",
+        "1 قطعة"
       ]
     },
     "pd123605": {
@@ -221501,11 +220862,11 @@
     },
     "pd145637": {
       "category": "household",
-      "en": "Prestige 9-Piece Value Pack Cookware Set",
-      "ar": "بريستيج طقم طهي 9 قطع اقتصادي",
+      "en": "Prestige 9pc Value Pack New",
+      "ar": "طقم بريستيج الاقتصادي 9 قطع",
       "sizeLabel": [
-        "9 Pieces",
-        "9 قطع"
+        "1 Piece",
+        "1 قطعة"
       ]
     },
     "pd24413": {
@@ -221528,8 +220889,8 @@
     },
     "pd158211": {
       "category": "household",
-      "en": "Saif Plus Granite Pressure Cooker 9L",
-      "ar": "سيف بلس قدر ضغط جرانيت 9 لتر",
+      "en": "Saif Plus Gran Pressure Cooker 9l",
+      "ar": "قدر ضغط سيف بلس جرانيت 9 لتر",
       "size": {
         "amount": 9,
         "unit": "litre",
@@ -221601,11 +220962,11 @@
     },
     "pd158197": {
       "category": "household",
-      "en": "Grandi Marble Frypan Set 2pcs (22–26)",
-      "ar": "جراندي طقم مقالي 2 قطعة (22–26)",
+      "en": "Grandi Frying Pan 2pcs Set Pcs",
+      "ar": "طقم مقالي جراندي 2 قطعة",
       "sizeLabel": [
-        "2 Pieces",
-        "2 قطع"
+        "1 Piece",
+        "1 قطعة"
       ]
     },
     "pd132975": {
@@ -221628,11 +220989,11 @@
     },
     "pd65398": {
       "category": "household",
-      "en": "Prestige 7-Piece Cast Aluminum Cookware Set Pcs",
-      "ar": "بريستيج طقم أواني طبخ 7 قطع",
+      "en": "Prestige 7-piece Cast Aluminum Cookware Set Pcs",
+      "ar": "أواني بريستيج ألمنيوم 7 قطع",
       "sizeLabel": [
-        "7 Pieces",
-        "7 قطع"
+        "1 Piece",
+        "1 قطعة"
       ]
     },
     "pd153639": {
@@ -221664,11 +221025,11 @@
     },
     "pd158220": {
       "category": "household",
-      "en": "Grandi Pizza Oven Tray Set 2pcs (26–30)",
-      "ar": "جراندي طقم صواني بيتزا 2 قطعة (26–30)",
+      "en": "Grandi Pizza Oven Tray 2pcs Set Pcs",
+      "ar": "طقم صواني بيتزا جراندي 2 قطعة",
       "sizeLabel": [
-        "2 Pieces",
-        "2 قطع"
+        "1 Piece",
+        "1 قطعة"
       ]
     },
     "pd158256": {
@@ -221718,8 +221079,8 @@
     },
     "pd158259": {
       "category": "household",
-      "en": "Luminarc Mug 32cl With Pink Lid",
-      "ar": "لومينارك كوب 32 سل غطاء وردي",
+      "en": "Luminarc Temp Sodo New Morning Mug 32cl+pink Lid Pcs",
+      "ar": "كوب لومينارك بغطاء وردي 320 مل",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -221745,8 +221106,8 @@
     },
     "pd118831": {
       "category": "household",
-      "en": "Easy Grip Gold Squarecake 21x21cm",
-      "ar": "صينية كيك ذهبي 21x21سم",
+      "en": "Easy Grip Gold Squarecake 21x21cm Pcs",
+      "ar": "قالب كيك مربع إيزي جريب 20 سم",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -221872,8 +221233,8 @@
     },
     "pd159633": {
       "category": "household",
-      "en": "Esal Stainless Steel Coffee Pot with SS Handle Rose Gold Color",
-      "ar": "إيسال إبريق قهوة ستانلس ستيل بمقبض ستانلس ذهبي وردي",
+      "en": "Esal Houseware Stainless Steel Coffee Pot With Ss Handle Rose Gold Color Pcs",
+      "ar": "إبريق قهوة إيسال ذهبي وردي",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -221881,17 +221242,17 @@
     },
     "pd159638": {
       "category": "household",
-      "en": "Esal 7pcs Stainless Steel Cookware Set Belly Shape, Rolled and Stepped Edge, Hollow Handle and Knob, C Type Tempered Glass Lid",
-      "ar": "إيسال طقم طهي 7 قطع ستانلس ستيل بشكل بطن، حواف مدلفنة ومسطحة، مقبض مجوف وغطاء زجاجي مقسى نوع C",
+      "en": "Esal Houseware 7pcs S/s Cookware Set Belly Shape, Rolled And Stepped Edge, Stainless Steel Hollow Handle And Knob (welding Connecting Way), C Type Tempered Glass Lid Pcs",
+      "ar": "أواني إيسال ستانلس 7 قطع",
       "sizeLabel": [
-        "7 Pieces",
-        "7 قطع"
+        "1 Piece",
+        "1 قطعة"
       ]
     },
     "pd159701": {
       "category": "household",
-      "en": "Esal 16pcs Cutlery Set 410SS Mirror Finish: 4 × Knives 21.7cm × 3.0mm 48g, 4 × Forks 17.8cm × 1.8mm 29g, 4 × Spoons 17.5cm × 1.8mm 31g, 4 × Teaspoons 15.1cm × 1.5mm 20g",
-      "ar": "إيسال طقم أدوات مائدة 16 قطعة من ستانلس ستيل 410 مع تشطيب مرآة: 4 × سكاكين 21.7 سم × 3.0 مم 48 جم، 4 × شوك 17.8 سم × 1.8 مم 29 جم، 4 × ملاعق 17.5 سم × 1.8 مم 31 جم، 4 × ملاعق شاي 15.1 سم × 1.5 مم 20 جم",
+      "en": "Esal Houseware 16pcs Cutlery Set Material: 410ss Finish: Mirror Polish 4 X Knives: 21.7cm 3.0mm 48g 4 X Forks: 17.8cm 1.8mm 29g 4 X Spoons: 17.5cm 1.8mm 31g 4 X Teaspoons: 15.1cm 1.5mm 20g Pcs",
+      "ar": "أدوات مائدة إيسال 16 قطعة",
       "size": {
         "amount": 0.02,
         "unit": "kg",
@@ -221900,8 +221261,8 @@
     },
     "pd159702": {
       "category": "household",
-      "en": "Esal 16pcs Cutlery Set - A 410SS Mirror Finish: 4 × Knives 22.4cm × 4.5mm 67g, 4 × Forks 19.4cm × 1.8mm 31g, 4 × Spoons 19.1cm × 1.8mm 37g, 4 × Teaspoons 14.2cm × 1.5mm 20g",
-      "ar": "إيسال طقم أدوات مائدة 16 قطعة - A من ستانلس ستيل 410 مع تشطيب مرآة: 4 × سكاكين 22.4 سم × 4.5 مم 67 جم، 4 × شوك 19.4 سم × 1.8 مم 31 جم، 4 × ملاعق 19.1 سم × 1.8 مم 37 جم، 4 × ملاعق شاي 14.2 سم × 1.5 مم 20 جم",
+      "en": "Esal Houseware 16pcs Cutlery Set Material: 410ss Finish: Mirror Polish 4 X Knives: 22.4cm 4.5mm 67g 4 X Forks: 19.4cm 1.8mm 31g 4 X Spoons: 19.1cm 1.8mm 37g 4 X Teaspoons: 14.2cm 1.5mm 20g Pcs",
+      "ar": "أدوات مائدة إيسال كبير 16 قطعة",
       "size": {
         "amount": 0.02,
         "unit": "kg",
@@ -221919,38 +221280,38 @@
     },
     "pd159902": {
       "category": "household",
-      "en": "Esal Houseware Set of 3 Bakeware Non-Stick Grey Coating",
-      "ar": "إسال هاوسوير طقم 3 قطع أدوات خبز مع طلاء غير لاصق رمادي داخل وخارج",
+      "en": "Esal Houseware Set Of 3 Pcs Bakeware Set With Grey Non-stick Coating Pcs",
+      "ar": "قوالب خبز إيسال 3 قطع",
       "sizeLabel": [
-        "3 Pieces",
-        "3 قطع"
+        "1 Piece",
+        "1 قطعة"
       ]
     },
     "pd159903": {
       "category": "household",
-      "en": "Esal Houseware Set of 3 Baking Pans Non-Stick Grey Coating",
-      "ar": "إسال هاوسوير طقم 3 قطع قوالب خبز مع طلاء غير لاصق رمادي داخل وخارج",
+      "en": "Esal Houseware Set Of 3 Pcs Baking Pan With Grey Non-stick Coating Pcs",
+      "ar": "صواني خبز إيسال 3 قطع",
       "sizeLabel": [
-        "3 Pieces",
-        "3 قطع"
+        "1 Piece",
+        "1 قطعة"
       ]
     },
     "pd160798": {
       "category": "household",
-      "en": "Esal Houseware 2PCS Pizza Roast Pan Set",
-      "ar": "إسال أواني منزلية طقم صينية بيتزا قطعتين – 2PCS",
+      "en": "Esal Houseware 2pcs Pizza Roast Pan Set",
+      "ar": "صواني بيتزا إيسال 2 قطعة",
       "sizeLabel": [
-        "2 Pieces",
-        "2 قطع"
+        "1 Piece",
+        "1 قطعة"
       ]
     },
     "pd160955": {
       "category": "household",
-      "en": "Esal Houseware 12pcs Cup and Saucer Set Embossed White with PVC Lid",
-      "ar": "إسال طقم كوب وصحن 12 قطعة أبيض منقوش مع غطاء PVC",
+      "en": "Esal Houseware 12pcs Set Of Cup And Saucer - Embossed White Color Box+pvc Lid Pcs",
+      "ar": "طقم فناجين وصحون إيسال 12 قطعة",
       "sizeLabel": [
-        "12 Pieces",
-        "12 قطعة"
+        "1 Piece",
+        "1 قطعة"
       ]
     },
     "pd161020": {
@@ -221964,17 +221325,17 @@
     },
     "pd162121": {
       "category": "household",
-      "en": "Esal Houseware 16pcs Dinner Set White Includes 4 Dinner Plates 26.5cm 4 Dessert Plates 19cm 4 Soup Plates 20cm 4 Bowls 14cm",
-      "ar": "إيسال هاوس وير طقم عشاء 16 قطعة أبيض يشمل 4 صحون عشاء 26.5 سم و4 صحون تحلية 19 سم و4 صحون شوربة 20 سم و4 أوعية 14 سم",
+      "en": "Esal Houseware 16pcs Dinner Set - White 26.5cm Dinner Plate4 Pcs 19cm Dessert Plate4 20cm Soup Plate4 14cm Bowl4 Color Box Pcs",
+      "ar": "طقم عشاء أبيض إيسال 16 قطعة",
       "sizeLabel": [
-        "16 Pieces",
-        "16 قطعة"
+        "1 Piece",
+        "1 قطعة"
       ]
     },
     "pd162310": {
       "category": "household",
-      "en": "Grandi Cook Marble Wok Frying Pan 28cm",
-      "ar": "جراندي كوك مقلاة ووك رخامية 28 سم",
+      "en": "Grandi Cook Marble Wok Frying Pan 28cm Pcs",
+      "ar": "مقلاة ووك جراندي ماربل 28 سم",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -221993,7 +221354,7 @@
     "pd163669": {
       "category": "household",
       "en": "Esal Houseware Cookie Sheet(60c) Pcs",
-      "ar": "صينية كوكيز (60 سم)",
+      "ar": "صينية بسكويت إيسال",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222002,7 +221363,7 @@
     "pd163673": {
       "category": "household",
       "en": "Esal Houseware Cookie Sheet(80c) Pcs",
-      "ar": "قالبين سبرنج فورم -أ",
+      "ar": "صينية بسكويت إيسال تصميم 2",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222010,8 +221371,8 @@
     },
     "pd163674": {
       "category": "household",
-      "en": "Esal Houseware High-Borosilicate Glass Pot With Bamboo Lid-A Pcs",
-      "ar": "وعاء زجاجي -ج",
+      "en": "Esal Houseware High-borosilicate Glass Pot With Bamboo Lid-a Pcs",
+      "ar": "وعاء زجاج بامبو إيسال تصميم 1",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222020,16 +221381,16 @@
     "pd163676": {
       "category": "household",
       "en": "Esal Houseware 24pcs White Hand Stainless Steel Cutlery Set Pcs",
-      "ar": "طقم أدوات مائدة 24 قطعة",
+      "ar": "أدوات مائدة إيسال 24 قطعة أبيض",
       "sizeLabel": [
-        "24 Pieces",
-        "24 قطعة"
+        "1 Piece",
+        "1 قطعة"
       ]
     },
     "pd163679": {
       "category": "household",
-      "en": "Esal Houseware N/S(40c)12\" Dia Pizza Pan Pcs",
-      "ar": "قالب بيتزا دائري",
+      "en": "Esal Houseware N/s(40c)12\" Dia Pizza Pan Pcs",
+      "ar": "صينية بيتزا إيسال 12 بوصة",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222037,8 +221398,8 @@
     },
     "pd163682": {
       "category": "household",
-      "en": "Esal Houseware 9.5\"Round Cake Pan(60c) Pcs",
-      "ar": "قالب كيك دائري 9.5 إنش",
+      "en": "Esal Houseware 9.5\"round Cake Pan(60c) Pcs",
+      "ar": "قالب كيك دائري إيسال 9.5 بوصة",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222047,10 +221408,10 @@
     "pd163683": {
       "category": "household",
       "en": "Esal Houseware 24pcs Stainless Steel Cutlery Set Pcs",
-      "ar": "24 قطعة أدوات مائدة ستانلس",
+      "ar": "أدوات مائدة إيسال 24 قطعة",
       "sizeLabel": [
-        "24 Pieces",
-        "24 قطعة"
+        "1 Piece",
+        "1 قطعة"
       ]
     },
     "pd164253": {
@@ -222091,8 +221452,8 @@
     },
     "pd164382": {
       "category": "household",
-      "en": "Esal Houseware 11.5cm Bowl - 9 Designs, 2 Color Full Stamping, Color Rim, (3 Of The Design:Outside Embossed White) Pdq+1/4 Pallet 4*5*6*5=600 Pcs",
-      "ar": "وعاء 11.5 سم",
+      "en": "Esal Houseware 11.5cm Bowl - 9 Designs, 2 Color Full Stamping, Color Rim, (3 Of The Design:outside Embossed White) Pdq+1/4 Pallet 456*5=600 Pcs",
+      "ar": "زبدية مزخرفة إيسال 11.5 سم",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222101,7 +221462,7 @@
     "pd165619": {
       "category": "household",
       "en": "Esal Houseware 12 Cups Mufñn Pan(60c) Pcs",
-      "ar": "قالب مافن 12 كوب -ب",
+      "ar": "قالب مافن 12 كوب إيسال",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222109,8 +221470,8 @@
     },
     "pd165620": {
       "category": "household",
-      "en": "Esal Houseware Ceramic Knife And Peeler Set Handle: Abs Blade: Zirconia, White Color 3\" Parer 1.2mm With Pp Sheath Y Shape Peeler （Pp Handle+Ceramic Blade） Moq：3000 Pcs",
-      "ar": "سكين ومقشرة -أ",
+      "en": "Esal Houseware Ceramic Knife And Peeler Set Handle: Abs Blade: Zirconia, White Color 3\" Parer 1.2mm With Pp Sheath Y Shape Peeler （pp Handle+ceramic Blade） Moq：3000 Pcs",
+      "ar": "سكين سيراميك ومقشرة إيسال",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222119,7 +221480,7 @@
     "pd165625": {
       "category": "household",
       "en": "Esal Houseware Bundt Pan(60c) Pcs",
-      "ar": "قالب باندت (60 سم)",
+      "ar": "قالب كيك حلقي إيسال",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222127,8 +221488,8 @@
     },
     "pd165628": {
       "category": "household",
-      "en": "Esal Houseware 9.5\"Square Cake Pan(60c) Pcs",
-      "ar": "قالب كيك مربع",
+      "en": "Esal Houseware 9.5\"square Cake Pan(60c) Pcs",
+      "ar": "قالب كيك مربع إيسال 9.5 بوصة",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222136,8 +221497,8 @@
     },
     "pd165629": {
       "category": "household",
-      "en": "Esal Houseware 9\"Spring Form(60c) Pcs",
-      "ar": "قالب سبرنج 9 إنش (60 سم)",
+      "en": "Esal Houseware 9\"spring Form(60c) Pcs",
+      "ar": "قالب قابل للفك إيسال 9 بوصة",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222146,7 +221507,7 @@
     "pd165631": {
       "category": "household",
       "en": "Esal Houseware 6 Cups Muffin Pan(60c) Pcs",
-      "ar": "قالب مافن 6 أكواب -أ",
+      "ar": "قالب مافن 6 أكواب إيسال",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222155,7 +221516,7 @@
     "pd165899": {
       "category": "household",
       "en": "Herevin Ice Cube Tray Assorted Pcs",
-      "ar": "هيرفن صينية مكعبات ثلج",
+      "ar": "قالب ثلج هيرفين",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222172,8 +221533,8 @@
     },
     "pd54635": {
       "category": "household",
-      "en": "Alsaif Aluminium Pressure Cooker 11L",
-      "ar": "السيف قدر ضغط ألمنيوم 11 لتر",
+      "en": "Al Saif Aluminum Pressure Cooker 11l Pcs",
+      "ar": "قدر ضغط السيف ألمنيوم 11 لتر",
       "size": {
         "amount": 11,
         "unit": "litre",
@@ -222182,8 +221543,8 @@
     },
     "pd158078": {
       "category": "household",
-      "en": "Saif Plus Aluminum Pressure Cooker 7L",
-      "ar": "سيف بلس قدر ضغط ألمنيوم 7 لتر",
+      "en": "Saif Plus Aluminum Pressure Cooker 7l",
+      "ar": "قدر ضغط سيف بلس ألمنيوم 7 لتر",
       "size": {
         "amount": 7,
         "unit": "litre",
@@ -222192,17 +221553,17 @@
     },
     "pd158075": {
       "category": "household",
-      "en": "Saif Plus Frypan Set 2pcs (20cm + 24cm)",
-      "ar": "سيف بلس طقم مقالي 2 قطعة (20 سم + 24 سم)",
+      "en": "Saif Plus Frypan Set 2 Pcs ( 20cm + 24cm )",
+      "ar": "مقلاتين سيف بلس 20+24 سم",
       "sizeLabel": [
-        "2 Pieces",
-        "2 قطع"
+        "1 Piece",
+        "1 قطعة"
       ]
     },
     "pd158079": {
       "category": "household",
-      "en": "Saif Plus Aluminum Pressure Cooker 9L",
-      "ar": "سيف بلس قدر ضغط ألمنيوم 9 لتر",
+      "en": "Saif Plus Aluminum Pressure Cooker 9l",
+      "ar": "قدر ضغط سيف بلس ألمنيوم 9 لتر",
       "size": {
         "amount": 9,
         "unit": "litre",
@@ -222211,8 +221572,8 @@
     },
     "pd63525": {
       "category": "household",
-      "en": "Alsaif Aluminium Pressure Cooker 7L",
-      "ar": "السيف قدر ضغط ألمنيوم 7 لتر",
+      "en": "Al Saif Aluminum Pressure Cooker 7l Pcs",
+      "ar": "قدر ضغط السيف ألمنيوم 7 لتر",
       "size": {
         "amount": 7,
         "unit": "litre",
@@ -222221,8 +221582,8 @@
     },
     "pd158076": {
       "category": "household",
-      "en": "Saif Plus Aluminum Pressure Cooker 11L",
-      "ar": "سيف بلس قدر ضغط ألمنيوم 11 لتر",
+      "en": "Saif Plus Aluminum Pressure Cooker 11l",
+      "ar": "قدر ضغط سيف بلس ألمنيوم 11 لتر",
       "size": {
         "amount": 11,
         "unit": "litre",
@@ -222231,8 +221592,8 @@
     },
     "pd109337": {
       "category": "household",
-      "en": "Shaha Stainless Steel Vacuum Flask 1.1L Black",
-      "ar": "شاها ترمس ستانلس ستيل 1.1 لتر أسود",
+      "en": "Shaha Stainless Steel Vacuum Flask 1.1 L Black Pcs",
+      "ar": "ترمس شاها أسود 1.1 لتر",
       "size": {
         "amount": 1.1,
         "unit": "litre",
@@ -222241,8 +221602,8 @@
     },
     "pd74748": {
       "category": "household",
-      "en": "Alsaif Aluminium Pressure Cooker 5L",
-      "ar": "السيف قدر ضغط ألمنيوم 5 لتر",
+      "en": "Al Saif Aluminum Pressure Cooker 5l Pcs",
+      "ar": "قدر ضغط السيف ألمنيوم 5 لتر",
       "size": {
         "amount": 5,
         "unit": "litre",
@@ -222251,35 +221612,35 @@
     },
     "pd116310": {
       "category": "household",
-      "en": "El Helal Square Matrix Fridge Set 4pcs",
-      "ar": "الهلال طقم ثلاجة ماتريكس مربع 4 قطع",
+      "en": "Elhelal Square Matrix Fridge Set 4",
+      "ar": "طقم حافظات الهلال مربعة 4 قطع",
       "sizeLabel": [
-        "4 Pieces",
-        "4 قطع"
+        "1 Piece",
+        "1 قطعة"
       ]
     },
     "pd116309": {
       "category": "household",
-      "en": "El Helal Rectangle Matrix Fridge Set 4pcs",
-      "ar": "الهلال طقم ثلاجة ماتريكس مستطيل 4 قطع",
+      "en": "Elhelal Rectangle Matrix Fridge Set 4p",
+      "ar": "حافظات الهلال مستطيلة 4 قطع",
       "sizeLabel": [
-        "4 Pieces",
-        "4 قطع"
+        "1 Piece",
+        "1 قطعة"
       ]
     },
     "pd146508": {
       "category": "household",
-      "en": "Grandi Marble Frying Pan Set 2 Pieces (18–24cm)",
-      "ar": "جراندي طقم مقالي ماربل 2 قطعة (18–24 سم)",
+      "en": "Grandi Cook Marble Frying Pan Set 2 Pcs (18-24) Pcs",
+      "ar": "طقم مقالي جراندي ماربل 2 قطعة",
       "sizeLabel": [
-        "2 Pieces",
-        "2 قطع"
+        "1 Piece",
+        "1 قطعة"
       ]
     },
     "pd109334": {
       "category": "household",
-      "en": "Shaha Stainless Steel Vacuum Flask 1.1L Cream Brown",
-      "ar": "شاها ترمس ستانلس ستيل 1.1 لتر بني فاتح",
+      "en": "Shaha Stainless Steel Vacuum Flask 1.1 L Cream Brown Pcs",
+      "ar": "ترمس شاها بني كريمي 1.1 لتر",
       "size": {
         "amount": 1.1,
         "unit": "litre",
@@ -222288,8 +221649,8 @@
     },
     "pd151381": {
       "category": "household",
-      "en": "Grandi Jumbo Vacuum Jug 1L – Keeps Hot for 12 Hours & Cold for 24 Hours",
-      "ar": "جراندي تيرموس جامبو 1 لتر يحافظ على السخونة 12 ساعة والبرودة 24 ساعة",
+      "en": "Grandi Jumbo Vacuum Jug Saves Hot Water For 12h & Saves Cold Water For 24 H 1l",
+      "ar": "ترمس جراندي جامبو 1 لتر",
       "size": {
         "amount": 1,
         "unit": "litre",
@@ -222298,8 +221659,8 @@
     },
     "pd83132": {
       "category": "household",
-      "en": "Alsaif Aluminium Pressure Cooker 9L",
-      "ar": "السيف قدر ضغط ألمنيوم 9 لتر",
+      "en": "Al Saif Aluminum Pressure Cooker 9l Pcs",
+      "ar": "قدر ضغط السيف ألمنيوم 9 لتر",
       "size": {
         "amount": 9,
         "unit": "litre",
@@ -222308,8 +221669,8 @@
     },
     "pd109335": {
       "category": "household",
-      "en": "Shaha Stainless Steel Vacuum Flask 1.1L Brown",
-      "ar": "شاها ترمس ستانلس ستيل 1.1 لتر بني",
+      "en": "Shaha Stainless Steel Vacuum Flask 1.1 L Brown Pearl Pcs",
+      "ar": "ترمس شاها بني لؤلؤي 1.1 لتر",
       "size": {
         "amount": 1.1,
         "unit": "litre",
@@ -222318,8 +221679,8 @@
     },
     "pd158088": {
       "category": "household",
-      "en": "Shaha Stainless Steel Vacuum Flask 1.0L Black/Grey",
-      "ar": "شاها ترمس ستانلس ستيل 1 لتر أسود/رمادي",
+      "en": "Shaha Stainless Steel Vacuum Flask 1.0 L Black/grey Pcs",
+      "ar": "ترمس شاها أسود/رمادي 1 لتر",
       "size": {
         "amount": 1,
         "unit": "litre",
@@ -222328,8 +221689,8 @@
     },
     "pd158090": {
       "category": "household",
-      "en": "Shaha Stainless Steel Vacuum Flask 1.8L Blue/Black",
-      "ar": "شاها ترمس ستانلس ستيل 1.8 لتر أزرق/أسود",
+      "en": "Shaha Stainless Steel Vacuum Flask 1.8l Stainless Steel Blue/black Pcs",
+      "ar": "ترمس شاها أزرق/أسود 1.8 لتر",
       "size": {
         "amount": 1.8,
         "unit": "litre",
@@ -222338,8 +221699,8 @@
     },
     "pd158081": {
       "category": "household",
-      "en": "Sharwak Food Storage Container 3pcs 0.6L",
-      "ar": "شارواك حافظة طعام بلاستيك 3 قطع 0.6 لتر",
+      "en": "Sharwak Food Storage Container 3pcs 0.6 Ltr Pcs",
+      "ar": "حافظات شارواك 0.6 لتر 3 قطع",
       "size": {
         "amount": 0.6,
         "unit": "litre",
@@ -222348,8 +221709,8 @@
     },
     "pd157450": {
       "category": "household",
-      "en": "Sweet Home Whisk with Wooden Handle BH369",
-      "ar": "سويت هوم خفاقة بمقبض خشبي BH369",
+      "en": "Sweet Home Whisk With Wooden Handle Bh369",
+      "ar": "مضرب بيض يد خشب سويت هوم",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222357,18 +221718,17 @@
     },
     "pd125608": {
       "category": "household",
-      "en": "Picnic Pack 0.9L Set of 6",
-      "ar": "بيكنك باك حافظة 0.9 لتر 6 قطع",
-      "size": {
-        "amount": 0.9,
-        "unit": "litre",
-        "label": "0.9 L"
-      }
+      "en": "Sharwak Picnic Pack 0.9li 6s Pcs",
+      "ar": "حافظات شارواك 0.9 لتر 6 قطع",
+      "sizeLabel": [
+        "1 Piece",
+        "1 قطعة"
+      ]
     },
     "pd149972": {
       "category": "household",
-      "en": "Sharwak Lid Organizer W4",
-      "ar": "شارواك منظم أغطية W4",
+      "en": "Sharwak Pot Arrangement Rackw4",
+      "ar": "رف شارواك لتنظيم القدور",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222394,26 +221754,26 @@
     },
     "pd150388": {
       "category": "household",
-      "en": "Sharwak Click & Lock Carriers – 2 Sets",
-      "ar": "شارواك طقم حافظة كليك آند لوك – قطعتان",
+      "en": "Sharwak Cl &lo Carriers 2 Sets Pcs",
+      "ar": "حافظات شارواك محمولة 2 طقم",
       "sizeLabel": [
-        "2 Pieces",
-        "2 قطع"
+        "1 Piece",
+        "1 قطعة"
       ]
     },
     "pd148961": {
       "category": "household",
-      "en": "Sharwak Tower Container Assorted 4pcs",
-      "ar": "شارواك حافظة تاور 4 أحجام",
+      "en": "Sharwak Twer Contner Asst 4pcs",
+      "ar": "طقم حافظات شارواك تاور 4 قطع",
       "sizeLabel": [
-        "4 Pieces",
-        "4 قطع"
+        "1 Piece",
+        "1 قطعة"
       ]
     },
     "pd110241": {
       "category": "household",
-      "en": "Shaha Stainless Steel Vacuum Flask 1.0L",
-      "ar": "شاها ترمس ستانلس ستيل 1 لتر",
+      "en": "Shaha Stainless Steel Vacuum Flask 1.0 L Pcs",
+      "ar": "ترمس شاها ستانلس 1 لتر",
       "size": {
         "amount": 1,
         "unit": "litre",
@@ -222450,7 +221810,7 @@
     "pd157449": {
       "category": "household",
       "en": "Sweet Home Pizza Cutter",
-      "ar": "سويت هوم قطاعة بيتزا",
+      "ar": "قطاعة بيتزا سويت هوم",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222467,8 +221827,8 @@
     },
     "pd157472": {
       "category": "household",
-      "en": "Sweet Home Turner BH3121",
-      "ar": "سويت هوم موالف BH3121",
+      "en": "Sweet Home Tuner Bh3121",
+      "ar": "ملعقة تقليب سويت هوم",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222476,8 +221836,8 @@
     },
     "pd157454": {
       "category": "household",
-      "en": "Sweet Home Dumpling Maker SH285",
-      "ar": "سويت هوم صانعة الزلابية SH285",
+      "en": "Sweet Home Dumpling Maker Sh285",
+      "ar": "قالب سمبوسة سويت هوم",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222485,17 +221845,17 @@
     },
     "pd116843": {
       "category": "household",
-      "en": "Grandi Cook Oven Tray Set (25–35cm)",
-      "ar": "جراندي طقم صواني فرن (25–35 سم)",
+      "en": "Grandi Cook Oven Tray 25 - 35 Pcs",
+      "ar": "صواني فرن جراندي كوك 25-35 سم",
       "sizeLabel": [
-        "2 Pieces",
-        "2 قطع"
+        "1 Piece",
+        "1 قطعة"
       ]
     },
     "pd117221": {
       "category": "household",
-      "en": "El Helal Fridge Jug Mix 2L",
-      "ar": "الهلال دورق ميكسر 2 لتر",
+      "en": "Helal Fridge Jug Mix 2l",
+      "ar": "إبريق ثلاجة الهلال 2 لتر",
       "size": {
         "amount": 2,
         "unit": "litre",
@@ -222504,8 +221864,8 @@
     },
     "pd157420": {
       "category": "household",
-      "en": "Herevin Storage Canister with Vacuum Lid 700cc Assorted",
-      "ar": "هيرفين وعاء تخزين بغطاء فراغ 700 سم³ متنوع",
+      "en": "Herevin Storage Canister Vacuum Lid 700 Cc Assorted Pcs",
+      "ar": "علبة هيرفين بغطاء مفرغ 700 مل",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222513,8 +221873,8 @@
     },
     "pd158089": {
       "category": "household",
-      "en": "Shaha Stainless Steel Vacuum Flask 1.3L Blue/Black",
-      "ar": "شاها ترمس ستانلس ستيل 1.3 لتر أزرق/أسود",
+      "en": "Shaha Stainless Steel Vacuum Flask 1.3l Stainless Steel Blue/black Pcs",
+      "ar": "ترمس شاها أزرق/أسود 1.3 لتر",
       "size": {
         "amount": 1.3,
         "unit": "litre",
@@ -222542,16 +221902,16 @@
     "pd157445": {
       "category": "household",
       "en": "Sweet Home Fruit Knife 12pcs",
-      "ar": "سويت هوم طقم سكاكين فاكهة 12 قطعة",
+      "ar": "سكاكين فواكه سويت هوم 12 قطعة",
       "sizeLabel": [
-        "12 Pieces",
-        "12 قطعة"
+        "1 Piece",
+        "1 قطعة"
       ]
     },
     "pd157452": {
       "category": "household",
-      "en": "Sweet Home Egg Slicer SH263",
-      "ar": "سويت هوم قاطع البيض SH263",
+      "en": "Sweet Home Egg Slicer Sh263",
+      "ar": "قطاعة بيض سويت هوم",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222559,8 +221919,8 @@
     },
     "pd157471": {
       "category": "household",
-      "en": "Sweet Home Rice Spoon BH3120",
-      "ar": "سويت هوم ملعقة أرز BH3120",
+      "en": "Sweet Home Rice Spoon Bh3120",
+      "ar": "ملعقة رز سويت هوم",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222568,8 +221928,8 @@
     },
     "pd157463": {
       "category": "household",
-      "en": "Sweet Home Soup Ladle SH1201",
-      "ar": "سويت هوم مغرفة حساء SH1201",
+      "en": "Sweet Home Soup Ladle Sh1201",
+      "ar": "مغرفة شوربة سويت هوم",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222577,8 +221937,8 @@
     },
     "pd157458": {
       "category": "household",
-      "en": "Sweet Home Oil Strainer 12cm SH1154",
-      "ar": "سويت هوم مصفاة زيت 12 سم SH1154",
+      "en": "Sweet Home Oil Strainer 12cm Sh1154 Pcs",
+      "ar": "مصفاة زيت سويت هوم 12 سم",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222595,8 +221955,8 @@
     },
     "pd157462": {
       "category": "household",
-      "en": "Sweet Home Turner SH1200",
-      "ar": "سويت هوم خلاط SH1200",
+      "en": "Sweet Home Turner Sh1200",
+      "ar": "ملعقة تقليب سويت هوم",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222604,8 +221964,8 @@
     },
     "pd157455": {
       "category": "household",
-      "en": "Sweet Home Dumpling Maker Medium SH289",
-      "ar": "سويت هوم صانعة الزلابية متوسطة SH289",
+      "en": "Sweet Home Dumpling Maker Medium Sh289",
+      "ar": "قالب سمبوسة وسط سويت هوم",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222613,8 +221973,8 @@
     },
     "pd157473": {
       "category": "household",
-      "en": "Sweet Home Spaghetti Ladle Nylon with Wooden Handle BH367",
-      "ar": "سويت هوم مغرفة إسباجيتي من النايلون بمقبض خشبي BH367",
+      "en": "Sweet Home Spaghetti Lalde Nylon With Woden Handle Bh367",
+      "ar": "مغرفة سباغيتي نايلون سويت هوم",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -222622,8 +221982,8 @@
     },
     "pd145772": {
       "category": "household",
-      "en": "Luminarc White Essence Mug  32CL",
-      "ar": "لومينارك كوب أبيض 32 سل",
+      "en": "Luminarc Tempered White Essence Mug 32cl Pcs",
+      "ar": "كوب لومينارك وايت إيسنس 320 مل",
       "sizeLabel": [
         "1 Piece",
         "1 قطعة"
@@ -223900,6 +223260,16 @@
         "label": "800 g"
       }
     },
+    "pd34043": {
+      "category": "pantry",
+      "en": "Al Aseel Segai Dates Selection Vacuum Pack",
+      "ar": "الأصيل تمر صقعي مختار معبأ تفريغ هواء",
+      "size": {
+        "amount": 1,
+        "unit": "kg",
+        "label": "1 kg"
+      }
+    },
     "pd23502": {
       "category": "pantry",
       "en": "Dates Arjoon Sukkary 800G",
@@ -224200,6 +223570,16 @@
         "label": "1 kg"
       }
     },
+    "pd34456": {
+      "category": "pantry",
+      "en": "Al Aseel Dates Sukary Maknoz",
+      "ar": "تمور الاصيل سكري مكنوز",
+      "size": {
+        "amount": 1,
+        "unit": "kg",
+        "label": "1 kg"
+      }
+    },
     "pd34481": {
       "category": "pantry",
       "en": "Al Nakheel Dates Roshodia 800g",
@@ -224208,6 +223588,16 @@
         "amount": 0.8,
         "unit": "kg",
         "label": "800 g"
+      }
+    },
+    "pd34485": {
+      "category": "pantry",
+      "en": "Alaseel Premium Sagae Dates 1kg Box",
+      "ar": "الأصيل تمر صقعي مميز 1 كجم",
+      "size": {
+        "amount": 1,
+        "unit": "kg",
+        "label": "1 kg"
       }
     },
     "pd34487": {
@@ -224438,6 +223828,16 @@
         "amount": 0.5,
         "unit": "kg",
         "label": "500 g"
+      }
+    },
+    "pd130594": {
+      "category": "pantry",
+      "en": "Dates Alaseel Medjool 800g",
+      "ar": "الاصيل مجدول 800جرام",
+      "size": {
+        "amount": 0.8,
+        "unit": "kg",
+        "label": "800 g"
       }
     },
     "pd132338": {
@@ -225158,16 +224558,6 @@
         "amount": 0.15,
         "unit": "kg",
         "label": "150 g"
-      }
-    },
-    "pd21577": {
-      "category": "snacks",
-      "en": "Galaxy Smooth and Creamy White Chocolate 38g",
-      "ar": "جالكسي شوكولاتة بيضاء ناعمة 38 جم",
-      "size": {
-        "amount": 0.038,
-        "unit": "kg",
-        "label": "38 g"
       }
     },
     "pd25387": {
@@ -226420,16 +225810,6 @@
         "label": "20 × 21 g"
       }
     },
-    "pd39488": {
-      "category": "snacks",
-      "en": "Galaxy White Chocolate 24×38g",
-      "ar": "جالكسي شوكولاتة بيضاء 24×38 جم",
-      "size": {
-        "amount": 0.912,
-        "unit": "kg",
-        "label": "24 × 38 g"
-      }
-    },
     "pd43109": {
       "category": "snacks",
       "en": "Godiva Pure Salted Caramel Outer 6x90g",
@@ -226918,16 +226298,6 @@
         "amount": 0.025,
         "unit": "kg",
         "label": "25 g"
-      }
-    },
-    "pd164821": {
-      "category": "snacks",
-      "en": "Chocolake Cookies and Cream Half Twist Ball 200g",
-      "ar": "شوكوليك كوكيز كريم بايتس 200ج",
-      "size": {
-        "amount": 0.2,
-        "unit": "kg",
-        "label": "200 g"
       }
     },
     "pd164829": {
@@ -229500,16 +228870,6 @@
         "label": "180 g"
       }
     },
-    "pd164843": {
-      "category": "snacks",
-      "en": "Tasali Yogurt Herbs 180g",
-      "ar": "تسالي لبن زبادي واعشاب 180ج",
-      "size": {
-        "amount": 0.18,
-        "unit": "kg",
-        "label": "180 g"
-      }
-    },
     "pd164844": {
       "category": "snacks",
       "en": "Doritos Nacho Cheese Party Pack 250g",
@@ -229518,26 +228878,6 @@
         "amount": 0.25,
         "unit": "kg",
         "label": "250 g"
-      }
-    },
-    "pd164967": {
-      "category": "snacks",
-      "en": "Takis Blue Heat Bag 92.3g",
-      "ar": "تاكيس زرقاء بالفلفل الحار92.3ج",
-      "size": {
-        "amount": 0.092,
-        "unit": "kg",
-        "label": "92.3 g"
-      }
-    },
-    "pd164968": {
-      "category": "snacks",
-      "en": "Takis Fuego Bag 92.3g",
-      "ar": "تاكيس فيغوالفلفل والليمون92.3ج",
-      "size": {
-        "amount": 0.092,
-        "unit": "kg",
-        "label": "92.3 g"
       }
     },
     "pd164987": {
@@ -229570,24 +228910,14 @@
         "label": "50 g"
       }
     },
-    "pd165004": {
+    "pd165009": {
       "category": "snacks",
-      "en": "Mr.Tito Mini Puffs Chili & Lemon 14x12g",
-      "ar": "مستر تيتو ميني حار ليم ١٤×١٢جم",
+      "en": "Mr.Tito Corn Puffs Pizza Flavor 10x18g",
+      "ar": "مستر تيتو ذرة بيتزا ١٠×١٨جم",
       "size": {
-        "amount": 0.168,
+        "amount": 0.18,
         "unit": "kg",
-        "label": "14 × 12 g"
-      }
-    },
-    "pd165005": {
-      "category": "snacks",
-      "en": "Mr.Tito Mini Puffs Bbq 14x12g",
-      "ar": "مستر تيتو ميني باربكيو ١٤×١٢جم",
-      "size": {
-        "amount": 0.168,
-        "unit": "kg",
-        "label": "14 × 12 g"
+        "label": "10 × 18 g"
       }
     },
     "pd165010": {
@@ -229620,16 +228950,6 @@
         "label": "163 g"
       }
     },
-    "pd165092": {
-      "category": "snacks",
-      "en": "Deemah Cruxx Labneh & Herbs 75g",
-      "ar": "ديمة كركس لبنة و أعشاب 75جم",
-      "size": {
-        "amount": 0.075,
-        "unit": "kg",
-        "label": "75 g"
-      }
-    },
     "pd165093": {
       "category": "snacks",
       "en": "Deemah Cruxx Spicy Ketchup 75g",
@@ -229640,10 +228960,10 @@
         "label": "75 g"
       }
     },
-    "pd165094": {
+    "pd165186": {
       "category": "snacks",
-      "en": "Deemah Cruxx Daqoos 75g",
-      "ar": "ديمة كركس دقوس 75جم",
+      "en": "Bugles Nacho Cheese Flavor 75g",
+      "ar": "بيوقلز جبنة ناتشو 75 جم",
       "size": {
         "amount": 0.075,
         "unit": "kg",
@@ -232333,7 +231653,7 @@
     "pd21626": {
       "category": "snacks",
       "en": "Kagi Milk Chocolate 25g",
-      "ar": "Kagi Milk Chocolate 25g",
+      "ar": "كاجي شوكولاتة بالحليب 25 جم",
       "size": {
         "amount": 0.025,
         "unit": "kg",
@@ -232343,7 +231663,7 @@
     "pd21627": {
       "category": "snacks",
       "en": "Kgi Chocolate 50g",
-      "ar": "Kgi Chocolate 50g",
+      "ar": "توجي شوكو50كجم",
       "size": {
         "amount": 0.05,
         "unit": "kg",
@@ -232933,7 +232253,7 @@
     "pd148155": {
       "category": "snacks",
       "en": "Gandour Cocoa Cream Cookies 38g",
-      "ar": "Gandour Cocoa Cream Cookies 38g",
+      "ar": "غاندور بسكويت بالكريمة والكاكاو 38 جم",
       "size": {
         "amount": 0.038,
         "unit": "kg",
@@ -232943,7 +232263,7 @@
     "pd148461": {
       "category": "snacks",
       "en": "Roshen Roshetto, Wafer Bar With Milk Cream Filling 34g",
-      "ar": "Roshen Roshetto, Wafer Bar With Milk Cream Filling 34g",
+      "ar": "روشيتو ويفر بار بالحليب 34ج",
       "size": {
         "amount": 0.034,
         "unit": "kg",
@@ -233288,16 +232608,6 @@
         "amount": 0.04,
         "unit": "kg",
         "label": "39.5 g"
-      }
-    },
-    "pd164921": {
-      "category": "snacks",
-      "en": "Eti Darelo Milk Wafer 50g",
-      "ar": "إيتي داريلو ويفر حليب ٥٠جم",
-      "size": {
-        "amount": 0.05,
-        "unit": "kg",
-        "label": "50 g"
       }
     },
     "pd165043": {
@@ -237933,16 +237243,6 @@
         "amount": 0.057,
         "unit": "kg",
         "label": "57 g"
-      }
-    },
-    "pd20842": {
-      "category": "snacks",
-      "en": "Nestlé Nesquik Bars Outdoor 24x25g",
-      "ar": "نستله نسكويك بارز 24×25 جم",
-      "size": {
-        "amount": 0.6,
-        "unit": "kg",
-        "label": "24 × 25 g"
       }
     },
     "pd44008": {
@@ -270860,16 +270160,6 @@
         "label": "4 kg"
       }
     },
-    "pd24381": {
-      "category": "home_kitchen",
-      "en": "Orinex Instant Disposable BBQ Grill 600g",
-      "ar": "أورينكس شواية شواء فورية للاستخدام مرة واحدة 600 جرام",
-      "size": {
-        "amount": 0.6,
-        "unit": "kg",
-        "label": "600 g"
-      }
-    },
     "pd122964": {
       "category": "home_kitchen",
       "en": "Al Sharqia Firewood African Qarad (6 - 7 Pcs)",
@@ -271237,6 +270527,12 @@
       "storeId": "panda",
       "productId": "entaj_breast_fillet_450g",
       "url": "https://panda.sa/en/p/entaj-fresh-chicken-breast-fillet-450g-32944",
+      "error": "no price on page"
+    },
+    {
+      "storeId": "panda",
+      "productId": "lusine_croissant_85g",
+      "url": "https://panda.sa/en/p/lusine-butter-croissant-jumbo-85g-25933",
       "error": "no price on page"
     }
   ]
