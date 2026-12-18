@@ -207,6 +207,16 @@ async function main() {
     if (cfg.listings) await collectListings(storeId, cfg, out, result);
   }
 
+  // Keep stores collected by other jobs (Amazon, hourly: amazon.mjs) and their times.
+  try {
+    const previous = JSON.parse(await readFile(join(here, 'out', 'prices.json'), 'utf8'));
+    for (const [id, items] of Object.entries(previous.stores ?? {})) if (!(id in sources)) result.stores[id] = items;
+    if (previous.storeUpdatedAt) result.storeUpdatedAt = previous.storeUpdatedAt;
+    result.errors.push(...(previous.errors ?? []).filter((e) => !(e.storeId in sources)));
+  } catch {
+    // no previous file
+  }
+
   const json = JSON.stringify(result, null, 2) + '\n';
   await mkdir(join(here, 'out'), { recursive: true });
   await writeFile(join(here, 'out', 'prices.json'), json);
