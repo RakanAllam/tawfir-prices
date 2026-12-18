@@ -175,9 +175,15 @@ const normalize = (s) =>
 function sameSize(a, b) {
   const x = readSize(a);
   const y = readSize(b);
-  if (x || y) return !!x && !!y && x.unit === y.unit && Math.abs(x.amount - y.amount) / x.amount < 0.02;
+  if (x || y) return !!x && !!y && x.unit === y.unit && Math.abs(x.amount - y.amount) / x.amount < 0.02 && packCount(a) === packCount(b);
   const n = readCount(a);
   return n !== undefined && n === readCount(b);
+}
+
+/** Pieces in the pack: "6 x 170 gm" → 6, "85g Cup x6" → 6, otherwise the count or 1 (same rule as the app). */
+function packCount(s) {
+  const multiPack = readSize(s)?.label.match(/^(\d+) × /);
+  return multiPack ? Number(multiPack[1]) : (readCount(s) ?? 1);
 }
 
 // Words that make a different product of the same brand and size: fat level,
