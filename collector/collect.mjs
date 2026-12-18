@@ -19,6 +19,7 @@ import { dirname, join } from 'node:path';
 import { readSize } from './size.mjs';
 import { pandaId, readListing } from './listing.mjs';
 import { fileURLToPath } from 'node:url';
+import { mergeNinja } from './ninja-merge.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const USER_AGENT = 'TawfirPriceBot/1.0 (grocery price comparison; polite, a few times a day)';
@@ -207,7 +208,12 @@ async function main() {
     if (cfg.listings) await collectListings(storeId, cfg, out, result);
   }
 
-  const json = JSON.stringify(result, null, 2) + '\n';
+  // Ninja is read once a day by its own job (ninja.mjs); keep its latest prices.
+  const ninja = await mergeNinja(result);
+  if (ninja) console.log(`ninja: ${ninja} prices from the last daily run`);
+
+  // Compact: with ~20,000 products the indented file was twice the download.
+  const json = JSON.stringify(result) + '\n';
   await mkdir(join(here, 'out'), { recursive: true });
   await writeFile(join(here, 'out', 'prices.json'), json);
   if (process.argv.includes('--app')) {
